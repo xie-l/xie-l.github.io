@@ -28,14 +28,14 @@
       "label": "WTI期货主力连续合约",
       "market_type": "continuous_futures",
       "note": "FRED观测超过3天时启用；此值为期货连续合约，不等同于现货价格。",
-      "updated": "2026-11-28 08:45 UTC"
+      "updated": "2026-11-29 08:27 UTC"
     },
     "brent": {
-      "price": "95.44",
+      "price": "90.84",
       "unit": "USD/桶",
-      "change": "+0.83",
-      "pct": "+0.88%",
-      "trend": "up",
+      "change": "-3.77",
+      "pct": "-3.98%",
+      "trend": "down",
       "date": "2026-11-27",
       "history": [
         92.57,
@@ -51,14 +51,14 @@
         89.37,
         91.4,
         94.61,
-        95.44
+        90.84
       ],
       "source": "Yahoo Finance（连续期货合约）",
       "source_url": "https://finance.yahoo.com/quote/BZ=F/",
       "label": "Brent期货主力连续合约",
       "market_type": "continuous_futures",
       "note": "FRED观测超过3天时启用；此值为期货连续合约，不等同于现货价格。",
-      "updated": "2026-11-28 08:45 UTC"
+      "updated": "2026-11-29 08:27 UTC"
     }
   },
   "natgas": {
@@ -89,7 +89,7 @@
     "label": "Henry Hub天然气期货主力连续合约",
     "market_type": "continuous_futures",
     "note": "FRED观测超过3天时启用；此值为期货连续合约，不等同于现货价格。",
-    "updated": "2026-11-28 08:45 UTC"
+    "updated": "2026-11-29 08:27 UTC"
   },
   "usdcny": {
     "price": "6.6540",
@@ -102,7 +102,6 @@
       6.671,
       6.671,
       6.671,
-      6.671,
       6.673,
       6.666,
       6.666,
@@ -112,9 +111,10 @@
       6.671,
       6.663,
       6.663,
+      6.654,
       6.654
     ],
-    "updated": "2026-11-28 08:45 UTC"
+    "updated": "2026-11-29 08:27 UTC"
   },
   "coal_qhd": {
     "price": "1512",
@@ -127,7 +127,6 @@
     "freq": "日度",
     "date": "2026-11-27",
     "history": [
-      1375.5,
       1397,
       1397,
       1397,
@@ -140,9 +139,10 @@
       1489.0,
       1520.0,
       1512.0,
+      1512.0,
       1512.0
     ],
-    "updated": "2026-11-28 08:45 UTC",
+    "updated": "2026-11-29 08:27 UTC",
     "newcastle": {
       "price": "153.84",
       "unit": "USD/吨",
@@ -168,7 +168,7 @@
         153.84,
         153.84
       ],
-      "updated": "2026-11-28 08:45 UTC"
+      "updated": "2026-11-29 08:27 UTC"
     }
   },
   "energy_index": {
@@ -195,9 +195,10 @@
       3243.561,
       3328.052,
       3297.319,
+      3297.319,
       3297.319
     ],
-    "updated": "2026-11-28 08:45 UTC"
+    "updated": "2026-11-29 08:27 UTC"
   },
   "carbon": {
     "cea": {
@@ -211,7 +212,7 @@
       "source": "中晟碳汇（转引上海环境能源交易所）",
       "source_url": "https://www.zsbu.com/",
       "market_type": "national_cea_close",
-      "updated": "2026-11-28 08:45 UTC",
+      "updated": "2026-11-29 08:27 UTC",
       "history": [
         90.34,
         90.15,
@@ -247,7 +248,7 @@
       "market_type": "eua_primary_auction",
       "source": "EEX 官方拍卖报告",
       "source_url": "https://public.eex-group.com/eex/eua-auction-report/index.html",
-      "updated": "2026-11-28 08:45 UTC"
+      "updated": "2026-11-29 08:27 UTC"
     }
   },
   "hydrogen": {
@@ -273,8 +274,8 @@
         294.01,
         294.01
       ],
-      "updated": "2026-11-28 08:45 UTC"
+      "updated": "2026-11-29 08:27 UTC"
     }
   },
-  "updated": "2026-11-28 08:45 UTC"
+  "updated": "2026-11-29 08:27 UTC"
 }
