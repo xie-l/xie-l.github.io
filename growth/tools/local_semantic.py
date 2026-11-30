@@ -3,16 +3,22 @@
 No external services, no note writeback, no cloud sync. Python 3.10+.
 Input each line: {"id":"stable-id","title":"...","text":"...","source":"optional local locator"}
 """
-import argparse, hashlib, json, math, sqlite3, sys
+import argparse, hashlib, json, math, os, sqlite3, sys
 from pathlib import Path
-from urllib.request import Request, urlopen
+from urllib.request import Request, build_opener, ProxyHandler, HTTPRedirectHandler
 from urllib.error import URLError
 
 ENDPOINT = "http://127.0.0.1:11434/api/embed"
 
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+OPENER = build_opener(ProxyHandler({}), NoRedirect())
+
 def embed(text, model):
     req = Request(ENDPOINT, data=json.dumps({"model": model, "input": text, "truncate": False}).encode(), headers={"Content-Type":"application/json"})
-    with urlopen(req, timeout=180) as r:
+    with OPENER.open(req, timeout=180) as r:
         vector = json.load(r)["embeddings"][0]
     norm = math.sqrt(sum(x*x for x in vector))
     if not norm or not math.isfinite(norm):
@@ -87,6 +93,7 @@ def search(args):
     return 0
 
 def main():
+    os.umask(0o077)
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--db",default=str(Path.home()/".local/share/private-brain/index.sqlite3"))
     p.add_argument("--model",default="qwen3-embedding:0.6b")
