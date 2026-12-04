@@ -2,11 +2,39 @@
   "tech": {
     "items": [
       {
+        "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+        "link": "https://www.nature.com/articles/s41586-026-11503-6",
+        "pubDate": "2026-12-04",
+        "description": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+        "title_cn": "作者勘误：赝直接带隙半导体中的延迟电子-空穴复合"
+      },
+      {
+        "title": "What’s going on with AI and Internet encryption?",
+        "link": "https://www.nature.com/articles/d41586-026-03989-x",
+        "pubDate": "2026-12-04",
+        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
+        "title_cn": "人工智能和互联网加密技术的发展现状如何？"
+      },
+      {
         "title": "A rare runaway pulsar hurtles away from home",
         "link": "https://www.nature.com/articles/d41586-026-03915-1",
         "pubDate": "2026-12-04",
         "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
         "title_cn": "一颗罕见的逃逸脉冲星疾速远离其诞生地"
+      },
+      {
+        "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+        "link": "https://www.nature.com/articles/d41586-026-03930-2",
+        "pubDate": "2026-12-04",
+        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up.",
+        "title_cn": "“激动人心的时刻”：干细胞治疗心力衰竭前景光明"
+      },
+      {
+        "title": "Why AI alone can’t end language inequality in science",
+        "link": "https://www.nature.com/articles/d41586-026-03959-3",
+        "pubDate": "2026-12-04",
+        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
+        "title_cn": "为什么仅靠人工智能无法消除科学领域的语言不平等现象"
       },
       {
         "title": "What the world’s biggest AI research conference reveals about the future of the field",
@@ -16,107 +44,100 @@
         "title_cn": "全球最大的人工智能研究会议揭示了该领域的未来"
       },
       {
-        "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-        "link": "https://www.nature.com/articles/s41586-026-11476-6",
-        "pubDate": "2026-12-03",
-        "description": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-        "title_cn": "关切的编者按：脯氨酰异构酶Pin1揭示了在基因毒性损伤后控制p53功能的机制"
+        "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+        "link": "https://www.nature.com/articles/d41586-026-03759-9",
+        "pubDate": "2026-12-04",
+        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03759-9 Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.",
+        "title_cn": "“学术蝗虫”正在蜂拥而至，占领会议午餐桌。但他们有在听讲座吗？"
       },
       {
-        "title": "A drug to help keep common breast tumours at bay",
-        "link": "https://www.nature.com/articles/d41586-026-03902-6",
-        "pubDate": "2026-12-03",
-        "description": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6 The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.",
-        "title_cn": "一种有助于预防常见乳腺肿瘤的药物"
-      },
-      {
-        "title": "Photochemical isomerization of alkyl pyridines",
-        "link": "https://www.nature.com/articles/s41586-026-11500-9",
-        "pubDate": "2026-12-03",
-        "description": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9 Photochemical isomerization of alkyl pyridines",
-        "title_cn": "烷基吡啶的光化学异构化"
-      },
-      {
-        "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-        "link": "https://www.nature.com/articles/d41586-026-03876-5",
-        "pubDate": "2026-12-03",
-        "description": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5 The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.",
-        "title_cn": "什么是Lean？一份关于验证人工智能数学突破的软件指南"
-      },
-      {
-        "title": "Jon Clardy obituary: virtuosic detective of natural molecules",
-        "link": "https://www.nature.com/articles/d41586-026-03893-4",
-        "pubDate": "2026-12-03",
-        "description": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology.",
-        "title_cn": "Jon Clardy讣告：天然分子领域的杰出探索者"
-      },
-      {
-        "title": "Meet the moth with a magnificent moustache — November’s best science images",
-        "link": "https://www.nature.com/articles/d41586-026-03794-6",
-        "pubDate": "2026-12-03",
-        "description": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03794-6 The month’s sharpest science shots, selected by Nature’s photo team.",
-        "title_cn": "认识一下长着漂亮胡须的飞蛾——11月最佳科学图片"
+        "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+        "link": "https://www.nature.com/articles/d41586-026-03976-2",
+        "pubDate": "2026-12-04",
+        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03976-2 The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
+        "title_cn": "超级厄尔尼诺现象正值高峰期——2027年的预测令人担忧"
       }
     ],
     "source": "Nature",
-    "updated": "2026-12-04 11:02 UTC"
+    "updated": "2026-12-04 21:59 UTC"
   },
   "tech_cn": {
     "items": [
       {
-        "title": "比亚迪巴西工厂员工规模突破 1 万人，累计下线新能源车 16 万辆",
-        "link": "https://www.ithome.com/1/037/234.htm",
-        "pubDate": "Fri, 04 Dec 2026 10:25:32 GMT",
-        "description": "IT之家 12 月 4 日消息，比亚迪汽车发文宣布，当地时间 12 月 2 日，比亚迪巴西工厂员工规模突破 1 万人，累计下线新能源汽车 16 万辆。 ▲ 巴西工厂第 1 万名员工伊塔洛 · 罗沙在庆祝活动现场获赠印有“10000”的巴伊亚竞技俱乐部球衣 据巴伊亚州工业联合会（FIEB）工业观察站统计，计入直接、间接及衍生就业， 比亚迪已在当地带动超过 2.2 万个就业岗位 。 官方表示，继今年 7 月迎来第 10 万辆新能源汽车下线后，工厂在不到 5 个月的时间内再度实现 6 万辆的产量增长，累计生产汽车达 16 万辆。 ▲ 比亚迪巴西工厂涂装车间 IT之家获悉，为满足巴西市场日益增长的需求"
+        "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+        "link": "https://www.ithome.com/1/037/316.htm",
+        "pubDate": "Fri, 04 Dec 2026 16:26:04 GMT",
+        "description": "IT之家 12 月 5 日消息，英伟达 CEO 黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。 黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。 据 CBS News 报道，共和党参议员戴夫 · 麦考密克在听证会上询问黄仁勋，黄乐求职时两人的关系是否已经结束，以及考虑聘用曾与自己有过婚外关系的客户是否合适。 黄仁勋回答称，他最后一次见到她时，黄乐已经从新加坡数据中心企业 Megaspeed 离职，正在考虑下一步的职业方向，并提出“英伟达在"
       },
       {
-        "title": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板",
-        "link": "https://www.ithome.com/1/037/232.htm",
-        "pubDate": "Fri, 04 Dec 2026 10:24:57 GMT",
-        "description": "IT之家 12 月 4 日消息，Intel（英特尔）将于明年推出第 4 代酷睿 Ultra \"Nova Lake\" 处理器，而华擎 (ASRock) 的主板产品线中正好有 Phantom Gaming Nova 这一等级。 果不其然， 华擎今日以幻影电竞 Z990 Nova WiFi 启动了其英特尔 Z990 主板产品线的预热 。该型号延续了家族式美术风格，配备 2L-ILM 双杠杆固定结构，拥有 2 条合金加固的全长 PCIe 插槽，其中主 PCIe 插槽支持快速释放。"
+        "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+        "link": "https://www.ithome.com/1/037/315.htm",
+        "pubDate": "Fri, 04 Dec 2026 16:02:40 GMT",
+        "description": "IT之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（Divinity）打造更加开放、复杂的世界交互系统。 拉瑞安创始人兼 CEO 斯温 · 文克（Swen Vincke）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。 在 PC Gamer 举办的 PC Gaming Show：Most Wanted 2026 活动中，Swen Vincke、编剧总监 Adam Smith 和艺术总监 Alena Dubrovina 分享了《神界》的最新开发细节。 他们表示，团队希望让《博德之门 3》看起来都像是一款线性游戏。《神界》虽然会为玩家"
       },
       {
-        "title": "字节“扣子”品牌 12 月 11 日起将升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系",
-        "link": "https://www.ithome.com/1/037/209.htm",
-        "pubDate": "Fri, 04 Dec 2026 10:15:17 GMT",
-        "description": "IT之家 12 月 4 日消息，字节旗下扣子宣布，12 月 11 日起， 扣子将正式升级为 TRAE 轻量版 ，网页、客户端和 App 将同步启用全新名称与品牌标识。 官方表示，此次品牌焕新， 扣子将纳入 TRAE 的产品与生态体系 ，打通更强大的 AI 能力与技术资源。用户原有的产品功能、已获权益、工作区数据不变，无需重新适应。 品牌升级期间，官方准备了以下专属福利，IT之家附相关服务与规则说明如下： 一、登录积分限时翻倍 为了回馈新老用户，每日登录积分限时翻倍。 2026 年 12 月 4 日 14:00 至 12 月 15 日 24:00（北京时间），包括免费版在内的个人版用户每天登录可"
+        "title": "国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变",
+        "link": "https://www.ithome.com/1/037/314.htm",
+        "pubDate": "Fri, 04 Dec 2026 16:01:07 GMT",
+        "description": "IT之家 12 月 5 日消息，自 2026 年 12 月 5 日起，国内航线旅客运输燃油附加费征收标准调整。 对于出票日期自 2026 年 12 月 5 日零时起的国内客票： 800 公里（含）以下航线，每位旅客燃油附加征收标准调整为 80 元，保持不变 800 公里以上航线，每位旅客燃油附加征收标准调整为 150 元，上涨 10 元 婴儿旅客免收燃油附加 儿童、按民航局规定享受成人公布普通票价 50% 优惠的革命伤残军人、因公致残的人民警察和残疾消防救援人员实行减半收取，800 公里（含）以下航线每位旅客收取 40 元，800 公里以上航线每位旅客收取 70 元 燃油附加的征收以原始出票日"
       },
       {
-        "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
-        "link": "https://www.ithome.com/1/037/190.htm",
-        "pubDate": "Fri, 04 Dec 2026 10:07:24 GMT",
-        "description": "IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统， 为全球科学家提供服务 ，推动跨学科知识融合，加速科学发现与创新进程。 官方表示，基于千问大模型，百慕大科研大模型系统 将科研人员置于研究的主导地位 ，其目的不是用 AI 代替科学家，而是为科学家创造一个可以激发潜能，承担海量繁杂工作的科研平台。 据介绍，在运筹优化 MIPLIB 开放难题集的评测中，105 道题目打破历史取得更优解，更优解的数量是海外头部模型叠加商业求解器方案的 5 倍以上；百慕大系统通过自行编写算法、自主寻找使用开源工具找到满足复杂约束的更优解，同时借助数学推导界定剩余优化空间，研究过程中发现的"
+        "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
+        "link": "https://www.ithome.com/1/037/313.htm",
+        "pubDate": "Fri, 04 Dec 2026 15:59:25 GMT",
+        "description": "IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。 IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。 美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一步影响了相关股票表现。"
       },
       {
-        "title": "工信部印发汽车“三新”准入管理办法，2027 年 1 月 1 日施行",
-        "link": "https://www.ithome.com/1/037/181.htm",
-        "pubDate": "Fri, 04 Dec 2026 10:04:07 GMT",
-        "description": "IT之家 12 月 4 日消息，12 月 4 日，工业和信息化部印发《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法（试行）》（工信部通装〔2026〕272 号）， 自 2027 年 1 月 1 日起施行 。 据官方公布信息，办法所称新技术、新工艺、新材料，是指企业为提高产品质量安全水平、改善产品性能、优化产品功能或提升生产效率， 在汽车行业具有先进性，且可能改变安全、环保、节能、防盗性能的技术、工艺、材料 。企业及产品因应用“三新”无法完全满足现行准入条件的，应按办法申请附条件准入。 IT之家注意到，办法共五章二十六条，适用于国内道路机动车辆生产企业及产品。申请附条件产品准"
+        "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件",
+        "link": "https://www.ithome.com/1/037/312.htm",
+        "pubDate": "Fri, 04 Dec 2026 15:54:51 GMT",
+        "description": "IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。 大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。 Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称，相关消息传出后，英伟达股价在盘前交易中跌幅超过 6%；公司当时尚未回应路透社的置评请求。 英伟达此次需要提交的是截至 10 月 25 日的第三财季 10-Q 报告。公司已于 11 月 17 日公布该季度业绩。 按美国证券监管要求，大型加速申"
       },
       {
-        "title": "金山软件：雷军与求伯君终止投票同意协议，终止后雷军持股约 23.41%",
-        "link": "https://www.ithome.com/1/037/171.htm",
-        "pubDate": "Fri, 04 Dec 2026 10:01:16 GMT",
-        "description": "IT之家 12 月 4 日消息，金山软件公告，雷军与求伯君原有的投票同意协议已于 2026 年 12 月 4 日经友好协商终止。 此前求伯君持有金山软件 9000 万股，占总股本约 6.55%， 按协议需和雷军保持一致投票 ；协议终止后，求伯君不再承担一致投票义务， 雷军也不再被视作拥有该部分股份权益 。 终止后，雷军通过旗下多家主体合计持股 3.2178 亿股，占总股本约 23.41%，其中小米集团附属公司持股 1.4696 亿股，占比约 10.69%。 雷军、求伯君后续仍继续担任公司非执行董事，持续支持集团长期发展，董事会判断本次终止事项不会对集团经营造成重大不利影响。 IT之家注意到，港"
+        "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
+        "link": "https://www.ithome.com/1/037/311.htm",
+        "pubDate": "Fri, 04 Dec 2026 15:37:55 GMT",
+        "description": "IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。 经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入 AI、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。 其中部分基础款产品通常内置语音模块，可进行 AI 聊天，但对话仍略显生硬；较先进的产品已具备可动嘴唇和面部表情动画，能提供更自然的交流体验。随着 AI 技术加入，这一行业也面临新的争议和挑战。 彭博社首先采访到了美国科罗拉多斯普林斯的 46 岁用户 Jace Colvin，她曾在 2023 年花费 3"
       },
       {
-        "title": "6.4 万元特斯拉 TAD 辅助驾驶面向中国大陆车主分批推送：支持辅助变道与岔道选择，EAP 官网购买入口已下架",
-        "link": "https://www.ithome.com/1/037/158.htm",
-        "pubDate": "Fri, 04 Dec 2026 09:55:25 GMT",
-        "description": "IT之家 12 月 4 日消息，根据特斯拉中国官网信息及官方软件更新公告，特斯拉已开始面向中国大陆地区分批次推送“特斯拉辅助驾驶”（Tesla Assisted Driving）功能，涉及软件版本为 2026.26.300.12 及 2026.14.300.5。 同时，特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价 6.4 万元的“特斯拉辅助驾驶套件”。 特斯拉官方确认，“特斯拉辅助驾驶”已在中国大陆地区正式“开通”。符合条件的车辆完成交付并购买该套件后，预计需要 2 至 6 周完成开通准备。 根据特斯拉官方 OTA 公告，此次升级"
+        "title": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市",
+        "link": "https://www.ithome.com/1/037/310.htm",
+        "pubDate": "Fri, 04 Dec 2026 15:12:48 GMT",
+        "description": "IT之家 12 月 4 日消息，东风本田今日公布 2027 款英仕派内饰官图，将于 12 月 6 日 17:00-18:00 正式上市。 从本次公布的内饰官图来看，可以看到座椅更具包裹性，座椅舒适度上预计有大幅提升。此外在车顶还看到了分段式的全景天窗。此外，新车前排预计将搭载大尺寸液晶屏，在智能化上也将同步提升。 作为年度改款，2027 款英仕派在外观上不会进行大幅调整。结合预告信息，新车前脸延续现款设计，进气格栅保留竖直辐条修饰，并且继续提供五辐轮辋。 配置是本次调整的重点。公开报道显示，2027 款英仕派将把部分现有高配车型上的舒适与安全功能下放至中低配版本，以提升入门车型的产品力。 动力"
       },
       {
-        "title": "江淮汽车：11 月汽车销量 31834 辆，新能源乘用车同比下降 37.47%",
-        "link": "https://www.ithome.com/1/037/150.htm",
-        "pubDate": "Fri, 04 Dec 2026 09:53:12 GMT",
-        "description": "IT之家 12 月 4 日消息，江淮汽车今日发布 2026 年 11 月产销快报，11 月汽车产量 32,652 辆，同比增长 11.53%；11 月汽车销量 31,834 辆，同比下降 5.09%。 主要数据方面，江淮汽车 2026 年 1-11 月累计产量 338,003 辆，同比下降 1.12%；累计销量 319,308 辆， 同比下降 7.92% 。 11 月新能源乘用车销量 2,063 辆， 同比下降 37.47% 。1-11 月新能源乘用车累计销量 21,203 辆，同比下降 7.50%。 IT之家附表格如下： 安徽江淮汽车集团股份有限公司 2026 年 11 月产销快报 单位：辆"
+        "title": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
+        "link": "https://www.ithome.com/1/037/302.htm",
+        "pubDate": "Fri, 04 Dec 2026 14:53:01 GMT",
+        "description": "IT之家 12 月 4 日消息，近期，不少网友在个税 App 内发现新增了“平台内的经营”收入明细栏目，闲鱼等二手平台的交易数据被展示出来。有网友疑惑，自己只是偶尔转手旧物，折价卖出也要报税缴税吗？ 12 月 4 日，税务部门发布 12366 热点问答，对通过“闲鱼”“转转”等二手物品销售平台交易的涉税问题作出解答，厘清个人闲置物品转让与经营性销售的纳税口径。 IT之家附二手交易个人所得税相关问答如下： 通过“闲鱼”“转转”等二手物品销售平台折价出售个人闲置物品是否需要缴纳个税? 虽然按照个人所得税法规定，纳税人通过二手交易平台转让自己使用过的闲置物品，应当按照“财产转让所得”缴纳个人所得税，"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-04 11:02 UTC"
+    "updated": "2026-12-04 21:59 UTC"
   },
   "energy_intl": {
     "items": [
+      {
+        "title": "XPENG Improves Driver Efficiency With Turing AI Co-Driving & VLA Adaptive Deceleration",
+        "link": "https://cleantechnica.com/2026/12/04/xpeng-improves-driver-efficiency-with-turing-ai-co-driving-vla-adaptive-deceleration/",
+        "pubDate": "Fri, 04 Dec 2026 21:03:20 +0000",
+        "description": "By applying a level of intelligence, XPENG is improving the efficiency of human drivers. The combination of Turing AI Co-driving and VLA Adaptive Deceleration promises real world efficiency gains that can potentially live up to or even exceed official range ratings. As many hyper milers know, the mo",
+        "title_cn": "小鹏汽车通过图灵 AI 辅助驾驶和 VLA 自适应减速提升驾驶员效率"
+      },
+      {
+        "title": "The Battery Boom Does Not Make Seabed Mining a Good Metals Business",
+        "link": "https://cleantechnica.com/2026/12/04/the-battery-boom-does-not-make-seabed-mining-a-good-metals-business/",
+        "pubDate": "Fri, 04 Dec 2026 15:52:52 +0000",
+        "description": "Copper has one of the strongest long-term demand cases in the energy transition. Electricity networks, electric vehicles and industrial electrification will need more of it. The International Energy Agency&#8217;s 2026 outlook warns that announced and operating copper mines could leave a substantial",
+        "title_cn": "电池热潮并不能使海底采矿成为一项好的金属业务"
+      },
+      {
+        "title": "Solar Power Boom Hits Deep Red State, Even Before BAAJA",
+        "link": "https://cleantechnica.com/2026/12/04/solar-power-missouri-baaja-energy-storage-ameren/",
+        "pubDate": "Fri, 04 Dec 2026 15:39:11 +0000",
+        "description": "The politically conservative state of Missouri illustrates how solar power has already flexed its muscles, even before the new BAAJA permitting reform bill was signed into law. The post Solar Power Boom Hits Deep Red State, Even Before BAAJA appeared first on CleanTechnica .",
+        "title_cn": "太阳能发电热潮席卷深红州，甚至在BAAJA之前就已经如此"
+      },
       {
         "title": "Trump Fails To Fight Offshore Wind Turbines, Again",
         "link": "https://cleantechnica.com/2026/12/03/us-offshore-wind-wins-trump-loses-baaja/",
@@ -151,31 +172,10 @@
         "pubDate": "Fri, 04 Dec 2026 00:42:50 +0000",
         "description": "After debuting three new solutions at RE+ 2026, Voltage Energy is expanding its power solutions portfolio to help customers deploy power faster, simplify electrical infrastructure, and improve project economics across utility-scale solar and emerging mission-critical applications. TIMBERLAKE, N.C. —",
         "title_cn": "从太阳能EBOS到快速部署的电力：Voltage Energy应对不断变化的基础设施挑战"
-      },
-      {
-        "title": "The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners",
-        "link": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/",
-        "pubDate": "Fri, 04 Dec 2026 00:25:27 +0000",
-        "description": "With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local homeowners have the opportunity to reduce monthly electricity bills while powering their homes with renewab",
-        "title_cn": "Solstice项目为当地业主提供更多获得零成本太阳能的机会"
-      },
-      {
-        "title": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker",
-        "link": "https://cleantechnica.com/2026/12/03/artisanal-pv-imagines-solar-carport-configuration-for-apocalypse-bunker/",
-        "pubDate": "Fri, 04 Dec 2026 00:03:25 +0000",
-        "description": "In the past few weeks, the United States has witnessed a staggering coincidence of technology disruptions, a nationwide FAA Ground Stop, and outages at the NSA, Apple, JP Morgan Chase, and Microsoft, to name just a few. The institutions, organizations, and companies affected were quick to attribute ",
-        "title_cn": "Artisanal PV 构想末日碉堡的太阳能车棚配置"
-      },
-      {
-        "title": "5 Things to Know About the Bipartisan American Affordability & Jobs Act of 2026",
-        "link": "https://cleantechnica.com/2026/12/03/5-things-to-know-about-the-bipartisan-american-affordability-jobs-act-of-2026/",
-        "pubDate": "Thu, 03 Dec 2026 23:53:22 +0000",
-        "description": "American families and businesses are feeling the pressure of rising electricity costs, while demand for power continues to grow. Meeting that demand will require building more energy infrastructure faster. President Trump just signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA)",
-        "title_cn": "关于2026年两党《美国负担能力与就业法案》的5个须知事项"
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-04 11:02 UTC"
+    "updated": "2026-12-04 21:59 UTC"
   },
   "energy": {
     "items": [
@@ -205,7 +205,7 @@
         "link": "https://www.nature.com/articles/s41560-026-02167-7",
         "pubDate": "2026-11-30",
         "description": "Nature Energy, Published online: 30 November 2026; doi:10.1038/s41560-026-02167-7 Bismuth telluride is widely used in commercial thermoelectric generators, but improving n-type performance and stability remains challenging. Zhang, Yuan, Li et al. now show an ion-pinning strategy for kilogram-scale s",
-        "title_cn": "千克级n型碲化铋中的离子钉扎实现高效稳定的热电发电"
+        "title_cn": "千克级n型碲化铋中的离子钉扎，用于高效稳定的热电发电"
       },
       {
         "title": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
@@ -219,7 +219,7 @@
         "link": "https://www.nature.com/articles/s41560-026-02158-8",
         "pubDate": "2026-11-27",
         "description": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02158-8 Direct air capture integrated with electrosynthesis to produce fuels and chemicals is hindered by high energy consumption and limited operational lifetimes. Here the authors identify proton management as crucial for st",
-        "title_cn": "调控质子转移以实现从空气中稳定、高效地捕获反应性CO 2"
+        "title_cn": "调控质子转移以实现从空气中稳定、高效地捕获CO 2"
       },
       {
         "title": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries",
@@ -237,15 +237,21 @@
       }
     ],
     "source": "Nature Energy",
-    "updated": "2026-12-04 11:02 UTC"
+    "updated": "2026-12-04 21:59 UTC"
   },
   "energy_cn": {
     "items": [
       {
-        "title": "为何膜技术在氢能规模化进程中不可或缺-能源电力 - 至顶网",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zcndRcXB4SlBpQjY3YTZkMUFFWlloUlJGWlJiLUhmZ0cwN1daVTBsZHd2YTlDclNBcWZETnA4WlpmMHpfbzlOQ0RpWnR1bnY5ak1KUHk5UEE5VnlTbGFKbHFVSQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 01:04:42 GMT",
-        "description": "为何膜技术在氢能规模化进程中不可或缺-能源电力 &nbsp;&nbsp; 至顶网"
+        "title": "国富氢能ALK+PEM系统落地马来西亚TNB绿氢示范项目 - 世纪新能源网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OUVZwU28zc2YxZklia1lmcGpLSDgwX2VkTlZuYUlLWC1YWXUtSmRaZmFfYllNVEdOUnV0dWF6eEVRTXZIcDNnRzNMMHFtLXJrOE5Mcg?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 14:59:47 GMT",
+        "description": "国富氢能ALK+PEM系统落地马来西亚TNB绿氢示范项目 &nbsp;&nbsp; 世纪新能源网"
+      },
+      {
+        "title": "基特·卡森电力合作社借氢能延续太阳能成功-能源电力 - 至顶网",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMzlYWUY0TUI5UTNvRldwejVxODJJTUR4Vl9iWjBZU2g4bkNNanAzeG14c2lHeXpzdUFFeWFPT0JfNTVNQWdod2NlSGZDa3NhejVUY093TW9ZcnVYWlRhYTcxTQ?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 08:44:10 GMT",
+        "description": "基特·卡森电力合作社借氢能延续太阳能成功-能源电力 &nbsp;&nbsp; 至顶网"
       },
       {
         "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
@@ -254,22 +260,10 @@
         "description": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 &nbsp;&nbsp; 国际氢能网"
       },
       {
-        "title": "稳石氢能开平制造基地落成庆典暨全球首套大型氢基能源岛产品发布会圆满成功！ - 世纪新能源网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hRGlRMFVFb1FKY0Y4OUc1Qk5ETTVBMmhtcmVEVmZsbjFoQ3BpVzdsSnhDWnRUTzkyMmpGWjFRODhDNTZ6QXAwdGFEOVZsN1BhMHJfVg?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 06:21:53 GMT",
-        "description": "稳石氢能开平制造基地落成庆典暨全球首套大型氢基能源岛产品发布会圆满成功！ &nbsp;&nbsp; 世纪新能源网"
-      },
-      {
         "title": "第33届中国国际电力设备及技术展览会即将启幕 - 机器人大讲堂",
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ST2ZYYm14Sl9CbHlDWlJBbVlsWGFaOGVXa3Q5blg1bkxqZmxHa0ptWlZLeTNxS0ZOcHI3U1pyTVc2WTBUOUdWc21Pek9hQQ?oc=5",
         "pubDate": "Tue, 01 Dec 2026 21:35:22 GMT",
         "description": "第33届中国国际电力设备及技术展览会即将启幕 &nbsp;&nbsp; 机器人大讲堂"
-      },
-      {
-        "title": "瓦锡兰推出首个大型氢能发电厂 - Mining Review Africa",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGI3T2cxY3VaeEE1WG9IZ0R6eWJIcHZvdGM4dk92TElwNGNna0xhREpIOFRvMVZidWVhc3VHUkY4UlEzX1RsWnNxZVFQTGJYM1R0RHpoTlRBUnV6aGlWM1NPQ3h1TTNfMGd1a2w2VUxocVM5U2V3VXhad3VYNG01WmV3TVBhdEpjQkZKemlwZzFDU3NmNVZ1TVdoX1hxVlJlSGfSAaoBQVVfeXFMTlcwVWVPNU50cUN5RzZpdmxDRjJ5NmhsTmhBUEd6RmVZY3FjWkdSblY2bW1nNUkxcWtRdnZpeUc4OUJKYlROeDVxc3NvZ19ZbUFMZURKcDNReXBZaTVya2Q3SEZ5X0JITnliQ0hkTVZsd1czUzJrcVlkMmN4QzZCN2o1Mk1IakR0bmd4UTdCcTkycTh4WGhSR2p5UzYydlV4eG1iQjd5MFgxLVE?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 18:56:08 GMT",
-        "description": "瓦锡兰推出首个大型氢能发电厂 &nbsp;&nbsp; Mining Review Africa"
       },
       {
         "title": "氢能产业正走向“精选赛道” - 中国石化新闻网",
@@ -278,10 +272,16 @@
         "description": "氢能产业正走向“精选赛道” &nbsp;&nbsp; 中国石化新闻网"
       },
       {
-        "title": "基特·卡森电力合作社借氢能延续太阳能成功-能源电力 - 至顶网",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMzlYWUY0TUI5UTNvRldwejVxODJJTUR4Vl9iWjBZU2g4bkNNanAzeG14c2lHeXpzdUFFeWFPT0JfNTVNQWdod2NlSGZDa3NhejVUY093TW9ZcnVYWlRhYTcxTQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 08:44:10 GMT",
-        "description": "基特·卡森电力合作社借氢能延续太阳能成功-能源电力 &nbsp;&nbsp; 至顶网"
+        "title": "瓦锡兰推出首个大型氢能发电厂 - Mining Review Africa",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGI3T2cxY3VaeEE1WG9IZ0R6eWJIcHZvdGM4dk92TElwNGNna0xhREpIOFRvMVZidWVhc3VHUkY4UlEzX1RsWnNxZVFQTGJYM1R0RHpoTlRBUnV6aGlWM1NPQ3h1TTNfMGd1a2w2VUxocVM5U2V3VXhad3VYNG01WmV3TVBhdEpjQkZKemlwZzFDU3NmNVZ1TVdoX1hxVlJlSGfSAaoBQVVfeXFMTlcwVWVPNU50cUN5RzZpdmxDRjJ5NmhsTmhBUEd6RmVZY3FjWkdSblY2bW1nNUkxcWtRdnZpeUc4OUJKYlROeDVxc3NvZ19ZbUFMZURKcDNReXBZaTVya2Q3SEZ5X0JITnliQ0hkTVZsd1czUzJrcVlkMmN4QzZCN2o1Mk1IakR0bmd4UTdCcTkycTh4WGhSR2p5UzYydlV4eG1iQjd5MFgxLVE?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 18:56:08 GMT",
+        "description": "瓦锡兰推出首个大型氢能发电厂 &nbsp;&nbsp; Mining Review Africa"
+      },
+      {
+        "title": "国家能源局，拟立项48项氢基能源行业标准 - 碳索氢能网",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lZ1J2SUgwbG1xc2NJSVlhUm5LbGVnZFRZNlRnM0E4M256bnVQQVpYY2hUVGoxdEhuU0t4TEQ1S2NLWnB6aC1OanZXR2t3aUlBMVpUbEFrY2hHYmpTYUFz?oc=5",
+        "pubDate": "Thu, 30 Jul 2026 07:00:00 GMT",
+        "description": "国家能源局，拟立项48项氢基能源行业标准 &nbsp;&nbsp; 碳索氢能网"
       },
       {
         "title": "《“十五五”新型储能实施方案》发布 支持氢储能等前沿技术储备 - 21财经",
@@ -291,69 +291,69 @@
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-04 11:02 UTC"
+    "updated": "2026-12-04 21:59 UTC"
   },
   "hydrogen": {
     "items": [
       {
-        "title": "Italy's Simplifhy Ships 120kW AEM Electrolyser Equipment to Asia",
-        "link": "https://fuelcellsworks.com/2026/12/02/electrolyzer/italy-s-simplifhy-ships-120kw-aem-electrolyser-equipment-to-asia-after-four-month-build",
-        "pubDate": "Thu, 03 Dec 2026 16:57:13 GMT",
+        "title": "A Suitcase-Sized Solution to Hydrogen Production",
+        "link": "https://fuelcellsworks.com/2026/12/04/green-hydrogen/a-suitcase-sized-solution-to-hydrogen-production-e41069012",
+        "pubDate": "Fri, 04 Dec 2026 17:28:34 GMT",
         "description": "",
-        "title_cn": "意大利Simplifhy向亚洲发运120千瓦AEM电解槽设备"
+        "title_cn": "一个手提箱大小的制氢解决方案"
       },
       {
-        "title": "Tokyo Lays Out Pipeline Plans as Japan’s Hydrogen Artery Concept Moves to Its Core",
-        "link": "https://fuelcellsworks.com/2026/11/30/h2/tokyo-lays-out-pipeline-plans-as-japan-s-hydrogen-artery-concept-moves-to-its-core",
-        "pubDate": "Thu, 03 Dec 2026 16:45:27 GMT",
+        "title": "Lower Thames Crossing Deploys First Volvo A40 Electric Haulers with Hydrogen-Powered Charging",
+        "link": "https://fuelcellsworks.com/2026/11/29/h2/lower-thames-crossing-deploys-first-volvo-a40-electric-haulers-with-hydrogen-powered-charging",
+        "pubDate": "Fri, 04 Dec 2026 16:56:15 GMT",
         "description": "",
-        "title_cn": "随着日本的氢能动脉概念进入核心阶段，东京公布了管道计划"
+        "title_cn": "下泰晤士河隧道项目部署首批采用氢动力充电的沃尔沃A40电动运载车"
       },
       {
-        "title": "VIVIFY Technology Names DNV and Airborne Labs International to Independently Validate Pulsar™ Hydrogen Technology",
-        "link": "https://fuelcellsworks.com/2026/12/03/h2/vivify-technology-names-dnv-and-airborne-labs-international-to-independently-validate-pulsar-hydrogen-technology",
-        "pubDate": "Thu, 03 Dec 2026 16:40:35 GMT",
+        "title": "Iljin Hysolus Secures KRW3.56 Billion (US$2.69 Million) Order for 420-Bar Hydrogen Tube Trailers",
+        "link": "https://fuelcellsworks.com/2026/12/04/h2/iljin-hysolus-secures-krw3-56-billion-us-2-69-million-order-for-420-bar-hydrogen-tube-trailers",
+        "pubDate": "Fri, 04 Dec 2026 16:46:42 GMT",
         "description": "",
-        "title_cn": "VIVIFY Technology委任DNV和Airborne Labs International独立验证Pulsar™氢能技术"
+        "title_cn": "Iljin Hysolus斩获420巴氢气管式拖车的35.6亿韩元（269万美元）订单"
       },
       {
-        "title": "Hyundai Steel Signs MOU with KHNP for CCUS and Clean Hydrogen Technology Cooperation",
-        "link": "https://fuelcellsworks.com/2026/12/02/h2/hyundai-steel-signs-mou-with-khnp-for-ccus-and-clean-hydrogen-technology-cooperation",
-        "pubDate": "Thu, 03 Dec 2026 16:34:11 GMT",
+        "title": "Emmerich Companies Sign Agreements for Hydrogen Core Network Connections",
+        "link": "https://fuelcellsworks.com/2026/11/29/h2/emmerich-companies-sign-agreements-for-hydrogen-core-network-connections",
+        "pubDate": "Fri, 04 Dec 2026 16:42:24 GMT",
         "description": "",
-        "title_cn": "现代钢铁与KHNP签署CCUS和清洁氢能技术合作谅解备忘录"
+        "title_cn": "埃默里希多家公司签署氢能核心网络连接协议"
       },
       {
-        "title": "Germany to Open Two Hydrogen Refuelling Stations on December 9 to Support 35 Fuel-Cell Buses",
-        "link": "https://fuelcellsworks.com/2026/12/01/electrolyzer/germany-to-open-two-hydrogen-refuelling-stations-on-december-9-to-support-35-fuel-cell-buses",
-        "pubDate": "Thu, 03 Dec 2026 16:26:51 GMT",
+        "title": "Italy Begins Construction of Hydrogen Refuelling Station for Mountain Bus Routes in Abruzzo",
+        "link": "https://fuelcellsworks.com/2026/12/02/electrolyzer/italy-begins-construction-of-hydrogen-refuelling-station-for-mountain-bus-routes-in-abruzzo",
+        "pubDate": "Fri, 04 Dec 2026 16:40:34 GMT",
         "description": "",
-        "title_cn": "德国将于12月9日开设两座氢气加注站，为35辆燃料电池巴士提供支持"
+        "title_cn": "意大利开始为阿布鲁佐的山区巴士线路建设加氢站"
       },
       {
-        "title": "Hydrogen Producer Hycamite Wins European EIT Venture Award",
-        "link": "https://fuelcellsworks.com/2026/12/03/h2/hydrogen-producer-hycamite-wins-european-eit-venture-award",
-        "pubDate": "Thu, 03 Dec 2026 16:12:36 GMT",
+        "title": "Pushing Hydrogen to the Limit: GAZOO Racing Takes on “Dakar Mission 1000” At Dakar Rally 2027",
+        "link": "https://fuelcellsworks.com/2026/12/02/h2/pushing-hydrogen-to-the-limit-gazoo-racing-takes-on-dakar-mission-1000-at-dakar-rally-2027",
+        "pubDate": "Fri, 04 Dec 2026 16:39:12 GMT",
         "description": "",
-        "title_cn": "氢气生产商Hycamite荣获欧洲EIT创业奖"
+        "title_cn": "将氢能推向极限：GAZOO Racing 将在 2027 年达喀尔拉力赛上迎接“达喀尔 1000 挑战”"
       },
       {
-        "title": "China’s Fuel-Cell Vehicle Sales Collapse 65% as Hydrogen Truck Market Enters Policy Reset",
-        "link": "https://fuelcellsworks.com/2026/12/01/fuel-cells/china-s-fuel-cell-vehicle-sales-collapse-65-percent-as-hydrogen-truck-market-enters-policy-reset",
-        "pubDate": "Thu, 03 Dec 2026 16:04:44 GMT",
+        "title": "Study: Green Hydrogen Switch Could Cost Spanish Ceramic Plants Up to €560,000 Each",
+        "link": "https://fuelcellsworks.com/2026/12/04/h2/study-green-hydrogen-switch-could-cost-spanish-ceramic-plants-up-to-560-000-each",
+        "pubDate": "Fri, 04 Dec 2026 16:24:19 GMT",
         "description": "",
-        "title_cn": "随着氢能卡车市场进入政策调整期，中国燃料电池汽车销量暴跌65%"
+        "title_cn": "研究：西班牙陶瓷厂转向使用绿色氢能的成本可能高达每家56万欧元"
       },
       {
-        "title": "Fuel Cell and Hydrogen Energy Association Appoints Andy Marsh as Board Chair",
-        "link": "https://fuelcellsworks.com/2026/12/02/h2/fuel-cell-and-hydrogen-energy-association-appoints-andy-marsh-as-board-chair",
-        "pubDate": "Thu, 03 Dec 2026 15:57:04 GMT",
+        "title": "FAW Jiefang Rolls Out First J7 Hydrogen Fuel Cell Tractor Unit",
+        "link": "https://fuelcellsworks.com/2026/11/30/fuel-cells/faw-jiefang-rolls-out-first-j7-hydrogen-fuel-cell-tractor-unit",
+        "pubDate": "Fri, 04 Dec 2026 16:09:22 GMT",
         "description": "",
-        "title_cn": "燃料电池和氢能协会任命Andy Marsh为董事会主席"
+        "title_cn": "一汽解放推出首款J7氢燃料电池牵引车"
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-04 11:02 UTC"
+    "updated": "2026-12-04 21:59 UTC"
   },
   "papers": {
     "items": [
@@ -390,14 +390,14 @@
         "link": "https://arxiv.org/abs/2612.06255v1",
         "pubDate": "2026-12-03T18:44:55Z",
         "description": "Despite its ability to generate photorealistic scene reconstructions, 3D Gaussian Splatting (3DGS) SLAM still faces challenges in reliable camera tracking in scenes with limited texture or poor geometric structure. Recent approaches address degeneracies through Hessian analysis and additional constr",
-        "title_cn": "退化场景中 RGB-D 高斯斑点 SLAM 的聚类稳健信息融合"
+        "title_cn": "退化场景中 RGB-D 高斯点渲染 SLAM 的聚类稳健信息融合"
       },
       {
         "title": "Probing Regular Black Holes Through Their Explosions",
         "link": "https://arxiv.org/abs/2612.06246v1",
         "pubDate": "2026-12-03T18:41:01Z",
         "description": "The Schwarzschild metric, which describes the spacetime of a non-rotating, uncharged black hole, has a curvature singularity at the origin. Proposals to regularise this singularity modify the event horizon and the predicted Hawking radiation spectra. In this work we consider the regularised Bardeen,",
-        "title_cn": "通过爆炸探测普通黑洞"
+        "title_cn": "通过爆炸来探测常规黑洞"
       },
       {
         "title": "Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking",
@@ -418,7 +418,7 @@
         "link": "https://arxiv.org/abs/2612.06203v1",
         "pubDate": "2026-12-03T18:17:59Z",
         "description": "Large Language Models (LLMs) have recently shown promise for automating requirements-test (RT) trace generation, a task that supports software maintenance and evolution by maintaining alignment between requirements and testing artifacts. However, the computational cost of deploying full-precision LL",
-        "title_cn": "通过量化大语言模型（LLM）实现高性价比的要求-测试对齐维护"
+        "title_cn": "通过量化 LLM 实现高性价比的要求-测试对齐"
       },
       {
         "title": "Gaia Data Release 4. Content and Properties",
@@ -429,7 +429,7 @@
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-04 11:02 UTC"
+    "updated": "2026-12-04 21:59 UTC"
   },
   "policy_nea": {
     "items": [
@@ -483,7 +483,7 @@
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-04 11:02 UTC"
+    "updated": "2026-12-04 21:59 UTC"
   },
   "policy_ndrc": {
     "items": [
@@ -530,13 +530,13 @@
         "description": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” &nbsp;&nbsp; 新京报"
       },
       {
-        "title": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 - 国际新能源网",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PZVl2TGxsM1NlVmkzUGRhbVkwVTFFSEkwYm1faGJMRkcwMmhMNjQ0ZzdKX21MdTZCNGJnYVFwalFwVWpXUE95azJydGp2S2JhVzh0TXVNOHJzcXptZkJtek1QY2hvNFZy?oc=5",
-        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-        "description": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 &nbsp;&nbsp; 国际新能源网"
+        "title": "7省8.8GW绿电直连示范项目，中石油、国电投规模最大！ - 雪球",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBseGdZcjhBcFk1NENXSFVMWmNWVEJpQ0dBZUpNS1B6QUMxMndReWlkNGUzWlNTeFlrVWNIWmJLNnZYSDU1Y29kbGVWQ0lpb2xo?oc=5",
+        "pubDate": "Thu, 05 Mar 2026 08:00:00 GMT",
+        "description": "7省8.8GW绿电直连示范项目，中石油、国电投规模最大！ &nbsp;&nbsp; 雪球"
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-04 11:02 UTC"
+    "updated": "2026-12-04 21:59 UTC"
   }
 }
