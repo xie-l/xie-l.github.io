@@ -2,11 +2,18 @@
   "tech": {
     "items": [
       {
+        "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+        "link": "https://www.nature.com/articles/d41586-026-03994-0",
+        "pubDate": "2026-12-05",
+        "description": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+        "title_cn": "OpenAI宣称在数学领域取得又一项突破，人工智能成功证明庞加莱猜想"
+      },
+      {
         "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
         "link": "https://www.nature.com/articles/s41586-026-11503-6",
         "pubDate": "2026-12-04",
         "description": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-        "title_cn": "作者勘误：赝直接带隙半导体中的延迟电子-空穴复合"
+        "title_cn": "作者勘误：准直接带隙半导体中的延迟电子-空穴复合"
       },
       {
         "title": "What’s going on with AI and Internet encryption?",
@@ -20,7 +27,7 @@
         "link": "https://www.nature.com/articles/d41586-026-03915-1",
         "pubDate": "2026-12-04",
         "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
-        "title_cn": "一颗罕见的逃逸脉冲星正飞速远离其诞生地"
+        "title_cn": "一颗罕见的逃逸脉冲星疾速远离其诞生地"
       },
       {
         "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
@@ -48,75 +55,96 @@
         "link": "https://www.nature.com/articles/d41586-026-03759-9",
         "pubDate": "2026-12-04",
         "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03759-9 Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.",
-        "title_cn": "“学术蝗虫”正蜂拥而至会议午餐桌。但他们有在听讲座吗？"
-      },
-      {
-        "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
-        "link": "https://www.nature.com/articles/d41586-026-03976-2",
-        "pubDate": "2026-12-04",
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03976-2 The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
-        "title_cn": "超级厄尔尼诺现象正值高峰期——2027年的预测不祥"
+        "title_cn": "“学术蝗虫”正在蜂拥而至，占领会议午餐桌。但他们有在听讲座吗？"
       }
     ],
     "source": "Nature",
-    "updated": "2026-12-05 03:38 UTC"
+    "updated": "2026-12-05 16:20 UTC"
   },
   "tech_cn": {
     "items": [
       {
-        "title": "“最伟大游戏改编电影”：曝索尼 / 任天堂满意《塞尔达传说》真人电影",
-        "link": "https://www.ithome.com/1/037/376.htm",
-        "pubDate": "Sat, 05 Dec 2026 03:22:48 GMT",
-        "description": "IT之家 12 月 5 日消息，在意大利索伦托举行的“电影专业日”活动， 索尼和任天堂对《塞尔达传说》真人电影的表现感到满意。 发行方 Eagle Pictures 向业界推介该片时， 将这部作品形容为“史诗级”，并称其“可能是有史以来最伟大的游戏改编电影”。 《塞尔达传说》真人电影由任天堂、Arad Productions 与索尼影业共同推进，索尼影业负责全球院线发行。据报道，任天堂与索尼方面对影片的最终呈现感到满意。 影片正式定名为《塞尔达传说》，将基于任天堂经典动作冒险游戏系列的世界观、故事与创意进行原创改编，并非直接改编某一单款游戏。任天堂此前确认，影片将于 2027 年 4 月 30"
+        "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
+        "link": "https://www.ithome.com/1/037/558.htm",
+        "pubDate": "Sat, 05 Dec 2026 15:38:49 GMT",
+        "description": "IT之家 12 月 5 日消息，中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。 这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。相关成果于 12 月 4 日发表于《科学》（Science）。 ▲ 基于“Patch”的表面码逻辑操作架构：数据 Patch 存储逻辑比特，辅助 Patch 承担路由与联合测量，魔术态工厂提供非 Clifford 资源；绿色实线框为本工作演示的容错原语层与克利福德门集 据中国科学技术大学介绍，容错通用量子计算机需要先通过量子"
       },
       {
-        "title": "路透社：英伟达 CEO 黄仁勋 12 月 10 日将再赴国会作证",
-        "link": "https://www.ithome.com/1/037/375.htm",
-        "pubDate": "Sat, 05 Dec 2026 03:07:03 GMT",
-        "description": "IT之家 12 月 5 日消息，路透社今天（12 月 5 日）发布博文， 报道称英伟达首席执行官黄仁勋将于 12 月 10 日出席美国众议院情报委员会举行的闭门听证会。 这是他近期在国会山接受的第三次质询 ，外界关注其个人关系、公司治理，以及英伟达先进 AI 芯片出口等相关问题。 IT之家此前报道，黄仁勋分别于美国当地时间 12 月 1 日、12 月 3 日参加听证会，接受美国众议院、参议院等问询。"
+        "title": "华为何刚：鸿蒙终端设备数突破一亿是全新起点，将持续加码鸿蒙投入",
+        "link": "https://www.ithome.com/1/037/557.htm",
+        "pubDate": "Sat, 05 Dec 2026 15:29:57 GMT",
+        "description": "IT之家 12 月 5 日消息，华为董事、终端 BG CEO 何刚今日发文称，鸿蒙终端设备数突破一亿是全新起点， 华为将持续加码鸿蒙投入 。 IT之家注意到，今年 11 月 24 日，华为鸿蒙 HarmonyOS 终端设备数官宣破亿。针对“鸿蒙终端设备数量突破 1 亿台，对鸿蒙生态发展意味着什么？这个里程碑为何有意义？”这一问题，华为官方在官网中也给出了解答： 这标志着鸿蒙生态跨越规模临界点，已融入日常生活，深入千行百业，进入发展新阶段。这是由众多合作伙伴、开发者协同攻坚和集体冲锋的结果，他们将中国互联网的应用创新、用户服务和商业实践带入了鸿蒙，奠定了生态可持续发展的基础。 ▲ IT之家开箱："
       },
       {
-        "title": "卡普空内地首家官方直营周边旗舰店“上海卡普空中心”将于 12 月 14 日停止营业",
-        "link": "https://www.ithome.com/1/037/374.htm",
-        "pubDate": "Sat, 05 Dec 2026 03:07:00 GMT",
-        "description": "IT之家 12 月 5 日消息，上海卡普空中心发文，宣布因门店运营安排调整，将于 12 月 14 日正式停止营业。 公开信息显示，上海卡普空中心是卡普空（CAPCOM）在中国内地开设的首家官方直营周边旗舰店，也是其日本本土以外的第一家海外实体店铺。该店于 2023 年 6 月 28 日正式开业，坐落于上海市黄浦区南京西路 2-68 号新世界城 4 楼 B08。 作为卡普空粉丝的线下圣地，该店主要售卖卡普空旗下众多经典游戏 IP 的正版官方周边，涵盖《怪物猎人》《生化危机》《逆转裁判》《街头霸王》《鬼泣》及《洛克人》等热门系列。"
+        "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+        "link": "https://www.ithome.com/1/037/556.htm",
+        "pubDate": "Sat, 05 Dec 2026 15:15:29 GMT",
+        "description": "IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。 根据起诉书，居民们表示， 60 多台燃气发电机发出持续的轰鸣声，堪比“喷气发动机” ，在夜间尤为明显。 提起诉讼的三名房主之一杰森 · 埃尔南德斯（Jason Hernandez）住在距离该设施约 1.2 公里的地方。起诉书称，尽管他已尽力对房间进行隔音处理，他和五岁的女儿仍难以入睡。 这项于周三提起的联邦集体诉讼指控微软、DataOne 和 Nebius 未能控制位于瓦恩兰（Vineland）的这座 3"
       },
       {
-        "title": "台积电回应“对美投资追加 1000 亿美元”：未新增投资承诺",
-        "link": "https://www.ithome.com/1/037/373.htm",
-        "pubDate": "Sat, 05 Dec 2026 02:55:52 GMT",
-        "description": "IT之家 12 月 5 日消息，路透社今天（12 月 5 日）发布博文，报道称台积电回应“对美投资追加 1,000 亿美元 （IT之家注：现汇率约合 6,680.6 亿元人民币） ”消息， 表示目前官方公布的在美投资总额仍为 2,650 亿美元 （现汇率约合 1.77 万亿元人民币） ，并未新增投资承诺。 在台积电亚利桑那州厂区扩建暨第五期工程动土典礼上，美国总统特朗普表示新启动的南厂区，将让台积电在亚利桑那州的总投资达到 3,650 亿美元 （现汇率约合 2.44 万亿元人民币） ，并称其为美国史上规模最大的工业投资案。 台积电董事长兼总裁魏哲家在致词时提到，公司曾在今年 7 月宣布追加 1"
+        "title": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年",
+        "link": "https://www.ithome.com/1/037/555.htm",
+        "pubDate": "Sat, 05 Dec 2026 15:11:48 GMT",
+        "description": "IT之家 12 月 5 日消息，Windows XP 经典壁纸的拍摄者查尔斯 · 奥里尔（Charles O'Rear）于 11 月 17 日在北卡罗来纳州亨德森维尔（Hendersonville）因癌症病逝，享年 84 岁。 据《圣海伦娜星报》（St. Helena Star）当地时间 12 月 3 日报道，奥里尔曾是圣海伦娜居民，以拍摄 Windows XP 默认壁纸《Bliss》（原名《Bucolic Green Hills》）而闻名。 这张照片拍摄于 1996 年 1 月。奥里尔当时驱车前往加州马林县看望妻子拉金，途中在索诺玛县被一片连绵的翠绿山丘吸引，用玛米亚（Mamiya）RZ67"
       },
       {
-        "title": "“人生第一辆宝马”BMW Baby Racer 童车亮相：新世代设计加持，动力靠双腿蹬地",
-        "link": "https://www.ithome.com/1/037/371.htm",
-        "pubDate": "Sat, 05 Dec 2026 02:53:49 GMT",
-        "description": "IT之家 12 月 5 日消息，宝马正逐步将 Neue Klasse 新世代设计语言应用于旗下更多车型，从 i3、iX3、iX4 到 2027 款 X5 SUV 均采用了这套设计，幼儿玩具车也不例外。 今年圣诞及元旦期间的“假日购物季”中，宝马推出了新款 BMW Baby Racer 儿童骑乘车。这款迷你座驾面向 12 至 36 个月大的儿童 ，适用体重上限为 23kg。 车辆没有踏板和电动机，只能靠孩子 双腿蹬地 前进。尽管如此，该车依旧配备了大尺寸方向盘、柔软坐垫，前后两端还可选装功能灯。 BMW Baby Racer 最早于 2001 年问世，此后分别在 2009 年、2018 年和 2"
+        "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰",
+        "link": "https://www.ithome.com/1/037/554.htm",
+        "pubDate": "Sat, 05 Dec 2026 14:59:24 GMT",
+        "description": "IT之家 12 月 5 日消息，据央视新闻报道，12 月 3 日至 4 日，2026 国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026 版）》显示，依托国内产能稳步抬升、能源自给水平持续提高，我国一次能源需求将在 2035 年达到 52 亿吨标油的峰值， 2060 年能源自给率提升至 95% 。 IT之家从报道获悉，今年前三季度，我国能源安全保障能力持续增强，煤炭、原油、天然气产供储体系更加健全，能源进口多元可控。原煤产量 34.5 亿吨，原油产量 1.65 亿吨，天然气产量 1967 亿立方米，与全球近 50 个国家开展油气贸易合作。 国家能源局国际合作司司长魏晓威"
       },
       {
-        "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
-        "link": "https://www.ithome.com/1/037/370.htm",
-        "pubDate": "Sat, 05 Dec 2026 02:38:26 GMT",
-        "description": "IT之家 12 月 5 日消息，科技媒体 Windows Latest 昨日（12 月 4 日）发布博文，报道称在接受记者乔安娜 · 斯特恩（Joanna Stern）采访时， 微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示已“氛围编程”（vibe-code）一款原生 Windows 11 应用程序。 IT之家附上相关视频如下： 在采访中，纳德拉表示自己没有编写任何代码，仅通过提示词让本地模型完成开发，可整合其 CRM、Outlook 邮件与待办清单，是他“梦想中的待办事项应用”。 该应用会扫描过去 24 小时的邮件，提取他人等待其跟进的事项；演示中，它通过微软 Work "
+        "title": "国产科幻动画《灵笼：落子无悔》前瞻 PV 发布：承接第二季剧情，2027 年 B 站独播",
+        "link": "https://www.ithome.com/1/037/553.htm",
+        "pubDate": "Sat, 05 Dec 2026 14:58:11 GMT",
+        "description": "IT之家 12 月 5 日消息，国产科幻动画《灵笼》全新主线篇章《灵笼：落子无悔》前瞻 PV 今日正式发布。 该作品由哔哩哔哩与艺画开天联合出品，剧情承接《灵笼》第二季结局，已确认将于 2027 年下半年在 B 站独播。 根据官方公布的剧情简介，第二季收官后，龙骨村已经锁定雨燕号的坠落地点，并发现马克的踪迹。车队即将驶入一片陌生区域，当地的玛娜生态呈现出此前未曾出现过的新形态。 《灵笼：落子无悔》将以车队成员的视角展开故事，讲述他们在末日绝境中的选择。官方介绍称，新篇章将继续围绕人类生存、个体情感与文明延续等主题展开。 此次推出的《灵笼：落子无悔》属于第二季结束后的全新主线剧情，并非番外篇。前"
       },
       {
-        "title": "英伟达 CEO 黄仁勋披露公司交易决策机制：每年评估 50 至 100 家公司",
-        "link": "https://www.ithome.com/1/037/369.htm",
-        "pubDate": "Sat, 05 Dec 2026 02:36:15 GMT",
-        "description": "IT之家 12 月 5 日消息，据彭博社报道，英伟达 CEO 黄仁勋进一步介绍了公司的交易决策机制，并透露自己经常亲自参与其中。 根据当地时间 4 日公布的会议记录，黄仁勋在接受美国众议院两个委员会闭门问询时披露，英伟达每年会 评估大约 50 至 100 家公司 。 通常情况下， 熟悉细分市场的员工会率先发掘机会 ，黄仁勋本人也相当频繁地参与这一过程。 英伟达通过直接投资和其他方式支持着广泛的企业网络，在人工智能生态系统中占据核心位置。围绕黄仁勋近期丑闻，外界关注的焦点之一是英伟达是否会调整投资策略。 黄仁勋向来以亲力亲为闻名，直接向他汇报的下属有数十人。本周早些时候，他在接受美国众议院高层成"
+        "title": "123 云盘回应会员改版：按需购买、拒绝多花冤枉钱，基础套餐包月从 18 元降至 15 元",
+        "link": "https://www.ithome.com/1/037/552.htm",
+        "pubDate": "Sat, 05 Dec 2026 14:32:17 GMT",
+        "description": "IT之家 12 月 5 日消息，123 云盘于 12 月 1 日宣布对会员体系进行改版，免费用户不再默认获得每月免费下载流量，需购买套餐或做任务拿权益。 123 云盘官方昨日发文，对此次改版进行了讲解。首先，123 云盘商品中心将原有的 VIP 一口价模式调整为多种权益套餐，分为基础套餐、分发套餐和仓储套餐三类，旨在让用户按实际需求购买，避免为闲置功能付费。 针对轻度使用人群，123 云盘基础套餐连续包月价格为 15 元，相比原有 VIP 的 18 元有所下调。该套餐提供 10TB 自用空间、每月 500GB 自用下载和 1TB 离线下载流量，支持 3 台设备同时登录及上传下载不限速。 面向有"
       },
       {
-        "title": "最高涨 9.1%：苹果美国调整部分 Mac 的 AppleCare+ 订阅费用",
-        "link": "https://www.ithome.com/1/037/368.htm",
-        "pubDate": "Sat, 05 Dec 2026 02:21:58 GMT",
-        "description": "IT之家 12 月 5 日消息，科技媒体 MacRumors 昨日（12 月 4 日）发布博文，报道称苹果在美国上调 AppleCare+ for Mac 服务价格，大部分每月增加 0.50 美元、每年增加 5 美元，不过部分旧款机型的固定期限套餐则出现明显降价。 IT之家援引博文介绍，对上相关 AppleCare+ for Mac 服务价格涨价情况如下： 机型 原月付价格 现月付价格 月付增幅 原年付价格 现年付价格 年付增幅 iMac（M1、M3、M4） 6.49 美元 6.99 美元 0.50 美元，约 7.7% 64.99 美元 69.99 美元 5 美元，约 7.7% Mac Stu"
+        "title": "SK on 电池拟出售常州合资厂股权，在华基地仅剩盐城",
+        "link": "https://www.ithome.com/1/037/551.htm",
+        "pubDate": "Sat, 05 Dec 2026 14:27:11 GMT",
+        "description": "IT之家 12 月 5 日消息，据韩联社报道，韩国电池行业 4 日消息，SK 集团旗下电池公司 SK on 于今年 8 月签署协议，拟以 3.36 亿元人民币出售其所持有的北京电控爱思开科技有限公司（简称“电控爱思开科技”）全部 49% 股权。交易完成后，SK on 在华生产基地将仅剩盐城一处。 IT之家从报道获悉，电控爱思开科技由 SK on 与北汽集团于 2013 年合资成立。该公司 2019 年在常州建成的工厂， 是 SK 集团在华首个电芯生产基地 。此次股权转让的买方为北汽集团设立的特殊目的公司。SK on 表示，交易手续仍在办理中。交割完成后，电控爱思开科技将由北汽集团全资持有。 报"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-05 03:38 UTC"
+    "updated": "2026-12-05 16:20 UTC"
   },
   "energy_intl": {
     "items": [
+      {
+        "title": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
+        "link": "https://cleantechnica.com/2026/12/05/africas-growing-electric-motorcycle-manufacturing-sector-is-driving-increased-local-component-contribution-creating-much-needed-jobs-and-lowering-costs-for-riders/",
+        "pubDate": "Sat, 05 Dec 2026 14:49:40 +0000",
+        "description": "The total addressable market for electrification of Africa’s motorcycle sector is massive. With over 30 million internal combustion engine motorcycles operating across the major motorcycle markets stretching from East Africa to West Africa, the motorcycle sector naturally became the first port of ca",
+        "title_cn": "非洲不断发展的电动摩托车制造行业正在推动当地零部件的贡献增加，创造急需的就业机会，并降低骑行者的成本"
+      },
+      {
+        "title": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test",
+        "link": "https://cleantechnica.com/2026/12/05/h2haul-hydrogen-truck-trial-commercial-failure/",
+        "pubDate": "Sat, 05 Dec 2026 14:47:29 +0000",
+        "description": "Europe&#8217;s H2Haul project failed to demonstrate commercially viable hydrogen trucking. It had a €28.1 million budget, took 95 months instead of the planned 60, and reported barely one-fifth of the driving target its own coordinator had identified as evidence of viability. The weak result persist",
+        "title_cn": "欧洲耗资2800万欧元的氢能卡车试验姗姗来迟、利用不足，且商业测试失败"
+      },
+      {
+        "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+        "link": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
+        "pubDate": "Sat, 05 Dec 2026 13:45:18 +0000",
+        "description": "Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles. Uber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas Strip and curbside service in the city’s thriving Downtown district, as well as other popular shoppin",
+        "title_cn": "Motional 自动驾驶出租车现已在拉斯维加斯通过优步平台提供全无人驾驶服务"
+      },
+      {
+        "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
+        "link": "https://cleantechnica.com/2026/12/04/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
+        "pubDate": "Sat, 05 Dec 2026 04:21:11 +0000",
+        "description": "Hyundai Motor’s first new plant in Korea in 30 years signals a new era for Ulsan, with annual capacity of up to 200,000 electric vehicles The KRW 2.6 trillion facility will serve as a core manufacturing base for future mobility, helping lead the next phase of electrification Mass production began ..",
+        "title_cn": "现代汽车完成蔚山电动汽车工厂的建设，引领未来出行制造创新"
+      },
       {
         "title": "NIO Sales Down 5%",
         "link": "https://cleantechnica.com/2026/12/04/nio-sales-down-5/",
@@ -129,7 +157,7 @@
         "link": "https://cleantechnica.com/2026/12/04/xpeng-sales-soar-63-shattering-previous-monthly-best/",
         "pubDate": "Sat, 05 Dec 2026 01:56:48 +0000",
         "description": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh, and by the way, October&#8217;s sales were far and away a monthly best ... [continued] The post XPEN",
-        "title_cn": "小鹏汽车销量飙升 63%，打破此前单月最佳纪录！"
+        "title_cn": "小鹏汽车销量飙升 63%，打破了此前的单月最佳纪录！"
       },
       {
         "title": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
@@ -144,38 +172,10 @@
         "pubDate": "Sat, 05 Dec 2026 00:30:51 +0000",
         "description": "T&#38;E calls on progressive states to step into the vacuum and build a coalition of the willing, as talks break down at the International Maritime Organization under US pressure. LONDON — Shipping decarbonisation cannot wait for the IMO, says T&#38;E as efforts to adopt a binding global net-zero fr",
         "title_cn": "“土拨鼠日”气候谈判让航运业陷入迷茫"
-      },
-      {
-        "title": "EU-UK TCA: The Failed Litmus Test for “Made in Europe”",
-        "link": "https://cleantechnica.com/2026/12/04/eu-uk-tca-the-failed-litmus-test-for-made-in-europe/",
-        "pubDate": "Sat, 05 Dec 2026 00:19:50 +0000",
-        "description": "The EU Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicles. The European Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicl",
-        "title_cn": "《欧盟-英国贸易和合作协定》：“欧洲制造”的试金石考验失败"
-      },
-      {
-        "title": "Trump Pardons 9 More Diesel Mechanics Convicted of Tampering with Truck Pollution Controls",
-        "link": "https://cleantechnica.com/2026/12/04/trump-pardons-9-more-diesel-mechanics-convicted-of-tampering-with-truck-pollution-controls/",
-        "pubDate": "Sat, 05 Dec 2026 00:11:23 +0000",
-        "description": "WASHINGTON, D.C. — President Trump has pardoned nine more diesel mechanics convicted of tampering with pollution controls on heavy-duty trucks, adding to a growing list of individuals he has granted clemency for undermining clean air protections. Among the latest recipients is a developer whose emis",
-        "title_cn": "特朗普赦免了另外9名因篡改卡车污染控制装置而被定罪的柴油机修工"
-      },
-      {
-        "title": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
-        "link": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
-        "pubDate": "Sat, 05 Dec 2026 00:02:00 +0000",
-        "description": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their perfor",
-        "title_cn": "捕捉树突的形成过程：芯片式EPR为电池研究打开一扇新窗口"
-      },
-      {
-        "title": "XPENG Improves Driver Efficiency With Turing AI Co-Driving & VLA Adaptive Deceleration",
-        "link": "https://cleantechnica.com/2026/12/04/xpeng-improves-driver-efficiency-with-turing-ai-co-driving-vla-adaptive-deceleration/",
-        "pubDate": "Fri, 04 Dec 2026 21:03:20 +0000",
-        "description": "By applying a level of intelligence, XPENG is improving the efficiency of human drivers. The combination of Turing AI Co-driving and VLA Adaptive Deceleration promises real world efficiency gains that can potentially live up to or even exceed official range ratings. As many hyper milers know, the mo",
-        "title_cn": "小鹏汽车通过图灵 AI 辅助驾驶和 VLA 自适应减速提升驾驶员效率"
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-05 03:38 UTC"
+    "updated": "2026-12-05 16:20 UTC"
   },
   "energy": {
     "items": [
@@ -219,7 +219,7 @@
         "link": "https://www.nature.com/articles/s41560-026-02158-8",
         "pubDate": "2026-11-27",
         "description": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02158-8 Direct air capture integrated with electrosynthesis to produce fuels and chemicals is hindered by high energy consumption and limited operational lifetimes. Here the authors identify proton management as crucial for st",
-        "title_cn": "调控质子转移以实现从空气中稳定、高效地捕获反应性CO 2"
+        "title_cn": "调控质子转移以实现从空气中稳定高效地捕获反应性CO 2"
       },
       {
         "title": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries",
@@ -237,16 +237,10 @@
       }
     ],
     "source": "Nature Energy",
-    "updated": "2026-12-05 03:38 UTC"
+    "updated": "2026-12-05 16:20 UTC"
   },
   "energy_cn": {
     "items": [
-      {
-        "title": "国富氢能ALK+PEM系统落地马来西亚TNB绿氢示范项目 - 世纪新能源网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OUVZwU28zc2YxZklia1lmcGpLSDgwX2VkTlZuYUlLWC1YWXUtSmRaZmFfYllNVEdOUnV0dWF6eEVRTXZIcDNnRzNMMHFtLXJrOE5Mcg?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 14:59:47 GMT",
-        "description": "国富氢能ALK+PEM系统落地马来西亚TNB绿氢示范项目 &nbsp;&nbsp; 世纪新能源网"
-      },
       {
         "title": "基特·卡森电力合作社借氢能延续太阳能成功-能源电力 - 至顶网",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMzlYWUY0TUI5UTNvRldwejVxODJJTUR4Vl9iWjBZU2g4bkNNanAzeG14c2lHeXpzdUFFeWFPT0JfNTVNQWdod2NlSGZDa3NhejVUY093TW9ZcnVYWlRhYTcxTQ?oc=5",
@@ -258,6 +252,12 @@
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KV05tLW1mZG5zNlp6NE96dEIwNmh1RWZTcnFQeVhTYnh0YW1ncXlIWno5dlY1X19rbmtmUFdJUlhrQS1hR1d4VDUzamZXZGRYSHpPQw?oc=5",
         "pubDate": "Mon, 30 Nov 2026 04:08:58 GMT",
         "description": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 &nbsp;&nbsp; 国际氢能网"
+      },
+      {
+        "title": "国富氢能ALK+PEM系统落地马来西亚TNB绿氢示范项目 - 世纪新能源网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OUVZwU28zc2YxZklia1lmcGpLSDgwX2VkTlZuYUlLWC1YWXUtSmRaZmFfYllNVEdOUnV0dWF6eEVRTXZIcDNnRzNMMHFtLXJrOE5Mcg?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 14:59:47 GMT",
+        "description": "国富氢能ALK+PEM系统落地马来西亚TNB绿氢示范项目 &nbsp;&nbsp; 世纪新能源网"
       },
       {
         "title": "氢能产业正走向“精选赛道” - 中国石化新闻网",
@@ -272,12 +272,6 @@
         "description": "国家能源局，拟立项48项氢基能源行业标准 &nbsp;&nbsp; 碳索氢能网"
       },
       {
-        "title": "瓦锡兰推出首个大型氢能发电厂 - Mining Review Africa",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGI3T2cxY3VaeEE1WG9IZ0R6eWJIcHZvdGM4dk92TElwNGNna0xhREpIOFRvMVZidWVhc3VHUkY4UlEzX1RsWnNxZVFQTGJYM1R0RHpoTlRBUnV6aGlWM1NPQ3h1TTNfMGd1a2w2VUxocVM5U2V3VXhad3VYNG01WmV3TVBhdEpjQkZKemlwZzFDU3NmNVZ1TVdoX1hxVlJlSGfSAaoBQVVfeXFMTlcwVWVPNU50cUN5RzZpdmxDRjJ5NmhsTmhBUEd6RmVZY3FjWkdSblY2bW1nNUkxcWtRdnZpeUc4OUJKYlROeDVxc3NvZ19ZbUFMZURKcDNReXBZaTVya2Q3SEZ5X0JITnliQ0hkTVZsd1czUzJrcVlkMmN4QzZCN2o1Mk1IakR0bmd4UTdCcTkycTh4WGhSR2p5UzYydlV4eG1iQjd5MFgxLVE?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 18:56:08 GMT",
-        "description": "瓦锡兰推出首个大型氢能发电厂 &nbsp;&nbsp; Mining Review Africa"
-      },
-      {
         "title": "《“十五五”新型储能实施方案》发布 支持氢储能等前沿技术储备 - 21财经",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONTktV0tlR2hxSElmMXUycnA3VW5zRkpyaWlYcWRROGhOTTZqR1dQb3g3MUxTVEF1T1E4ak9pM2dTNmM0LVhadFJ0MXllTEpXd1RZNGVsWjFfMklPaEppTEs4YlhEelhhX1N5R0czUUc1VzNtRzJEaExDeTV5VkdHYmtVcW81TjB0V0dUQTBqYw?oc=5",
         "pubDate": "Sat, 14 Nov 2026 08:06:46 GMT",
@@ -288,10 +282,16 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnLTdQNmhtdjBOTjJ0dzFFWDVnNDFPVE05Y1QwODNHMVVuQmJPTmw5bnJlYi02TUxTYVpVNEJNdGJnV2Y1eWhwSW1qVElscEZTLTNUQUNaemlfbTMySE0xTVJXRzlra2x0NU00UTJUQy1tNTNhQU9PRkE5QjU4eG8?oc=5",
         "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
         "description": "全球氢能产业迈向规模化应用关键期（国际视点） &nbsp;&nbsp; 人民日报"
+      },
+      {
+        "title": "填补行业空白！可再生能源电解水制氢专项国家标准发布 - 中国能源新闻网",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PcFhrcElTZkwxaVVDeEdpWjB5dmZpS1dIbFJuQzJlcndQV0tIYm5UcDN2OGN0WUUzOW8yN09jYkxObVp2RFJIemY5aFFaWW9OVW1mWEx1SkNMRmlLTDhLVDVHRlJmdmpXNVdqQXJR?oc=5",
+        "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+        "description": "填补行业空白！可再生能源电解水制氢专项国家标准发布 &nbsp;&nbsp; 中国能源新闻网"
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-05 03:38 UTC"
+    "updated": "2026-12-05 16:20 UTC"
   },
   "hydrogen": {
     "items": [
@@ -328,21 +328,21 @@
         "link": "https://fuelcellsworks.com/2026/12/02/electrolyzer/italy-begins-construction-of-hydrogen-refuelling-station-for-mountain-bus-routes-in-abruzzo",
         "pubDate": "Fri, 04 Dec 2026 16:40:34 GMT",
         "description": "",
-        "title_cn": "意大利开始为阿布鲁佐的山区巴士线路建设加氢站"
+        "title_cn": "意大利开始为阿布鲁佐的山区巴士线路建设氢能加注站"
       },
       {
         "title": "Pushing Hydrogen to the Limit: GAZOO Racing Takes on “Dakar Mission 1000” At Dakar Rally 2027",
         "link": "https://fuelcellsworks.com/2026/12/02/h2/pushing-hydrogen-to-the-limit-gazoo-racing-takes-on-dakar-mission-1000-at-dakar-rally-2027",
         "pubDate": "Fri, 04 Dec 2026 16:39:12 GMT",
         "description": "",
-        "title_cn": "将氢能推向极限：TOYOTA GAZOO Racing 将在 2027 年达喀尔拉力赛上迎接“达喀尔 1000 挑战”"
+        "title_cn": "将氢能推向极限：GAZOO Racing 将在 2027 年达喀尔拉力赛上迎接“达喀尔 1000 挑战”"
       },
       {
         "title": "Study: Green Hydrogen Switch Could Cost Spanish Ceramic Plants Up to €560,000 Each",
         "link": "https://fuelcellsworks.com/2026/12/04/h2/study-green-hydrogen-switch-could-cost-spanish-ceramic-plants-up-to-560-000-each",
         "pubDate": "Fri, 04 Dec 2026 16:24:19 GMT",
         "description": "",
-        "title_cn": "研究：西班牙陶瓷厂转向使用绿氢的成本可能高达每家56万欧元"
+        "title_cn": "研究：西班牙陶瓷厂转向使用绿色氢能的成本可能高达每家56万欧元"
       },
       {
         "title": "FAW Jiefang Rolls Out First J7 Hydrogen Fuel Cell Tractor Unit",
@@ -353,7 +353,7 @@
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-05 03:38 UTC"
+    "updated": "2026-12-05 16:20 UTC"
   },
   "papers": {
     "items": [
@@ -383,21 +383,21 @@
         "link": "https://arxiv.org/abs/2612.06278v1",
         "pubDate": "2026-12-03T18:52:56Z",
         "description": "Minimizing the pointwise maximum of a finite family of strongly convex and smooth functions is a central problem in nonsmooth optimization and worst-case machine learning. Existing first-order approaches face a fundamental dilemma: smoothing techniques, such as Nesterov smoothing, suffer from an app",
-        "title_cn": "强凸最大函数的次微分下降法：常步长、两阶段收敛速度和度量缩放"
+        "title_cn": "强凸最大函数的次微分下降法：常数步长、两阶段收敛速率和度量缩放"
       },
       {
         "title": "Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes",
         "link": "https://arxiv.org/abs/2612.06255v1",
         "pubDate": "2026-12-03T18:44:55Z",
         "description": "Despite its ability to generate photorealistic scene reconstructions, 3D Gaussian Splatting (3DGS) SLAM still faces challenges in reliable camera tracking in scenes with limited texture or poor geometric structure. Recent approaches address degeneracies through Hessian analysis and additional constr",
-        "title_cn": "退化场景中 RGB-D 高斯点渲染 SLAM 的聚类稳健信息融合"
+        "title_cn": "退化场景中 RGB-D 高斯斑点 SLAM 的聚类稳健信息融合"
       },
       {
         "title": "Probing Regular Black Holes Through Their Explosions",
         "link": "https://arxiv.org/abs/2612.06246v1",
         "pubDate": "2026-12-03T18:41:01Z",
         "description": "The Schwarzschild metric, which describes the spacetime of a non-rotating, uncharged black hole, has a curvature singularity at the origin. Proposals to regularise this singularity modify the event horizon and the predicted Hawking radiation spectra. In this work we consider the regularised Bardeen,",
-        "title_cn": "通过爆炸探测普通黑洞"
+        "title_cn": "通过爆炸来探测普通黑洞"
       },
       {
         "title": "Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking",
@@ -429,7 +429,7 @@
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-05 03:38 UTC"
+    "updated": "2026-12-05 16:20 UTC"
   },
   "policy_nea": {
     "items": [
@@ -483,7 +483,7 @@
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-05 03:38 UTC"
+    "updated": "2026-12-05 16:20 UTC"
   },
   "policy_ndrc": {
     "items": [
@@ -537,6 +537,6 @@
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-05 03:38 UTC"
+    "updated": "2026-12-05 16:20 UTC"
   }
 }
