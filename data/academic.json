@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 13:15 UTC",
+  "updated": "2026-12-07 12:57 UTC",
   "source": "Semantic Scholar",
   "author": {
     "author_id": "14696333",
@@ -19,35 +19,35 @@
     {
       "title": "Pulsed Electrocatalysis Enables the Stabilization and Activation of Carbon-Based Catalysts Towards H2o2 Production",
       "year": 2022,
-      "citations": 80,
+      "citations": 81,
       "venue": "Social Science Research Network",
       "doi": "10.2139/ssrn.4067023"
     },
     {
       "title": "Revealing the In Situ Dynamic Regulation of the Interfacial Microenvironment Induced by Pulsed Electrocatalysis in the Oxygen Reduction Reaction",
       "year": 2023,
-      "citations": 65,
+      "citations": 66,
       "venue": "ACS Energy Letters",
       "doi": "10.1021/acsenergylett.3c00758"
     },
     {
       "title": "O-doped Graphitic Granular Biochar Enables Pollutants Removal via Simultaneous H2O2 Generation and Activation in Neutral Fe-free Electro-Fenton Process",
       "year": 2021,
-      "citations": 47,
+      "citations": 48,
       "venue": "Separation and Purification Technology",
       "doi": "10.1016/J.SEPPUR.2021.118327"
     },
     {
       "title": "Pulsed dynamic electrolysis enhanced PEMWE hydrogen production: Revealing the effects of pulsed electric fields on protons mass transport and hydrogen bubble escape",
       "year": 2024,
-      "citations": 43,
+      "citations": 44,
       "venue": "Journal of Energy Chemistry",
       "doi": "10.1016/j.jechem.2024.08.033"
     },
     {
       "title": "Pulsed Electrocatalysis Enables Efficient 2-electron Oxygen Reduction Reaction for H2O2 Production",
       "year": 2021,
-      "citations": 43,
+      "citations": 44,
       "venue": "",
       "doi": ""
     },
@@ -80,18 +80,18 @@
       "doi": "10.1016/j.joei.2022.03.010"
     },
     {
+      "title": "Efficient production of activated carbon with well-developed pore structure based on fast pyrolysis-physical activation",
+      "year": 2024,
+      "citations": 27,
+      "venue": "Journal of the Energy Institute",
+      "doi": "10.1016/j.joei.2024.101685"
+    },
+    {
       "title": "Self-sacrificing and self-supporting biomass carbon anode–assisted water electrolysis for low-cost hydrogen production",
       "year": 2024,
       "citations": 27,
       "venue": "Proceedings of the National Academy of Sciences of the United States of America",
       "doi": "10.1073/pnas.2316352121"
-    },
-    {
-      "title": "Efficient production of activated carbon with well-developed pore structure based on fast pyrolysis-physical activation",
-      "year": 2024,
-      "citations": 26,
-      "venue": "Journal of the Energy Institute",
-      "doi": "10.1016/j.joei.2024.101685"
     },
     {
       "title": "Enhanced hydrogen production enabled by pulsed potential coupled sulfite electrooxidation water electrolysis system",
@@ -115,18 +115,18 @@
       "doi": "10.1016/j.ijhydene.2024.09.457"
     },
     {
+      "title": "Rapid preparation strategy of highly microporous activated carbons for gas adsorption, via tunable-energy-density microwave heating",
+      "year": 2024,
+      "citations": 23,
+      "venue": "Renewable Energy",
+      "doi": "10.1016/j.renene.2024.120260"
+    },
+    {
       "title": "The enhancement mechanism of the microwave-assisted toluene desorption for activated carbon regeneration based on the constructive interference",
       "year": 2022,
       "citations": 23,
       "venue": "Journal of Cleaner Production",
       "doi": "10.1016/j.jclepro.2022.134542"
-    },
-    {
-      "title": "Rapid preparation strategy of highly microporous activated carbons for gas adsorption, via tunable-energy-density microwave heating",
-      "year": 2024,
-      "citations": 22,
-      "venue": "Renewable Energy",
-      "doi": "10.1016/j.renene.2024.120260"
     },
     {
       "title": "Oxygen-rich Hierarchical Activated Coke-based Gas Diffusion Electrode Enables Highly Efficient H2O2 Synthesis via O2 Electroreduction",
@@ -192,6 +192,13 @@
       "doi": "10.1016/j.envres.2025.121573"
     },
     {
+      "title": "Effect of molecular size on the electrocatalytic activity of M-N4-C catalysts for ORR, OER, and HER",
+      "year": 2025,
+      "citations": 7,
+      "venue": "Journal of Materials Chemistry A",
+      "doi": "10.1039/d4ta07699k"
+    },
+    {
       "title": "Elucidating the impact of oxygen functional groups on the catalytic activity of M-N4-C catalysts for the oxygen reduction reaction: a density functional theory and machine learning approach.",
       "year": 2024,
       "citations": 7,
@@ -211,13 +218,6 @@
       "citations": 7,
       "venue": "Materials Today Sustainability",
       "doi": "10.1016/j.mtsust.2023.100356"
-    },
-    {
-      "title": "Effect of molecular size on the electrocatalytic activity of M-N4-C catalysts for ORR, OER, and HER",
-      "year": 2025,
-      "citations": 6,
-      "venue": "Journal of Materials Chemistry A",
-      "doi": "10.1039/d4ta07699k"
     }
   ],
   "note": "数据来自 Semantic Scholar，每周自动更新。"
