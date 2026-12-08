@@ -13,14 +13,14 @@
         "link": "https://www.nature.com/articles/d41586-026-03739-z",
         "pubDate": "2026-12-07",
         "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-z A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mark on science in 2026",
-        "title_cn": "《自然》十大人物：2026年助力塑造科学的十位人士"
+        "title_cn": "《自然》杂志十大人物：2026年助力塑造科学的十位人士"
       },
       {
         "title": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
         "link": "https://www.nature.com/articles/d41586-026-04002-1",
         "pubDate": "2026-12-07",
         "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1 Andrew Robinson reviews five of the best science picks.",
-        "title_cn": "像花椰菜一样大的变形虫和明亮的夜空：书籍简介"
+        "title_cn": "像花椰菜一样大的变形虫和明亮的夜空：书摘"
       },
       {
         "title": "Photochemical deconstruction of alkenes into alkylating reagents",
@@ -48,7 +48,7 @@
         "link": "https://www.nature.com/articles/d41586-026-03814-5",
         "pubDate": "2026-12-07",
         "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5 Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
-        "title_cn": "“氛围编码”软件能帮助您的研究吗？"
+        "title_cn": "氛围编码软件是否有助于您的研究？"
       },
       {
         "title": "Beyond big pharma: these innovative routes can transform drug development",
@@ -59,64 +59,99 @@
       }
     ],
     "source": "Nature",
-    "updated": "2026-12-07 20:44 UTC"
+    "updated": "2026-12-08 07:40 UTC"
   },
   "tech_cn": {
     "items": [
       {
-        "title": "苹果 watchOS 27.3 RC 发布",
-        "link": "https://www.ithome.com/1/038/312.htm",
-        "pubDate": "Mon, 07 Dec 2026 18:25:24 GMT",
-        "description": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 RC 更新（内部版本号：24S309），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册&nbsp; Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹果 iO"
+        "title": "机构估算《GTA 6》销量逼近 6000 万份：营收约 50 亿美元，PS5 占 77%",
+        "link": "https://www.ithome.com/1/038/599.htm",
+        "pubDate": "Tue, 08 Dec 2026 07:14:12 GMT",
+        "description": "IT之家 12 月 8 日消息，《侠盗猎车手 6》（Grand Theft Auto VI）正在继续刷新历史纪录。根据西蒙 · 卡利斯（Simon Carless）与游戏发现公司（GameDiscoverCo）的数据，截至 2026 年 11 月底，该游戏销量已达约 5850 万份，总收入约为 50 亿美元 （IT之家注：现汇率约合 333.99 亿元人民币） 。 在平台分布上，PlayStation 5 依然占据绝对主导地位，销量占比约为 77%，其余销量则来自 Xbox Series X 和 S 系列主机。 作为参考，发行商 Take-Two 官方目前公布的数据仅涵盖首发窗口期：游戏发售前"
       },
       {
-        "title": "苹果 visionOS 27.3 RC 发布",
-        "link": "https://www.ithome.com/1/038/311.htm",
-        "pubDate": "Mon, 07 Dec 2026 18:25:24 GMT",
-        "description": "IT之家 12 月 8 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3 RC 更新（内部版本号：24N310），本次更新距离上次发布 Beta/RC 间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-12-01：visionOS 27.3 Beta 3 (24N5307a) 2026-11-17：visionOS 27.3 Beta 2 (24N5298d) 2026-1"
+        "title": "网传“特斯拉拟出售上海超级工厂部分资产”，官方回应称“消息不实”",
+        "link": "https://www.ithome.com/1/038/597.htm",
+        "pubDate": "Tue, 08 Dec 2026 07:13:24 GMT",
+        "description": "IT之家 12 月 8 日消息，在特斯拉与 SpaceX 推进合并谈判期间，市场传出特斯拉拟出售上海超级工厂部分资产的消息，潜在接手方指向上汽集团。对此，特斯拉中国内部人士回应“新浪科技”称， 相应消息不实 。 参考IT之家先前报道，特斯拉与 SpaceX 已宣布终止双方合并业务的谈判并解散各自成立的特别委员会。根据两家公司向美国证券交易委员会提交的文件，双方特别委员会一直在就潜在业务合并的条款进行谈判，但未能就包括企业估值在内的关键条款达成一致，最终决定终止谈判，不再继续推进相关评估工作。 相关阅读： 《人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超 10%》"
       },
       {
-        "title": "苹果 macOS 27.3 RC 发布",
-        "link": "https://www.ithome.com/1/038/310.htm",
-        "pubDate": "Mon, 07 Dec 2026 18:25:23 GMT",
-        "description": "IT之家 12 月 8 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 RC 更新（内部版本号：26C60），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册&nbsp; Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹果 iOS / iPadOS / macOS 固件下"
+        "title": "消息称台积电、三星暂停部分中国客户的先进制程车规芯片项目",
+        "link": "https://www.ithome.com/1/038/595.htm",
+        "pubDate": "Tue, 08 Dec 2026 07:12:42 GMT",
+        "description": "IT之家 12 月 8 日消息，据《晚点 LatePost》今日报道，多位汽车供应链人士透露， 台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目 。受影响的既有在研的新芯片，也有已经进入流片、封装或测试阶段的产品。 报道称，汽车自动驾驶芯片大多没有触及美国政府的管制红线。此前中国公司设计的智驾芯片、座舱芯片，哪怕用了 4 纳米、5 纳米先进制造工艺，满足一定条件也能经晶圆厂或封测厂核验交货。但随着美国商务部工业与安全局（BIS）11 月 19 日收紧芯片出口管制， 中国客户必须申请，等合规确认后才能拿到芯片 。 报道还提到，美国 2022 年 10 月开始管制高性能芯片出口。中国公司仍"
       },
       {
-        "title": "苹果 iOS/iPadOS 27.3 RC 发布",
-        "link": "https://www.ithome.com/1/038/309.htm",
-        "pubDate": "Mon, 07 Dec 2026 18:25:23 GMT",
-        "description": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3 RC 更新（内部版本号：24C65），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册&nbsp; Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹"
+        "title": "人力资源社会保障部等 16 部门：扩大智能编程等领域用工需求",
+        "link": "https://www.ithome.com/1/038/591.htm",
+        "pubDate": "Tue, 08 Dec 2026 07:10:42 GMT",
+        "description": "IT之家 12 月 8 日消息，人力资源社会保障部等 16 部门日前印发《关于开展服务业发展促就业行动的通知》。 IT之家获悉，其中指出，扩大软件和信息服务行业就业容量。深入实施“人工智能 + 软件”专项行动， 扩大智能编程、基础软件和工业软件研发、大数据分析、网络安全防护等领域用工需求，以智能体软件、智能服务等新业态发展拓展就业新空间 。支持民营企业参与智能软件服务等，建设一批数据领域概念验证、检验检测等平台，鼓励经营主体开发数据标注、大模型应用、数智化转型服务、算力管理等岗位。"
       },
       {
-        "title": "苹果 iPadOS 26.7.4 正式版发布",
-        "link": "https://www.ithome.com/1/038/308.htm",
-        "pubDate": "Mon, 07 Dec 2026 18:24:02 GMT",
-        "description": "IT之家 12 月 8 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.4 更新，本次更新距离上次发布正式版间隔 28 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 26 发布历史： 2026-11-10：iPadOS 26.7.3 (23H131) 2026-10-27：iPadOS 26.7.2 (23H128) 2026-09-29：iPadOS 26.7.1 (23H30) 2026-09-10：iPadOS"
+        "title": "怪兽大片《哥斯拉大战金刚 3：超新星之战》先导预告发布，2027 年 3 月 26 日北美上映",
+        "link": "https://www.ithome.com/1/038/580.htm",
+        "pubDate": "Tue, 08 Dec 2026 07:06:09 GMT",
+        "description": "IT之家 12 月 8 日消息，“怪兽宇宙”系列最新大银幕作品《哥斯拉大战金刚 3：超新星之战》（暂译）将于 2027 年 3 月 26 日北美上映，本片今日发布了先导预告（ 其全球首支预告将在明天发布 ）。 警报警报！疑似外太空神秘陨石来袭，全球三个地区监测到泰坦威胁！ 帝王组织正在全力检测中...... 神秘水晶侵袭地球，未知威胁来袭，全球浩劫迫在眉睫... 哥斯拉与金刚将面临怎样的全新挑战？ 另外，怪兽宇宙系列电影官方微博今日还发布了数条陪跑短片。 IT之家查询获悉，该片由丹・史蒂文斯继续出演，凯特琳・德弗、杰克・奥康奈尔、德尔罗伊・林多、马修・莫迪恩、艾丽西亚・德布纳姆-凯瑞、山姆・尼"
       },
       {
-        "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT",
-        "link": "https://www.ithome.com/1/038/307.htm",
-        "pubDate": "Mon, 07 Dec 2026 16:28:30 GMT",
-        "description": "IT之家 12 月 8 日消息，MiniMax 正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。 据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让 KVCache 有了冷热之分，而 MFlashKV 作为完整的生产级解决方案，在 PD 分离架构的基础上实现了 Decoding 侧基于 SSD 的动态 KV 加载， 既增大了总 KV 缓存容量 ， 也大幅减少了每个请求的平均 HBM 占用量。 在高并发的 Agentic 对话场景中，通过更大的运行时请求容量上限， 将 Decodin"
+        "title": "人工智能企业 Suno：音乐盈利模式应以奖励人类的艺术才华和创造力为核心",
+        "link": "https://www.ithome.com/1/038/579.htm",
+        "pubDate": "Tue, 08 Dec 2026 07:05:57 GMT",
+        "description": "IT之家 12 月 8 日消息，人工智能音乐生成企业 Suno 在其当地时间昨日发布的一篇博客中就 YouTube 等流媒体平台近期 取消完全由 AI 生产的音乐曲目的收益化资格 进行回应，并就如何展示 AI 辅助创作中的人类价值发表了看法。 Suno 对 YouTube 做法的初衷表示赞同。其认为音乐 盈利模式应该以奖励人类的艺术才华和创造力为核心 ；音乐的 盈利能力应该取决于人类的努力和意图 ，而不是与使用的工具直接绑定。 Suno 认为一定程度的 AI 标注有利于人类艺术的发展；披露系统需要在透明度和艺术家隐私权之间寻求平衡，并根据行业发展适时调整；整个音乐生态系统应由所有参与者共同塑造"
       },
       {
-        "title": "Apple Watch 解锁有望提速，消息称苹果为配备面容 ID 的 iPhone 测试免等待解锁",
-        "link": "https://www.ithome.com/1/038/305.htm",
-        "pubDate": "Mon, 07 Dec 2026 15:24:36 GMT",
-        "description": "IT之家 12 月 7 日消息，据代码发掘者 pdfu 今日爆料，苹果正在为配备面容 ID 的 iPhone 优化 Apple Watch 解锁逻辑， 让手机能够立刻启动 Apple Watch 解锁 。 据IT之家了解，苹果最早在 2021 年的 iOS 14.5 中，为 iPhone 加入 Apple Watch 解锁功能。当时这项功能的设计初衷，是应对用户经常佩戴口罩的场景。当面容 ID 检测到用户面部被口罩遮挡时，就会启动 Apple Watch 解锁。 如今这项功能的逻辑，在配备面容 ID 的 iPhone 上没有改变。当手机检测到用户面部遮挡时，才会启动 Apple Watch 解"
+        "title": "WinXP 操盘手霍尔担忧微软消费者业务重演 Windows Phone 悲剧，恐被彻底放弃",
+        "link": "https://www.ithome.com/1/038/578.htm",
+        "pubDate": "Tue, 08 Dec 2026 07:05:52 GMT",
+        "description": "IT之家 12 月 8 日消息，微软前高管布莱恩 · 霍尔（Brian Hall）于 12 月 4 日在 X 平台发布推文， 担忧微软消费者业务的未来，甚至考虑将积累近 30 年的电子邮件与文件迁出 Outlook.com 和 OneDrive。 IT之家查询公开资料，霍尔自称“骨子里是微软的忠实粉丝”，于 1994 年前后以实习生身份加入微软，参与 Windows 95 发布项目，曾担任 Windows XP 的发布负责人。 在 2006 年至 2013 年，他担任 Outlook、SkyDrive、Messenger、Internet Explorer 及 Windows Store 的总"
       },
       {
-        "title": "苹果海外推出分期购买 iPhone 新模式，逾期不还可能导致手机功能受限",
-        "link": "https://www.ithome.com/1/038/304.htm",
-        "pubDate": "Mon, 07 Dec 2026 15:13:27 GMT",
-        "description": "IT之家 12 月 7 日消息，苹果已在南非等地区推出购买 iPhone 的新模式“管理式融资”（Managed Financing），未来将扩展至更多市场。 苹果表示，参与该计划的经销商可能会与部分贷款机构合作，为购买 iPhone 15 或更新机型的用户提供分期服务。该服务旨在扩展分期选择，让用户更轻松地购买 iPhone。 IT之家注意到，如果用户选择该方式购机，经销商会在用户设置新 iPhone 之前，将手机加入 Managed Financing 模式。在整个合同期限内，用户的 iPhone 都将保留在分期计划中。 如果用户未能按期付款， 贷款机构可能会限制 iPhone 的部分应用"
+        "title": "极简手机 Light Phone 上线 Tool Library 应用商店功能，目前已收录 40 余款开源工具",
+        "link": "https://www.ithome.com/1/038/567.htm",
+        "pubDate": "Tue, 08 Dec 2026 07:02:32 GMT",
+        "description": "IT之家 12 月 8 日消息，制造商 Light 宣布为旗下极简手机 Light Phone 上线 Tool Library 应用商店功能，该商店目前收录了 40 余款基于 LightOS 开发的开源工具。 据介绍，Tool Library 提供的工具种类相当丰富，包括网络电台、有声读物、待办事项清单，以及国际象棋等益智游戏。此外，用户还可以通过相关工具查询航班信息、为吉他调音、添加电子通行证和票券等。 Light 表示，Tool Library 应用商店兼容 Light Phone III 和即将推出的 Light Flip。这两款手机原本已经内置一系列基础工具，包括电话、相机、导航、备忘"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-07 20:44 UTC"
+    "updated": "2026-12-08 07:40 UTC"
   },
   "energy_intl": {
     "items": [
+      {
+        "title": "Elon Musk Has Approval to Launch 1 Million Satellites. An Astronomer Explains How This Would Impact The Sky.",
+        "link": "https://cleantechnica.com/2026/12/07/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky/",
+        "pubDate": "Tue, 08 Dec 2026 04:00:22 +0000",
+        "description": "By Michael J. I. Brown, Monash University This week, on the eve the Thanksgiving holiday, the United States Federal Communications Commission approved SpaceX’s plan to launch one million “Starmind” artificial intelligence (AI) data centre satellites. This decision reflects the convergence of a satel",
+        "title_cn": "埃隆·马斯克已获准发射 100 万颗卫星。一位天文学家解释了这将如何影响天空。"
+      },
+      {
+        "title": "The Urander CyberCamp Stargazer for the Tesla Cybertruck — CleanTechnica Tested",
+        "link": "https://cleantechnica.com/2026/12/07/the-urander-cybercamp-stargazer-for-the-tesla-cybertruck-cleantechnica-tested/",
+        "pubDate": "Tue, 08 Dec 2026 03:00:43 +0000",
+        "description": "When it comes to camping gear for the Tesla Cybertruck, Urander has built the most comprehensive suite of modular accessories that let you customize your build to your heart&#8217;s content. When they first came out with their bed cap and rack kit, our eyes were already on their next product, ... [c",
+        "title_cn": "适用于特斯拉Cybertruck的Urander CyberCamp Stargazer——CleanTechnica评测"
+      },
+      {
+        "title": "Six Months With A BYD Sealion 7 BEV",
+        "link": "https://cleantechnica.com/2026/12/07/six-months-with-a-byd-sealion-7-bev/",
+        "pubDate": "Tue, 08 Dec 2026 00:59:12 +0000",
+        "description": "For months, the Tesla Model Y and the BYD Sealion 7 have been neck and neck, #1 and #2 on the top 10 best sellers list. Last month, a BYD Sealion 7 showed up at our coffee morning and I was able to interview the owner, Christine Martin. My questions ... [continued] The post Six Months With A BYD Sea",
+        "title_cn": "驾驶比亚迪海狮 7 BEV 六个月"
+      },
+      {
+        "title": "Copenhagen Airport Expansion to Increase Emissions by 60% by 2050",
+        "link": "https://cleantechnica.com/2026/12/07/copenhagen-airport-expansion-to-increase-emissions-by-60-by-2050/",
+        "pubDate": "Tue, 08 Dec 2026 00:51:26 +0000",
+        "description": "In November 2023, the Danish Parliament passed a law with the purpose of enabling the continued growth of passengers in Copenhagen Airport. Not by adding runways, but by allowing changes in lay out, thereby enabling the terminal expansions needed to accommodate more passengers. The first phase of th",
+        "title_cn": "哥本哈根机场扩建将使排放量在2050年之前增加60%"
+      },
+      {
+        "title": "Natural Gas Generation Set Summer Record As Renewables Gained Market Share",
+        "link": "https://cleantechnica.com/2026/12/07/natural-gas-generation-set-summer-record-as-renewables-gained-market-share/",
+        "pubDate": "Tue, 08 Dec 2026 00:40:33 +0000",
+        "description": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand. U.S. natural gas-fired electricity generation ros",
+        "title_cn": "随着可再生能源市场份额的增加，天然气发电量创下夏季新高"
+      },
       {
         "title": "Trabant Gives America A Glimpse Of A Closed Market Future",
         "link": "https://cleantechnica.com/2026/12/07/trabant-gives-america-a-glimpse-of-a-closed-market-future/",
@@ -136,46 +171,11 @@
         "link": "https://cleantechnica.com/2026/12/07/tesla-spacex-merger-sec-filing-final-maybe/",
         "pubDate": "Mon, 07 Dec 2026 14:55:13 +0000",
         "description": "Is Tesla really being left to twist in the wind? Or, considering the reports about SpaceX's behavior in the Ukraine and Iran wars, does Tesla come out the winner? The post On-Again, Off-Again SpaceX-Tesla Merger Talks Are Off, Again appeared first on CleanTechnica .",
-        "title_cn": "时断时续的SpaceX与特斯拉合并谈判再次告吹"
-      },
-      {
-        "title": "Europe’s Hydrogen Needs Jump 2.7 Times When Cheaper Industrial Options Are Blocked",
-        "link": "https://cleantechnica.com/2026/12/07/europes-hydrogen-needs-jump-2-7-times-when-cheaper-industrial-options-are-blocked/",
-        "pubDate": "Mon, 07 Dec 2026 14:30:16 +0000",
-        "description": "Europe&#8217;s hydrogen infrastructure plans depend on what its factories, airlines and shipping companies can buy instead. A new TFIE Strategy scenario analysis finds that physical hydrogen use across selected European industrial and transport markets rises from 1.887 million tons a year in 2050 to",
-        "title_cn": "随着更便宜的工业选择被阻挡，欧洲的氢气需求将增加2.7倍"
-      },
-      {
-        "title": "Trump Throws Coal Miners Under The Bus, Again…Shocker!",
-        "link": "https://cleantechnica.com/2026/12/06/coal-jobs-us-mines-closing-baaja-trump-fail/",
-        "pubDate": "Mon, 07 Dec 2026 04:28:01 +0000",
-        "description": "The new BAAJA permitting reforms all but guarantee that the US will continue to shed more coal jobs while making more space for other energy resources. The post Trump Throws Coal Miners Under The Bus, Again&#8230;Shocker! appeared first on CleanTechnica .",
-        "title_cn": "特朗普再次将煤矿工人抛弃……令人震惊！"
-      },
-      {
-        "title": "Tesla–SpaceX Merger Likely Coming Soon",
-        "link": "https://cleantechnica.com/2026/12/06/tesla-spacex-merger-likely-coming-soon/",
-        "pubDate": "Sun, 06 Dec 2026 22:39:45 +0000",
-        "description": "The idea of Tesla and SpaceX merging has grown a lot throughout the past several months. With how much effort is getting put into it and how it would essentially make Elon Musk the unchecked king of the combine company (even much more than he already is at Tesla), I ... [continued] The post Tesla–Sp",
-        "title_cn": "特斯拉与SpaceX的合并可能即将到来"
-      },
-      {
-        "title": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.",
-        "link": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
-        "pubDate": "Sun, 06 Dec 2026 21:29:19 +0000",
-        "description": "Tesla&#8217;s &#8220;Full Self Driving&#8221; technology continues to be the main focal point for the company and news around the company. Well, that and a potential merger with SpaceX. With Tesla&#8217;s annual meeting just passed, a handful of updates have come out about &#8220;Full Self Driving&#",
-        "title_cn": "特斯拉FSD新闻——为HW3购买者伸张正义！在中国获得批准。Robotaxi发展。"
-      },
-      {
-        "title": "Australia Slightly Ahead of Worldwide Rate in EV Adoption",
-        "link": "https://cleantechnica.com/2026/12/06/australia-slightly-ahead-of-worldwide-rate-in-ev-adoption/",
-        "pubDate": "Sun, 06 Dec 2026 20:20:29 +0000",
-        "description": "In November 2026, a total of 105,971 new vehicles were sold in Australia, including all drivetrains (even hydrogen &#8230; which had a total of zero). Of these, 26,303 were full battery electric (24.8% of the market). That was a year-on-year increase of 189.7%. They are currently in third place behi",
-        "title_cn": "澳大利亚在电动汽车普及率方面略高于全球水平"
+        "title_cn": "时断时续的SpaceX与特斯拉合并谈判再次中断"
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-07 20:44 UTC"
+    "updated": "2026-12-08 07:40 UTC"
   },
   "energy": {
     "items": [
@@ -198,7 +198,7 @@
         "link": "https://www.nature.com/articles/s41560-026-02165-9",
         "pubDate": "2026-12-02",
         "description": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
-        "title_cn": "通过混合堆叠实现层状电介质的织构工程，用于高效率的电容储能"
+        "title_cn": "通过混合堆叠实现层状电介质的织构工程，用于高效率电容储能"
       },
       {
         "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
@@ -237,15 +237,15 @@
       }
     ],
     "source": "Nature Energy",
-    "updated": "2026-12-07 20:44 UTC"
+    "updated": "2026-12-08 07:40 UTC"
   },
   "energy_cn": {
     "items": [
       {
-        "title": "天加能源亮相上海国际电力展， 展示绿氢全链路解决方案 - 美通社",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51Ri1LdkRrVE55em9WeDdzMnpjemx5bHk0VDZBNmlYekNnOUxHU3ZGbEZSTnVNWVRMOERRMlZXeGlfY0thRW10TVgyeUh4dU5YWGJKN1IzMA?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 10:00:00 GMT",
-        "description": "天加能源亮相上海国际电力展， 展示绿氢全链路解决方案 &nbsp;&nbsp; 美通社"
+        "title": "天加能源亮相上海国际电力展，展示绿氢全链路解决方案 - 碳索储能网",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wVmpoaTJPZElOUmJHbHhOUmdXcGFkc3pvQnpyVGY0ejRqOE5vOERSUHFfSUhSYzNZTGtXdmM3bE5xZWhuSDg5LUpJb3g1ak9ITTBNd1loenVaUkxzX1RNbw?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 05:39:54 GMT",
+        "description": "天加能源亮相上海国际电力展，展示绿氢全链路解决方案 &nbsp;&nbsp; 碳索储能网"
       },
       {
         "title": "EP电力展折射我国能源转型新成就 - 新浪网",
@@ -254,28 +254,22 @@
         "description": "EP电力展折射我国能源转型新成就 &nbsp;&nbsp; 新浪网"
       },
       {
-        "title": "基特·卡森电力合作社借氢能延续太阳能成功-能源电力 - 至顶网",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMzlYWUY0TUI5UTNvRldwejVxODJJTUR4Vl9iWjBZU2g4bkNNanAzeG14c2lHeXpzdUFFeWFPT0JfNTVNQWdod2NlSGZDa3NhejVUY093TW9ZcnVYWlRhYTcxTQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 08:44:10 GMT",
-        "description": "基特·卡森电力合作社借氢能延续太阳能成功-能源电力 &nbsp;&nbsp; 至顶网"
-      },
-      {
         "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5",
         "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
         "description": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 &nbsp;&nbsp; 国际氢能网"
       },
       {
+        "title": "为何膜技术在氢能规模化进程中不可或缺-能源电力 - 至顶网",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zcndRcXB4SlBpQjY3YTZkMUFFWlloUlJGWlJiLUhmZ0cwN1daVTBsZHd2YTlDclNBcWZETnA4WlpmMHpfbzlOQ0RpWnR1bnY5ak1KUHk5UEE5VnlTbGFKbHFVSQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 01:04:42 GMT",
+        "description": "为何膜技术在氢能规模化进程中不可或缺-能源电力 &nbsp;&nbsp; 至顶网"
+      },
+      {
         "title": "氢能产业正走向“精选赛道” - 中国石化新闻网",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclFfdWhnN1A4UFZMOHBIM08zTlF4YzJOUFJPbkItWnBVQTg1ektOY19VVlhPY0FDdGM1N0VjY0d2NU1tUFRDTDR2Q29xNk5sOGhFa1lpMGlCaXJjM1VacmVUTEpRclBZcTdjUWlzeDlrMHpOOVhfWnZVVWNUa280bQ?oc=5",
         "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
         "description": "氢能产业正走向“精选赛道” &nbsp;&nbsp; 中国石化新闻网"
-      },
-      {
-        "title": "国家能源局，拟立项48项氢基能源行业标准 - 碳索氢能网",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lZ1J2SUgwbG1xc2NJSVlhUm5LbGVnZFRZNlRnM0E4M256bnVQQVpYY2hUVGoxdEhuU0t4TEQ1S2NLWnB6aC1OanZXR2t3aUlBMVpUbEFrY2hHYmpTYUFz?oc=5",
-        "pubDate": "Thu, 30 Jul 2026 07:00:00 GMT",
-        "description": "国家能源局，拟立项48项氢基能源行业标准 &nbsp;&nbsp; 碳索氢能网"
       },
       {
         "title": "重大利好！氢能正式纳入可再生能源法 - 世纪新能源网",
@@ -288,10 +282,16 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnLTdQNmhtdjBOTjJ0dzFFWDVnNDFPVE05Y1QwODNHMVVuQmJPTmw5bnJlYi02TUxTYVpVNEJNdGJnV2Y1eWhwSW1qVElscEZTLTNUQUNaemlfbTMySE0xTVJXRzlra2x0NU00UTJUQy1tNTNhQU9PRkE5QjU4eG8?oc=5",
         "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
         "description": "全球氢能产业迈向规模化应用关键期（国际视点） &nbsp;&nbsp; 人民日报"
+      },
+      {
+        "title": "上海国际电力展即将举办，新能源、储能或为关键词，这些概念股频获机构调研 - 财联社",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1b2poZ2ZtMndPckRWN25YU0ZZclg5djkwYWlZd0Z2dklZVW9zei1Cb1JydVNiVjhOeDJ4NDhFeGpGaEs1NTE1WA?oc=5",
+        "pubDate": "Wed, 04 Nov 2026 10:23:22 GMT",
+        "description": "上海国际电力展即将举办，新能源、储能或为关键词，这些概念股频获机构调研 &nbsp;&nbsp; 财联社"
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-07 20:44 UTC"
+    "updated": "2026-12-08 07:40 UTC"
   },
   "hydrogen": {
     "items": [
@@ -307,7 +307,7 @@
         "link": "https://fuelcellsworks.com/2026/12/07/h2/latvian-built-kit-to-convert-vietnam-railways-freight-locomotive-to-100-percent-hydrogen",
         "pubDate": "Mon, 07 Dec 2026 16:56:10 GMT",
         "description": "",
-        "title_cn": "拉脱维亚制造的套件将越南铁路货运机车改装为100%氢动力"
+        "title_cn": "拉脱维亚制造的套件将越南铁路货运机车改造为100%氢动力"
       },
       {
         "title": "Fuel Cell and Hydrogen News Highlights From China: Nov. 30-Dec.4, 2026",
@@ -335,116 +335,104 @@
         "link": "https://fuelcellsworks.com/2026/12/07/fuel-cells/korail-replaces-eight-diesel-airport-buses-with-hyundai-hydrogen-coaches",
         "pubDate": "Mon, 07 Dec 2026 16:02:45 GMT",
         "description": "",
-        "title_cn": "Korail将8辆机场柴油巴士替换为现代氢能大巴"
+        "title_cn": "Korail用现代氢动力客车取代了八辆柴油机场巴士"
       },
       {
         "title": "Indian Oil Gives Initial Approval for $1.09 Billion Green Hydrogen and Ammonia Plant in India With 500,000-Tonne Annual Capacity",
         "link": "https://fuelcellsworks.com/2026/12/07/h2/indian-oil-gives-initial-approval-for-1-09-billion-green-ammonia-plant-in-india-with-500-000-tonne-annual-capacity",
         "pubDate": "Mon, 07 Dec 2026 15:54:49 GMT",
         "description": "",
-        "title_cn": "印度石油公司初步批准在印度建设一座年产能50万吨的绿色氢氨工厂，投资额为10.9亿美元"
+        "title_cn": "印度石油公司初步批准在印度建设一座年产能为50万吨的绿色氢气和氨气厂，投资额为10.9亿美元"
       },
       {
         "title": "German Researchers Launch Field Trials Comparing Fuel-Cell Tractor With Fendt Diesel, Using Mobile 500-Bar Hydrogen Refuelling System",
         "link": "https://fuelcellsworks.com/2026/12/01/fuel-cells/university-of-bonn-tests-175hp-hydrogen-fuel-cell-tractor-against-fendt-diesel",
         "pubDate": "Mon, 07 Dec 2026 15:26:51 GMT",
         "description": "",
-        "title_cn": "德国研究人员启动现场试验，使用移动式500巴氢气加注系统，对燃料电池拖拉机与芬特柴油拖拉机进行比较"
+        "title_cn": "德国研究人员启动现场试验，使用移动式500巴氢气加注系统，将燃料电池拖拉机与芬特柴油拖拉机进行比较"
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-07 20:44 UTC"
+    "updated": "2026-12-08 07:40 UTC"
   },
   "papers": {
     "items": [
       {
-        "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
-        "link": "https://arxiv.org/abs/2612.07982v1",
-        "pubDate": "2026-12-04T18:59:47Z",
-        "description": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Do",
-        "title_cn": "测试中微子辅助早期暗能量的极限"
+        "title": "Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos",
+        "link": "https://arxiv.org/abs/2612.11557v1",
+        "pubDate": "2026-12-07T17:38:27Z",
+        "description": "AI-generated videos are becoming increasingly realistic, yet most detection methods focus on spatial artifacts within individual frames and require synthetic training data from known generators, causing them to fail on unseen generators. We identify two previously unexplored temporally distributed f",
+        "title_cn": "视频鉴证自我描述：利用时间分布的鉴证微观结构实现对 AI 生成视频的零样本检测"
       },
       {
-        "title": "Geometric Graph Editing on the Line with Prescribed Proximity Counts",
-        "link": "https://arxiv.org/abs/2612.07972v1",
-        "pubDate": "2026-12-04T18:57:09Z",
-        "description": "We study the minimum number of point insertions and deletions needed to realize prescribed geometric pair counts. On the line, for a fixed number of statistics specified by a fixed number of rational affine comparisons, we compute every profile attainable within edit budget $B$, with optimal costs a",
-        "title_cn": "具有规定邻近点计数的线段上的几何图形编辑"
+        "title": "SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play",
+        "link": "https://arxiv.org/abs/2612.11545v1",
+        "pubDate": "2026-12-07T17:32:42Z",
+        "description": "Image retouching agents edit photographs through executable operations in professional software, yet improving their policies remains challenging without expert demonstrations or reference edits. Self-play offers a promising way for agents to improve through competition without such supervision, yet",
+        "title_cn": "SpyCraft：通过非对称信息自博弈学习图像润色代理"
       },
       {
-        "title": "Rapid solidification of the mushy magma ocean traps water in the mantle and suppresses chemical fractionation",
-        "link": "https://arxiv.org/abs/2612.07971v1",
-        "pubDate": "2026-12-04T18:56:59Z",
-        "description": "The solidification of a magma ocean often marks the final stage of planetary accretion, during which volatiles may outgas and the mantle chemically fractionate. In this study, a 1-D thermochemical model of a coupled atmosphere-magma ocean system is presented, with Gibbs energy minimization self-cons",
-        "title_cn": "浆状岩浆海洋的快速凝固将水封存在地幔中，并抑制了化学分馏"
+        "title": "Interpretable Prediction of Human Drivers' Crossing Order and Pre-Entry Speed Reduction in Unprotected Left-Turn Interactions",
+        "link": "https://arxiv.org/abs/2612.11530v1",
+        "pubDate": "2026-12-07T17:23:23Z",
+        "description": "Understanding and predicting human driving behavior during interactive maneuvers is important for autonomous and intelligent vehicles. This study evaluates the prediction of two outcomes in unprotected left-turn interactions: crossing order and pre-entry speed reduction. Using data from 14 human dri",
+        "title_cn": "在无保护左转互动中，对人类驾驶员的交叉顺序和驶入前减速的可解释性预测"
       },
       {
-        "title": "JWST/MIRI coronagraph discovers an inner belt in the HD 181327 system",
-        "link": "https://arxiv.org/abs/2612.07962v1",
-        "pubDate": "2026-12-04T18:53:41Z",
-        "description": "Debris disks trace the evolution of planetary systems and their architectures, in which the dynamical influence of planets can produce cavities and multiple belts. While most debris disks are observed at visible, near-IR and submillimeter wavelengths, the JWST now allows high-contrast imaging in the",
-        "title_cn": "JWST/MIRI日冕仪在HD 181327星系中发现了一条内带"
+        "title": "A solution of the Hilbert--Arnold problem",
+        "link": "https://arxiv.org/abs/2612.11525v1",
+        "pubDate": "2026-12-07T17:19:16Z",
+        "description": "The Hilbert--Arnold problem asks one to prove that, in a generic finite-parameter family of smooth vector fields on the two-dimensional sphere with a compact base, the number of limit cycles is bounded uniformly in the parameter. We solve this problem in a strengthened form: for every compact base, ",
+        "title_cn": "希尔伯特-阿诺德问题的解"
       },
       {
-        "title": "Symmetry Reduction for Concurrent Stochastic Games",
-        "link": "https://arxiv.org/abs/2612.07957v1",
-        "pubDate": "2026-12-04T18:48:05Z",
-        "description": "In concurrent stochastic games (CSGs), the number of joint actions that need to be constructed can be exponential in the number of players. This can make the verification of a model computationally expensive even in the case where it has relatively few states. In this paper we focus on the cases whe",
-        "title_cn": "并发随机博弈的对称性规约"
+        "title": "Forecasting Index Rebalancing with Private Inventories",
+        "link": "https://arxiv.org/abs/2612.11507v1",
+        "pubDate": "2026-12-07T17:08:08Z",
+        "description": "Index rebalancing changes the stocks in an index or their weights. In turn, funds that track it trade after the change announcement. These changes give traders a chance to profit by getting ahead of the funds. Consider two traders who trade twice and then must close their positions. Each knows its o",
+        "title_cn": "使用私人库存预测指数再平衡"
       },
       {
-        "title": "Transverse momentum dependent distributions: phenomenology",
-        "link": "https://arxiv.org/abs/2612.07954v1",
-        "pubDate": "2026-12-04T18:47:18Z",
-        "description": "This chapter reviews the present status of the phenomenology of transverse momentum dependent parton distribution and fragmentation functions (TMD PDFs and FFs), emphasizing their role in uncovering the three-dimensional momentum structure of hadrons in Quantum Chromodynamics (QCD). We discuss the t",
-        "title_cn": "横向动量相关分布：现象学"
+        "title": "Frustrated neurons: Biophysical realization of incompatible timing",
+        "link": "https://arxiv.org/abs/2612.11490v1",
+        "pubDate": "2026-12-07T17:01:30Z",
+        "description": "In this second paper in the frustrated neuron series, we investigate how neuronal dynamics and synaptic interactions generate timing preferences resulting in geometrical frustration. For FitzHugh-Nagumo neurons, phase reduction leads to effective interactions and pair potentials that produce multist",
+        "title_cn": "受挫的神经元：不兼容时序的生物物理实现"
       },
       {
-        "title": "Three Clocks Suffice for Undecidability of Timed Automata with Additive Constraints",
-        "link": "https://arxiv.org/abs/2612.07953v1",
-        "pubDate": "2026-12-04T18:47:16Z",
-        "description": "Bérard and Dufourd studied timed automata whose guards may compare the sum of two clocks with a constant. They showed that emptiness is decidable with two clocks and undecidable with four, and left the case of three clocks open. We show that three clocks suffice for undecidability, by a reduction fr",
-        "title_cn": "三个时钟足以证明带加性约束的定时自动机的不可判定性"
+        "title": "CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation",
+        "link": "https://arxiv.org/abs/2612.11489v1",
+        "pubDate": "2026-12-07T17:00:50Z",
+        "description": "Left ventricular ejection fraction (LVEF) is determined by the relative reduction in ventricular volume from end diastole to end systole, requiring both coherent cardiac-cycle evidence and accurate modeling of ventricular volume change. Existing video-based methods commonly predict LVEF directly fro",
+        "title_cn": "CyclePair-EF：基于心动周期的原型推理，用于左心室射血分数估算的心室容积变化"
       },
       {
-        "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-        "link": "https://arxiv.org/abs/2612.07926v1",
-        "pubDate": "2026-12-04T18:31:24Z",
-        "description": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patche",
-        "title_cn": "UnderPar：用于精益证明优化的预算受限 LLM 代理工具"
+        "title": "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
+        "link": "https://arxiv.org/abs/2612.11485v1",
+        "pubDate": "2026-12-07T16:59:03Z",
+        "description": "Resolved gamma-ray burst (GRB) afterglows constrain blast-wave dynamics independently of the flux normalization, but a change in image expansion need not imply a change in energy. Here, we formulate this inverse problem as a lower bound on the forward-shock energy exponent, taking into account viabl",
+        "title_cn": "来自伽马射线暴后辉图像的能量-增长约束：对密度和亮度演化的稳健性"
       },
       {
-        "title": "An extended 190 kpc HI tail consistent with ram-pressure stripping revealed with MeerKAT and eROSITA observations of Abell 3408",
-        "link": "https://arxiv.org/abs/2612.07923v1",
-        "pubDate": "2026-12-04T18:27:46Z",
-        "description": "Galaxy clusters are laboratories for studying the interplay between the hot intra-cluster medium and the galaxies embedded within it, offering key insights into the environmental processes driving galaxy evolution. We use X-ray and HI spectral line observations of the $z \\sim 0.042$ Abell 3408 galax",
-        "title_cn": "通过MeerKAT和eROSITA对Abell 3408的观测，发现了一条与冲压剥离相一致的190 kpc长HI尾。"
+        "title": "A Schubert Sandwich: $\\#\\mathrm P$-Hardness and Conditional Completeness",
+        "link": "https://arxiv.org/abs/2612.11453v1",
+        "pubDate": "2026-12-07T16:44:40Z",
+        "description": "We give a polynomial-time metric reduction from $\\#\\mathrm{SAT}$ to Schubert, proving Pak and Robichaux's conjecture that computing type A Schubert structure constants is $\\#\\mathrm{P}$-hard. Given a $3$-CNF formula $F$ and a positive integer $s$ in unary, we construct explicit permutations $u,v,w$ ",
+        "title_cn": "舒伯特三明治：$\\#\\mathrm P$ 难解性和条件完备性"
       },
       {
-        "title": "Gaia Data Release 4: monitoring the Basic Angle",
-        "link": "https://arxiv.org/abs/2612.07907v1",
-        "pubDate": "2026-12-04T18:10:50Z",
-        "description": "Context. Gaia uses two telescopes separated by the Basic Angle to provide absolute astrometry. Any variation has to be known at the microarcsec level and is measured by the Basic Angle Monitor (BAM). Data Release 4 provides BAM level 0 raw data covering the nominal mission. Aims. First, present the ",
-        "title_cn": "盖亚数据发布4：监测基本角"
+        "title": "Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs",
+        "link": "https://arxiv.org/abs/2612.11430v1",
+        "pubDate": "2026-12-07T16:33:31Z",
+        "description": "Federated learning (FL) enables intrusion-detection models to be trained across distributed IoT and IIoT sites without centralizing raw traffic, but practical deployment depends on more than detection accuracy. In the FL-IDS literature, labels such as communication-efficient, lightweight, resource-a",
+        "title_cn": "联邦物联网入侵检测中的部署效率主张：证据、复杂性和成本权衡"
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-07 20:44 UTC"
+    "updated": "2026-12-08 07:40 UTC"
   },
   "policy_nea": {
     "items": [
-      {
-        "title": "国家能源局召开能源领域氢能区域试点工作推进会 - 国家能源局",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5",
-        "pubDate": "Wed, 15 Apr 2026 07:00:00 GMT",
-        "description": "国家能源局召开能源领域氢能区域试点工作推进会 &nbsp;&nbsp; 国家能源局"
-      },
-      {
-        "title": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 - 国家能源集团",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGMxVDNycGZaMEJvMTBYSnNMdWN2OXVnek5hREp6dTFxOTloNGdXRG1vejJfQzVsUG1iMWdwcXJILXJUeUcwOGNqdG5lZXdkTmZFTUVBLUs1TmpjaVdPaVZNcE4tMERORE50T29yYWZ4dkNXRVJROVJWUWg0bGVjbVphQ1JWWEVldkQtY1pn?oc=5",
-        "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
-        "description": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 &nbsp;&nbsp; 国家能源集团"
-      },
       {
         "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5",
@@ -458,16 +446,10 @@
         "description": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 &nbsp;&nbsp; 弗戈工业在线"
       },
       {
-        "title": "全球氢能产业平稳增长 中国绿氢产能占比过半 - 人民日报",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYU9QSzBYZ0k4bDlrRWhEb3BxVTRkRWJYZHNsYnR2LXZfWmkzb3Rfci1HTURqOHctelo5d0lENlQ0ZzFuVENoZm5VVkp0Q3YwcVBKRTB6QUR5TWdIRHhiRW9yc1pWOXJ1cEd1RFlIbEswaG9oZGxQTTZEZE44UE4zb0pR?oc=5",
+        "title": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 - 国家能源集团",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGMxVDNycGZaMEJvMTBYSnNMdWN2OXVnek5hREp6dTFxOTloNGdXRG1vejJfQzVsUG1iMWdwcXJILXJUeUcwOGNqdG5lZXdkTmZFTUVBLUs1TmpjaVdPaVZNcE4tMERORE50T29yYWZ4dkNXRVJROVJWUWg0bGVjbVphQ1JWWEVldkQtY1pn?oc=5",
         "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
-        "description": "全球氢能产业平稳增长 中国绿氢产能占比过半 &nbsp;&nbsp; 人民日报"
-      },
-      {
-        "title": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 - 财联社",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5",
-        "pubDate": "Fri, 30 Jan 2026 07:04:07 GMT",
-        "description": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 &nbsp;&nbsp; 财联社"
+        "description": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 &nbsp;&nbsp; 国家能源集团"
       },
       {
         "title": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 - ThePaper.cn",
@@ -476,14 +458,32 @@
         "description": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 &nbsp;&nbsp; ThePaper.cn"
       },
       {
-        "title": "国家能源局新闻发布会文字实录 - 中国能源新闻网",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12VkFSUVBGeW8xOTRmS1JSbkNIWmNZUjgySkgzbnhKaWg0MlBXR1h0Tm96cEtEeGRKWUpFQlA2TFNfSzNldTB2dG1MMTVGZnZhV0hxVjBMd0RkOU9Ra0ZnZmNNTHJKbW9RTk1Lc0dQRXU?oc=5",
-        "pubDate": "Mon, 27 Apr 2026 07:00:00 GMT",
-        "description": "国家能源局新闻发布会文字实录 &nbsp;&nbsp; 中国能源新闻网"
+        "title": "全球氢能产业平稳增长 中国绿氢产能占比过半 - 人民日报",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYU9QSzBYZ0k4bDlrRWhEb3BxVTRkRWJYZHNsYnR2LXZfWmkzb3Rfci1HTURqOHctelo5d0lENlQ0ZzFuVENoZm5VVkp0Q3YwcVBKRTB6QUR5TWdIRHhiRW9yc1pWOXJ1cEd1RFlIbEswaG9oZGxQTTZEZE44UE4zb0pR?oc=5",
+        "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
+        "description": "全球氢能产业平稳增长 中国绿氢产能占比过半 &nbsp;&nbsp; 人民日报"
+      },
+      {
+        "title": "《中国氢能发展报告（2026）》发布 - 能源界",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JZ2RwMGxVaWZJcEVFblhib3VaamdrZzBnQ3ZYRzBOaFV1eS1VcU1lUEJWSDZYTXVYVzdZSE5RYUk1aTBIMlAzaHFKOVhYNzJHdV9MenIzNVhKNjA?oc=5",
+        "pubDate": "Tue, 11 Aug 2026 07:00:00 GMT",
+        "description": "《中国氢能发展报告（2026）》发布 &nbsp;&nbsp; 能源界"
+      },
+      {
+        "title": "国家发改委 国家能源局：积极探索氢储能等新能源非电消纳利用 - 国际氢能网",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDeXJfSzZ0ekxHcktCcUdRcVY2ZFYzZHdpdV84emxyTGFtVzRPV1NmazRlN2FJTjdwLUFjTG9sb3R3UkQzclg5aERfcFQ5UnJ4RHh3eHJ3?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 02:21:32 GMT",
+        "description": "国家发改委 国家能源局：积极探索氢储能等新能源非电消纳利用 &nbsp;&nbsp; 国际氢能网"
+      },
+      {
+        "title": "重磅 | 国家能源局发布《中国氢能发展报告（2026）》 - 新浪财经",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBZ1hUaG9YeGlVLVdLRjRmelpMUEd1SUtqZWFUYlI4X1ZlWXJXSzNuaFk5OFREd0V6S3ZVOFhLdENuZ1lrLWk3M3ZST29EZ3R5QVhuc3g4WWZnUzVjRnJEYmFWVHQ0RnhFNjlsTFY3TFlFSE9HZGtudA?oc=5",
+        "pubDate": "Thu, 13 Aug 2026 07:00:00 GMT",
+        "description": "重磅 | 国家能源局发布《中国氢能发展报告（2026）》 &nbsp;&nbsp; 新浪财经"
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-07 20:44 UTC"
+    "updated": "2026-12-08 07:40 UTC"
   },
   "policy_ndrc": {
     "items": [
@@ -537,6 +537,6 @@
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-07 20:44 UTC"
+    "updated": "2026-12-08 07:40 UTC"
   }
 }
