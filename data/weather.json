@@ -2,17 +2,17 @@
   "Beijing": {
     "name": "北京",
     "current": {
-      "temp": -5,
-      "icon": "🌤️",
-      "desc": "晴间多云"
+      "temp": -2,
+      "icon": "☁️",
+      "desc": "阴"
     },
     "daily": [
       {
         "date": "2026-12-08",
         "icon": "☁️",
         "desc": "阴",
-        "max": -2,
-        "min": -6
+        "max": -1,
+        "min": -5
       },
       {
         "date": "2026-12-09",
@@ -25,47 +25,47 @@
         "date": "2026-12-10",
         "icon": "🌨️",
         "desc": "小雪",
-        "max": -4,
-        "min": -10
+        "max": -2,
+        "min": -8
       },
       {
         "date": "2026-12-11",
-        "icon": "⛅",
-        "desc": "多云",
-        "max": -5,
-        "min": -12
+        "icon": "☁️",
+        "desc": "阴",
+        "max": -4,
+        "min": -11
       },
       {
         "date": "2026-12-12",
         "icon": "☁️",
         "desc": "阴",
-        "max": -4,
-        "min": -12
+        "max": -2,
+        "min": -10
       },
       {
         "date": "2026-12-13",
         "icon": "☁️",
         "desc": "阴",
-        "max": -1,
-        "min": -10
+        "max": 0,
+        "min": -8
       },
       {
         "date": "2026-12-14",
         "icon": "⛅",
         "desc": "多云",
-        "max": -5,
+        "max": -3,
         "min": -12
       }
     ],
     "source": "Open-Meteo",
-    "updated": "2026-12-07 20:55 UTC"
+    "updated": "2026-12-08 07:45 UTC"
   },
   "Shanghai": {
     "name": "上海",
     "current": {
-      "temp": 10,
-      "icon": "🌦️",
-      "desc": "小雨"
+      "temp": 11,
+      "icon": "☁️",
+      "desc": "阴"
     },
     "daily": [
       {
@@ -94,120 +94,120 @@
         "icon": "☁️",
         "desc": "阴",
         "max": 11,
-        "min": 4
+        "min": 5
       },
       {
         "date": "2026-12-12",
-        "icon": "☁️",
-        "desc": "阴",
-        "max": 12,
+        "icon": "🌦️",
+        "desc": "阵雨",
+        "max": 13,
         "min": 8
       },
       {
         "date": "2026-12-13",
-        "icon": "🌧️",
-        "desc": "中雨",
-        "max": 13,
-        "min": 10
+        "icon": "🌦️",
+        "desc": "阵雨",
+        "max": 15,
+        "min": 11
       },
       {
         "date": "2026-12-14",
         "icon": "🌦️",
         "desc": "小雨",
-        "max": 10,
-        "min": 5
+        "max": 11,
+        "min": 6
       }
     ],
     "source": "Open-Meteo",
-    "updated": "2026-12-07 20:55 UTC"
+    "updated": "2026-12-08 07:45 UTC"
   },
   "Nanchang": {
     "name": "南昌",
     "current": {
-      "temp": 10,
+      "temp": 11,
       "icon": "☁️",
       "desc": "阴"
     },
     "daily": [
       {
         "date": "2026-12-08",
-        "icon": "🌧️",
-        "desc": "中雨",
-        "max": 11,
-        "min": 8
-      },
-      {
-        "date": "2026-12-09",
-        "icon": "🌦️",
-        "desc": "小雨",
-        "max": 9,
-        "min": 7
-      },
-      {
-        "date": "2026-12-10",
-        "icon": "🌦️",
-        "desc": "小雨",
-        "max": 8,
-        "min": 6
-      },
-      {
-        "date": "2026-12-11",
-        "icon": "🌦️",
-        "desc": "小雨",
-        "max": 10,
-        "min": 6
-      },
-      {
-        "date": "2026-12-12",
         "icon": "🌦️",
         "desc": "小雨",
         "max": 12,
         "min": 8
       },
       {
-        "date": "2026-12-13",
-        "icon": "🌧️",
+        "date": "2026-12-09",
+        "icon": "🌦️",
+        "desc": "小雨",
+        "max": 10,
+        "min": 8
+      },
+      {
+        "date": "2026-12-10",
+        "icon": "🌦️",
+        "desc": "小雨",
+        "max": 9,
+        "min": 7
+      },
+      {
+        "date": "2026-12-11",
+        "icon": "🌦️",
+        "desc": "小雨",
+        "max": 10,
+        "min": 7
+      },
+      {
+        "date": "2026-12-12",
+        "icon": "🌦️",
         "desc": "阵雨",
-        "max": 11,
+        "max": 13,
+        "min": 9
+      },
+      {
+        "date": "2026-12-13",
+        "icon": "🌦️",
+        "desc": "阵雨",
+        "max": 12,
         "min": 9
       },
       {
         "date": "2026-12-14",
-        "icon": "🌦️",
-        "desc": "小雨",
+        "icon": "☁️",
+        "desc": "阴",
         "max": 10,
         "min": 6
       }
     ],
     "source": "Open-Meteo",
-    "updated": "2026-12-07 20:55 UTC"
+    "updated": "2026-12-08 07:45 UTC"
   },
   "Xining": {
     "name": "西宁",
     "current": {
-      "temp": -6,
-      "icon": "☁️",
-      "desc": "阴"
+      "temp": -2,
+      "icon": "🌤️",
+      "desc": "晴间多云"
     },
     "daily": [
       {
         "date": "2026-12-08",
-        "icon": "🌨️",
-        "desc": "小雪",
-        "max": -3,
-        "min": -8
-      },
-      {
-        "date": "2026-12-09",
         "icon": "☁️",
         "desc": "阴",
         "max": -2,
-        "min": -12
+        "min": -9
+      },
+      {
+        "date": "2026-12-09",
+        "icon": "🌫️",
+        "desc": "雾",
+        "max": -1,
+        "min": -11
       },
       {
         "date": "2026-12-10",
-        "icon": "☁️",
-        "desc": "阴",
+        "icon": "🌫️",
+        "desc": "雾",
         "max": -2,
         "min": -13
       },
@@ -223,39 +223,39 @@
         "icon": "☁️",
         "desc": "阴",
         "max": 0,
-        "min": -9
+        "min": -10
       },
       {
         "date": "2026-12-13",
-        "icon": "☁️",
-        "desc": "阴",
+        "icon": "🌨️",
+        "desc": "小雪",
         "max": -1,
-        "min": -11
+        "min": -8
       },
       {
         "date": "2026-12-14",
         "icon": "🌨️",
-        "desc": "小雪",
-        "max": -3,
-        "min": -6
+        "desc": "中雪",
+        "max": -4,
+        "min": -8
       }
     ],
     "source": "Open-Meteo",
-    "updated": "2026-12-07 20:55 UTC"
+    "updated": "2026-12-08 07:45 UTC"
   },
   "Harbin": {
     "name": "哈尔滨",
     "current": {
-      "temp": -22,
-      "icon": "🌤️",
-      "desc": "晴间多云"
+      "temp": -17,
+      "icon": "☀️",
+      "desc": "晴"
     },
     "daily": [
       {
         "date": "2026-12-08",
-        "icon": "⛅",
-        "desc": "多云",
-        "max": -15,
+        "icon": "☁️",
+        "desc": "阴",
+        "max": -14,
         "min": -22
       },
       {
@@ -269,13 +269,13 @@
         "date": "2026-12-10",
         "icon": "☁️",
         "desc": "阴",
-        "max": -18,
+        "max": -17,
         "min": -23
       },
       {
         "date": "2026-12-11",
-        "icon": "☀️",
-        "desc": "晴",
+        "icon": "🌤️",
+        "desc": "晴间多云",
         "max": -18,
         "min": -26
       },
@@ -283,14 +283,14 @@
         "date": "2026-12-12",
         "icon": "☁️",
         "desc": "阴",
-        "max": -13,
-        "min": -24
+        "max": -12,
+        "min": -23
       },
       {
         "date": "2026-12-13",
-        "icon": "☁️",
-        "desc": "阴",
-        "max": -15,
+        "icon": "⛅",
+        "desc": "多云",
+        "max": -16,
         "min": -24
       },
       {
@@ -302,21 +302,21 @@
       }
     ],
     "source": "Open-Meteo",
-    "updated": "2026-12-07 20:55 UTC"
+    "updated": "2026-12-08 07:45 UTC"
   },
   "Yinchuan": {
     "name": "银川",
     "current": {
-      "temp": -5,
-      "icon": "⛅",
-      "desc": "多云"
+      "temp": 2,
+      "icon": "☁️",
+      "desc": "阴"
     },
     "daily": [
       {
         "date": "2026-12-08",
         "icon": "☁️",
         "desc": "阴",
-        "max": 1,
+        "max": 2,
         "min": -6
       },
       {
@@ -324,45 +324,45 @@
         "icon": "🌨️",
         "desc": "小雪",
         "max": 2,
-        "min": -6
+        "min": -5
       },
       {
         "date": "2026-12-10",
         "icon": "🌤️",
         "desc": "晴间多云",
-        "max": -2,
-        "min": -9
+        "max": -1,
+        "min": -8
       },
       {
         "date": "2026-12-11",
-        "icon": "🌤️",
-        "desc": "晴间多云",
-        "max": 0,
-        "min": -11
+        "icon": "☁️",
+        "desc": "阴",
+        "max": 2,
+        "min": -9
       },
       {
         "date": "2026-12-12",
         "icon": "☁️",
         "desc": "阴",
-        "max": 1,
-        "min": -9
+        "max": 2,
+        "min": -5
       },
       {
         "date": "2026-12-13",
         "icon": "☁️",
         "desc": "阴",
-        "max": -3,
-        "min": -11
+        "max": -1,
+        "min": -5
       },
       {
         "date": "2026-12-14",
         "icon": "🌨️",
         "desc": "中雪",
-        "max": -4,
-        "min": -8
+        "max": -3,
+        "min": -5
       }
     ],
     "source": "Open-Meteo",
-    "updated": "2026-12-07 20:55 UTC"
+    "updated": "2026-12-08 07:45 UTC"
   }
 }
