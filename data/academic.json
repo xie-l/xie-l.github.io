@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07 12:57 UTC",
+  "updated": "2026-12-14 18:52 UTC",
   "source": "Semantic Scholar",
   "author": {
     "author_id": "14696333",
     "name": "Liang Xie",
     "paper_count": 34,
-    "citation_count": 905,
+    "citation_count": 913,
     "h_index": 18
   },
   "top_papers": [
@@ -40,7 +40,7 @@
     {
       "title": "Pulsed dynamic electrolysis enhanced PEMWE hydrogen production: Revealing the effects of pulsed electric fields on protons mass transport and hydrogen bubble escape",
       "year": 2024,
-      "citations": 44,
+      "citations": 46,
       "venue": "Journal of Energy Chemistry",
       "doi": "10.1016/j.jechem.2024.08.033"
     },
@@ -73,6 +73,13 @@
       "doi": "10.1016/j.seppur.2023.125464"
     },
     {
+      "title": "Enhanced hydrogen production enabled by pulsed potential coupled sulfite electrooxidation water electrolysis system",
+      "year": 2024,
+      "citations": 29,
+      "venue": "Renewable Energy",
+      "doi": "10.1016/j.renene.2024.120464"
+    },
+    {
       "title": "Experimental and numerical studies on the heating mechanism of millimeter multi-particle system under microwave irradiation",
       "year": 2022,
       "citations": 29,
@@ -94,13 +101,6 @@
       "doi": "10.1073/pnas.2316352121"
     },
     {
-      "title": "Enhanced hydrogen production enabled by pulsed potential coupled sulfite electrooxidation water electrolysis system",
-      "year": 2024,
-      "citations": 26,
-      "venue": "Renewable Energy",
-      "doi": "10.1016/j.renene.2024.120464"
-    },
-    {
       "title": "Edge and defect sites in porous activated coke enable highly efficient carbon-assisted water electrolysis for energy-saving hydrogen production",
       "year": 2022,
       "citations": 26,
@@ -110,7 +110,7 @@
     {
       "title": "Insight the OER and CER selectivity of single-atom catalysts for seawater splitting: A DFT perspective",
       "year": 2024,
-      "citations": 24,
+      "citations": 25,
       "venue": "International journal of hydrogen energy",
       "doi": "10.1016/j.ijhydene.2024.09.457"
     },
