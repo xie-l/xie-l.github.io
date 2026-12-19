@@ -27,7 +27,7 @@
         "link": "https://www.nature.com/articles/d41586-026-04172-y",
         "pubDate": "2026-12-18",
         "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.",
-        "title_cn": "简报聊天：2027年人工智能将迎来怎样的发展？"
+        "title_cn": "简报聊天：2027年人工智能将迎来哪些发展？"
       },
       {
         "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
@@ -59,123 +59,123 @@
       }
     ],
     "source": "Nature",
-    "updated": "2026-12-19 01:15 UTC"
+    "updated": "2026-12-19 07:51 UTC"
   },
   "tech_cn": {
     "items": [
       {
-        "title": "民间 PC 移植版《GTA 6》游戏 Mod 彻底放飞：买房、全城热舞...",
-        "link": "https://www.ithome.com/1/044/375.htm",
-        "pubDate": "Sat, 19 Dec 2026 00:47:25 GMT",
-        "description": "IT之家 12 月 19 日消息，游戏媒体 Kotaku 昨日（12 月 18 日）发布博文，报道称尽管《侠盗猎车手 VI》（GTA 6）游戏尚未官方登陆 PC 平台， 但在民间社区已涌现大量非官方 PC 移植版，并衍生出大量 Mod。 该媒体指出，自 Cyberleek 上月在网络上公开 XBOX 版《GTA 6》游戏及其可执行文件后，民间 PC 版移植进展神速，且 Mod 内容也越来越丰富。 有人把《堡垒之夜》的舞蹈动作加入游戏，触发后附近所有 NPC 会一起跳舞，形成大规模快闪。也有视频把《我的世界》敌人和《星球大战》飞船放进同一场景。 另一款 Mod 新增房屋购买与装饰、领养宠物狗等玩"
+        "title": "国家能源局：11 月全社会用电量 8720 亿千瓦时，同比增长 4.3%",
+        "link": "https://www.ithome.com/1/044/517.htm",
+        "pubDate": "Sat, 19 Dec 2026 07:33:27 GMT",
+        "description": "IT之家 12 月 19 日消息，据国家能源局官方公众号今天（19 日）下午披露，11 月份，全社会用电量达到 8720 亿千瓦时，同比增长 4.3%，较 9、10 月份明显回升，分别提高 3.1 和 2.8 个百分点，为 下半年来最高增速 。 第一产业用电量 115 亿千瓦时，同比增长 2.5%。 第二产业用电量 5767 亿千瓦时，同比增长 2.0%；其中，工业用电量 5716 亿千瓦时，同比增长 2.1%，高技术及装备制造业用电量 1099 亿千瓦时，同比增长 7.3%。 第三产业用电量 1714 亿千瓦时，同比增长 11.7%；其中，充换电服务业、互联网数据服务用电量分别为 196 亿"
       },
       {
-        "title": "Anthropic CEO 阿莫迪向同行“开炮”：有的 CEO“凌驾于法律之上”",
-        "link": "https://www.ithome.com/1/044/374.htm",
-        "pubDate": "Sat, 19 Dec 2026 00:47:17 GMT",
-        "description": "IT之家 12 月 19 日消息，谈起科技圈的其他掌门人，Anthropic CEO 达里奥 · 阿莫迪毫不留情。 据《商业内幕》18 日报道，阿莫迪这次将矛头指向那些“不可或缺”的 CEO，指责他们“凌驾于法律之上”。 在播客节目的采访中，主持人问阿莫迪，希望将来人们因为什么记住他。阿莫迪回答说，他希望 Anthropic 尽可能淡化自己的个人色彩。公司有七名联合创始人，员工的贡献也功不可没。 对于一家科技公司逐渐变得以某个人为中心的现象，他向来不喜欢。“过去一个月里，我们就见过这样的例子。不管你做错了多少事，你就是不可或缺。 这些人对公司太重要了，公司非得把他们请回来不可。他们凌驾于法律之"
+        "title": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
+        "link": "https://www.ithome.com/1/044/511.htm",
+        "pubDate": "Sat, 19 Dec 2026 07:31:34 GMT",
+        "description": "IT之家 12 月 19 日消息，在最新开源存储系统 3FS 技术论文中， 深度求索（DeepSeek）公开了 V4 系列大模型生产环境下的 KV 缓存实测数据。 根据论文表述， 整套 3FS 多集群总存储规模达到 1EiB，折合约 115 万 TB ，为了摆脱完全依赖昂贵内存做缓存的局限，其中专门划出 100PiB 存储空间用于存放大模型推理 KV 缓存。 用于 KV Cache 的 3FS 实例有 300 个存储节点，每个存储节点的硬件配置如下： 组件 规格 数量 单项参数 节点合计 CPU AMD EPYC 9A85 1 颗 96 核 96 核 DRAM DDR5 6400 MHz 12"
       },
       {
-        "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制",
-        "link": "https://www.ithome.com/1/044/373.htm",
-        "pubDate": "Sat, 19 Dec 2026 00:28:56 GMT",
-        "description": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 Tauron 近日先后遭遇网络攻击，导致部分业务运营受到影响，客户数据也可能遭到泄露。 公开信息显示， Orlen 是中东欧地区最大的综合能源集团 ，业务涵盖油气开采、炼油、石化、电力生产及燃油零售，在 7 个国家运营着 7 座炼油厂和约 3,500 座加油站，年营收约 712 亿美元 （IT之家注：现汇率约合 4,777.73 亿元人民币） 。 Orlen 于当地时间昨日发布公告称，公司基础设施遭遇严重网络攻击。尽管旗下炼油厂和能源设施仍正常运行，但部分 Orlen 加油站"
+        "title": "网易《天下：无限》官宣：共创“数值与养成”、AI+DLSS 重做美术资产，2028 年上线",
+        "link": "https://www.ithome.com/1/044/509.htm",
+        "pubDate": "Sat, 19 Dec 2026 07:21:41 GMT",
+        "description": "IT之家 12 月 19 日消息，网易《天下》团队 12 月 18 日宣布启动《天下》20 周年重制共创计划，新作定名为《天下：无限》，号称是“我们这代人的最后一款 MMO”。 据介绍，《天下：无限》目标是在 2028 年《天下》二十周年之际推出。官方同步开放预约与首轮测试报名。 网易官方宣布将重做养成体系，并开启《天下：无限》首轮共创，先从 MMO 最核心的“数值与养成”开始。 网易将《天下：无限》的数值与养成设计宗旨概括为“花小钱，玩数值”，并借鉴赛季制 RPG 与 SLG 品类的设计，推出两套独立于现有《天下》服务器生态的方案 —— 轻享服生态与大战场生态。 轻享服生态主打“统一开局，万"
       },
       {
-        "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
-        "link": "https://www.ithome.com/1/044/372.htm",
-        "pubDate": "Sat, 19 Dec 2026 00:24:38 GMT",
-        "description": "IT之家 12 月 19 日消息，当地时间 18 日，微软宣布，加快为旗下关键产品和服务 部署安全性更高的后量子加密技术 。此前，美国国家安全局警告称，AI 技术突破对密码技术构成重大威胁。 业界越来越担心，AI 可能削弱现有主流加密技术的安全性，促使科技公司加速转向后量子密码技术，以抵御高性能量子计算机发起的攻击。 微软将旗下关键产品和服务全面转向混合密码技术的目标时间 从 2029 年提前至 2027 年底 。据IT之家了解，混合密码技术结合了传统加密技术和后量子算法。 本月早些时候，谷歌和 Mozilla 宣布，旗下浏览器将 逐步弃用广泛应用的 P-256 密码标准 。 当天，微软还加入"
+        "title": "北汽星钽 5X 燃油版将于 12 月 25 日上市，搭载 2.0T 发动机",
+        "link": "https://www.ithome.com/1/044/508.htm",
+        "pubDate": "Sat, 19 Dec 2026 07:20:11 GMT",
+        "description": "IT之家 12 月 19 日消息，据汽车之家消息，北京越野旗下全新中大型 SUV 星钽 5X 燃油版将于 12 月 25 日正式上市， 燃油版车型搭载 2.0T 发动机，最大功率 187kW 。 据IT之家此前报道，11 月 12 日， 北汽星钽 5X 插混、纯电版车型已经上市 ，共推出 7 款车型，售价区间为 12.99 万-17.49 万元，权益后 12.69 万-17.19 万元。 纯电版： 625km 标准版：上市指导价 12.99 万元，限时焕新价 12.69 万元 625km 乾崑智驾版：上市指导价 14.99 万元，限时焕新价 14.69 万元 625km 乾崑智驾舒享版：上市指"
       },
       {
-        "title": "填密码不用再戳屏幕确认，iOS 27.4 拟为苹果 iPhone Duo 带来“无感”自动填充",
-        "link": "https://www.ithome.com/1/044/371.htm",
-        "pubDate": "Sat, 19 Dec 2026 00:23:48 GMT",
-        "description": "IT之家 12 月 19 日消息，开发者 @itspdfu 今天（12 月 19 日）在 X 平台发布推文，爆料称在 iOS 27.4 首个 Beta 开发者预览版中， 苹果公司正在优化 iPhone Duo 的密码自动填充体验。 当前 iPhone Duo 在使用密码自动填充时，需要分两步操作。自动填充建议出现后，用户要先点击“填充密码”按钮，再用 Touch ID 验证，验证通过后才会填入账号密码。 而根据最新曝光的演示动画，苹果在 iOS 27.4 中简化该流程，自动填充建议出现后，系统会立即调起 Touch ID 验证，用户不用再点“填充密码”，把手指放在传感器上即可完成填充。IT之家"
+        "title": "数据中心成“吞电兽”：美国最大电网运营商警告明年夏天恐出现轮流停电",
+        "link": "https://www.ithome.com/1/044/507.htm",
+        "pubDate": "Sat, 19 Dec 2026 07:07:54 GMT",
+        "description": "IT之家 12 月 19 日消息，据外媒 The Register 当地时间 17 日报道，美国最大电网运营商 PJM Interconnection（下称 PJM）希望获得 对新建数据中心实施限电 的权限，并警告称，随着电网压力不断加大， 最早到 2027 年夏季就可能需要轮流停电 。 PJM 运营高级副总裁迈克 · 布赖森回顾道，“从 2023 年起，PJM 就一直在警告，电力供需形势越来越紧张，恐怕难以维持用户所期待的供电可靠性。当初我们警告大家提防的风险，如今成了电网运行中不得不面对的现实。” PJM 面临的不仅是发电能力吃紧的问题，输电能力同样捉襟见肘。但在布赖森看来，发电和输电基础"
       },
       {
-        "title": "苹果在美国特拉华州 1.107 亿美元专利罚单被撤，法官改判仅需象征性支付 2 美元",
-        "link": "https://www.ithome.com/1/044/370.htm",
-        "pubDate": "Sat, 19 Dec 2026 00:23:39 GMT",
-        "description": "IT之家 12 月 19 日消息，美国特拉华州联邦法院近日推翻了一项针对苹果公司的 1.107 亿美元 （IT之家注：现汇率约合 7.43 亿元人民币） 专利侵权赔偿判决，但维持了苹果侵犯西班牙企业 TOT Power Control 专利的认定。这意味着，尽管苹果仍被认定存在专利侵权行为，但最终需要支付的赔偿金额几乎被全部取消。 综合路透社报道，TOT Power Control 于 2021 年起诉苹果，指控该公司未经授权，在 iPhone、iPad 和 Apple Watch 等产品使用的无线通信芯片中采用了自家专利技术。 特拉华州联邦法院陪审团在 2025 年 6 月底一致认定苹果侵犯"
+        "title": "消息称索尼 A7S4 即将发布：采用 FX5 同款传感器，机身设计风格类似 A7R6",
+        "link": "https://www.ithome.com/1/044/506.htm",
+        "pubDate": "Sat, 19 Dec 2026 07:06:48 GMT",
+        "description": "IT之家 12 月 19 日消息，据 SonyAlphaRumors 援引五位不同的可靠消息源报道，索尼很快就会发布新款 A7S IV（A7S4）。 爆料称，索尼 A7S4 采用与 FX5 相同的 1680 万像素传感器（索尼官方宣传 FX5 有效像素数为 1660 万像素），机身设计风格与 A7R VI（A7R6）一致，售价为 4,600 欧元 （IT之家注：现汇率约合 32,983 元人民币） 。 ▲ 索尼 FX5 ▲ 索尼 Alpha 7R VI 此外，A7S4 内置电子取景器（EVF，分辨率可能达到 940 万点），热靴无需在电子取景器或其他配件之间“二选一”，采用 Alpha 系列菜"
       },
       {
-        "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
-        "link": "https://www.ithome.com/1/044/369.htm",
-        "pubDate": "Sat, 19 Dec 2026 00:15:31 GMT",
-        "description": "IT之家 12 月 19 日消息，亚马逊宣布与无人机配送企业 Zipline 达成合作协议，计划从 2027 年起在美国扩大无人机配送服务覆盖范围。 此次合作可以看作是为亚马逊的物流网络增加一家外部配送合作伙伴。亚马逊目前采用自营物流与第三方配送服务相结合的模式，Zipline 将负责处理指定站点符合条件的订单，为商品配送提供更多选择，减少对传统道路运输的依赖。 根据协议，Zipline 将主要围绕 Amazon Now 配送站点开展业务，旨在实现“30 分钟内完成订单配送”。此外，双方还计划在部分亚马逊当日达（Same-Day Delivery）站点部署无人机配送服务。 不过亚马逊尚未公布具"
+        "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra 处理器、10080mAh 大电池",
+        "link": "https://www.ithome.com/1/044/505.htm",
+        "pubDate": "Sat, 19 Dec 2026 07:01:04 GMT",
+        "description": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP69K 防尘防水。 REDMI Note 18 系列手机将在 12 月 22 日正式发布，包含 Note 18、Note 18 Pro 和 Note 18 Pro Max 三款机型，官方号称将以“超国标品质”打造新一代国民手机，更抗摔、更防水、更"
       },
       {
-        "title": "三星 16 英寸 Googlebook 安卓笔记本曝光，额定 60.6Wh 电池",
-        "link": "https://www.ithome.com/1/044/368.htm",
-        "pubDate": "Sat, 19 Dec 2026 00:12:21 GMT",
-        "description": "IT之家 12 月 19 日消息，科技媒体 SamMobile 昨日（12 月 18 日）发布博文，通过挖掘贸易清单数据， 发现了三星 Googlebook 笔记本的踪迹，共有 14 英寸和 16 英寸两种规格。 IT之家注：Googlebook 笔记本建立在安卓技术栈上，并结合了 ChromeOS 的桌面基础，应用生态同样来自安卓，大体上能叫“安卓笔记本”。 贸易记录显示， 16 英寸版本的电池额定容量为 60.6Wh ，与 Galaxy Book 4 Edge（16 英寸）相同，预估上市后宣传的典型值为 61.8Wh。另有出货记录列出了型号为 XE940XSA-KV1US 的机型，暗示该机"
+        "title": "摩米士推出 Passport 磁吸移动电源：适配苹果 iPhone Duo 尺寸，提供 5000/10000mAh 版本，373 元起",
+        "link": "https://www.ithome.com/1/044/504.htm",
+        "pubDate": "Sat, 19 Dec 2026 06:54:37 GMT",
+        "description": "IT之家 12 月 19 日消息，摩米士现已在京东上架 Passport 磁吸移动电源，相应产品尺寸专为苹果 iPhone Duo 设计，可以吸附在机型背面。 京东 摩米士 Passport 移动电源 373 元起 直达链接 其中，5000mAh 版本支持 20W 有线输出和 15W 无线输出， 首发价 373 元 ；10000mAh 版本支持 45W 有线输出和 15W 无线输出， 首发价 438 元 。不过这两款产品为苹果设备无线充电时功率最高仅为 7.5W。 两款产品均采用近方形机身设计，尺寸 86x80mm，其中 5000mAh 版本厚度 10mm，10000mAh 版本厚度 16mm"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-19 01:15 UTC"
+    "updated": "2026-12-19 07:51 UTC"
   },
   "energy_intl": {
     "items": [
+      {
+        "title": "E‑bike & E‑scooter Injuries in Children Rising Sharply Across the US — New Research",
+        "link": "https://cleantechnica.com/2026/12/18/e-bike-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research/",
+        "pubDate": "Sat, 19 Dec 2026 04:12:35 +0000",
+        "description": "Injuries from electric bicycles and scooters among children are rising at an alarming rate. That’s the main finding from our newly published research in the Journal of American Medical Association. Using electronic health records from six major U.S. pediatric health systems participating in PEDSnet,",
+        "title_cn": "一项新研究表明，美国儿童因电动自行车和电动滑板车受伤的事件急剧增加"
+      },
+      {
+        "title": "Solar & Storage Industry Statement on Senate Passage of Farm Bill",
+        "link": "https://cleantechnica.com/2026/12/18/solar-storage-industry-statement-on-senate-passage-of-farm-bill/",
+        "pubDate": "Sat, 19 Dec 2026 03:15:56 +0000",
+        "description": "Farm, Food, and National Security Act of 2026 Now Heads to President&#8217;s Desk WASHINGTON D.C. — Following is a statement from Tim Pawlenty, CEO of the Solar Energy Industries Association (SEIA) on Senate passage of the Farm, Food, and National Security Act of 2026: “This long-awaited Farm Bill w",
+        "title_cn": "太阳能与储能行业就参议院通过《农业法案》发表声明"
+      },
+      {
+        "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects",
+        "link": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/",
+        "pubDate": "Sat, 19 Dec 2026 02:53:48 +0000",
+        "description": "SEOUL, South Korea — Hyundai Motor Group (the Group) has signed investment agreements with the Saemangeum Development and Investment Agency (SDIA), Jeonbuk State, Gunsan City and other relevant organizations for the development of an artificial intelligence (AI) data center and solar power facilitie",
+        "title_cn": "现代汽车集团签署新万金人工智能数据中心和太阳能发电项目投资协议"
+      },
+      {
+        "title": "Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power",
+        "link": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power/",
+        "pubDate": "Sat, 19 Dec 2026 02:15:09 +0000",
+        "description": "MYSTIC, Connecticut — Today, environmental organizations, elected officials, and local offshore wind supporters celebrated ten years of offshore wind powering communities across the Northeast. State Representatives Joe Courtney and Aundre Bumgarder, Sierra Club, Save the Sound, and others gathered t",
+        "title_cn": "拥抱风能：塞拉俱乐部、当选官员和合作伙伴庆祝美国海上风电发展10周年"
+      },
+      {
+        "title": "Beyond the Crash Test: What Being a “5-Star Safety Organization” Actually Means in Practice",
+        "link": "https://cleantechnica.com/2026/12/18/beyond-the-crash-test-what-being-a-5-star-safety-organization-actually-means-in-practice/",
+        "pubDate": "Sat, 19 Dec 2026 02:05:10 +0000",
+        "description": "When most people hear the phrase “5-star safety rating,” they picture a showroom window sticker or a crash-test dummy colliding with a barrier. Physical crashworthiness is certainly a critical foundation of safety—and 100% of Waymo’s commercial fleet is built on vehicle platforms awarded top ratings",
+        "title_cn": "超越碰撞测试：成为“五星安全组织”在实践中真正意味着什么"
+      },
+      {
+        "title": "Sierra Club Condemns Trump Administration’s Weakened Pollution Standards for Heavy-Duty Trucks",
+        "link": "https://cleantechnica.com/2026/12/18/sierra-club-condemns-trump-administrations-weakened-pollution-standards-for-heavy-duty-trucks/",
+        "pubDate": "Sat, 19 Dec 2026 01:38:53 +0000",
+        "description": "Trump EPA Delivers on Request from the Trucking Industry WASHINGTON, D.C. — Today, Trump’s Environmental Protection Agency finalized a roll back weakening the standards that regulate nitrogen oxide emissions from heavy-duty vehicle engines. Weaker federal truck NOx pollution standards will lead to m",
+        "title_cn": "塞拉俱乐部谴责特朗普政府放松重型卡车污染标准"
+      },
       {
         "title": "Trump Forces Dirty Coal Plant Unit to Run Past Retirement, Raising Prices for Everyday Customers",
         "link": "https://cleantechnica.com/2026/12/18/trump-forces-dirty-coal-plant-unit-to-run-past-retirement-raising-prices-for-everyday-customers/",
         "pubDate": "Sat, 19 Dec 2026 01:06:16 +0000",
         "description": "Organizations are planning to take action to contest the U.S. Department of Energy’s Section 202(c) BECKER, Minnesota — National and local environmental and public interest groups are considering legal action after the Trump administration’s Department of Energy today invoked an emergency order to f",
-        "title_cn": "特朗普迫使一家污染严重的燃煤电厂机组在退役后继续运行，导致普通消费者的电价上涨"
+        "title_cn": "特朗普强迫一家污染严重的燃煤电厂机组在退役后继续运行，导致普通消费者的电价上涨"
       },
       {
         "title": "A Year Since First Illegal Order, the Trump Administration Renews Coal Extension in Indiana for a Fifth Time",
         "link": "https://cleantechnica.com/2026/12/18/a-year-since-first-illegal-order-the-trump-administration-renews-coal-extension-in-indiana-for-a-fifth-time/",
         "pubDate": "Sat, 19 Dec 2026 00:55:38 +0000",
         "description": "INDIANA — A year since the first order, the Trump Department of Energy (DOE) has renewed its illegal extension for the Culley and Schahfer coal-fired power plants a fifth time–further racking up a bill for midwest customers. Last month, the administration attempted yet another illegal renewal of the",
-        "title_cn": "自首个非法命令发布一年后，特朗普政府第五次延长印第安纳州的煤炭开采期限"
-      },
-      {
-        "title": "Google’s Data Centres Have 1 GW of Demand Response Deals. The Computing Still Comes First.",
-        "link": "https://cleantechnica.com/2026/12/18/googles-data-centres-have-1-gw-of-demand-response-deals-the-computing-still-comes-first/",
-        "pubDate": "Fri, 18 Dec 2026 15:30:39 +0000",
-        "description": "Google announced in March that it had signed 1 GW of data-centre demand-response capacity into electricity contracts with five US utilities. Selected machine-learning workloads can be delayed or moved when the grid is under strain, giving utilities a way to connect large new customers while power in",
-        "title_cn": "Google 的数据中心拥有 1 GW 的需求响应交易。计算仍然是第一位的。"
-      },
-      {
-        "title": "Misconceptions About Transport Are An Effective Lobby",
-        "link": "https://cleantechnica.com/2026/12/18/misconceptions-about-transport-are-an-effective-lobby/",
-        "pubDate": "Fri, 18 Dec 2026 14:52:53 +0000",
-        "description": "Arie Bleijenberg explains how industry framing shapes transport myths Cheap transport is the main driver of freight transport growth and travel speed causes mobility growth. However, conventional wisdom makes us believe differently. Existing frames are in the interest of transport and mobility indus",
-        "title_cn": "对交通的误解是一种有效的游说手段"
-      },
-      {
-        "title": "Chinese EV Makes German Car Reviewer Cry",
-        "link": "https://cleantechnica.com/2026/12/18/chinese-ev-makes-german-car-reviewer-cry/",
-        "pubDate": "Fri, 18 Dec 2026 14:48:03 +0000",
-        "description": "For those of us who follow the EV market fairly closely — the whole EV market, globally — we know well that the best electric vehicles in the world are in China. Chinese EV makers produce them, and they sell them to Chinese consumers. Some of those EVs are starting ... [continued] The post Chinese E",
-        "title_cn": "中国电动汽车让德国汽车评论员落泪"
-      },
-      {
-        "title": "New Software: ’Tis the Season",
-        "link": "https://cleantechnica.com/2026/12/17/new-software-tis-the-season/",
-        "pubDate": "Fri, 18 Dec 2026 04:08:29 +0000",
-        "description": "Holiday Mode brings festive touches to your Rivian, plus new cold-weather comfort for winter driving. The holidays have a way of filling the calendar: the tree to haul, the relatives to pick up, the long drive home. We can’t clear your schedule, but we can make the ride a little ... [continued] The ",
-        "title_cn": "新软件：“佳节将至”"
-      },
-      {
-        "title": "Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress",
-        "link": "https://cleantechnica.com/2026/12/17/tesla-cybercab-crashes-elon-musk-congress-investigates/",
-        "pubDate": "Fri, 18 Dec 2026 03:50:40 +0000",
-        "description": "Tesla CEO Elon Musk has some 'splaining to do before Congress with the Cybercab being just the tip of an iceberg of investigations to come (Cybercab toy; cropped, courtesy of Tesla). The post Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress appeared first on CleanTechnica .",
-        "title_cn": "特斯拉首席执行官埃隆·马斯克与国会交锋之际，自动驾驶出租车出现异常行为"
-      },
-      {
-        "title": "Rivian Point to Point: Your Questions, Answered",
-        "link": "https://cleantechnica.com/2026/12/17/rivian-point-to-point-your-questions-answered/",
-        "pubDate": "Fri, 18 Dec 2026 02:24:05 +0000",
-        "description": "Most frequently asked questions about our most anticipated update yet There’s been so much excitement since we debuted Point to Point at our Autonomy &#38; AI Day event last week. Today, as we begin rolling out the feature through our Autonomy Early Access Program, we wanted to take a minute ... [co",
-        "title_cn": "Rivian 点对点服务：为您解答疑问"
+        "title_cn": "自首次非法下令以来已过去一年，特朗普政府第五次延长印第安纳州的煤炭开采期限"
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-19 01:15 UTC"
+    "updated": "2026-12-19 07:51 UTC"
   },
   "energy": {
     "items": [
@@ -237,16 +237,10 @@
       }
     ],
     "source": "Nature Energy",
-    "updated": "2026-12-19 01:15 UTC"
+    "updated": "2026-12-19 07:51 UTC"
   },
   "energy_cn": {
     "items": [
-      {
-        "title": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 - 世纪新能源网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQZkhqU0Y2TFJ2WmhLU0RhZU93akJzOFE1VXZxUlAzbWR6LUc5VGtTbWpSZWxablFFc3FUSmRlUVBla25SUHhBZFlWemdzLTJTSzBsRg?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 06:33:49 GMT",
-        "description": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 &nbsp;&nbsp; 世纪新能源网"
-      },
       {
         "title": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ - 碳索氢能网",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNjQ3RWI5dUFiYmh2TUxQVlZET1pzQWk3S3ZSbnRVeFVrSE1GZUVpU2ZaZnVTZkgyUlRoc0pPQWpUTVlmTld6NHNxcUtEbF9JRXJvYVhDQkZnZ2IwcDdB?oc=5",
@@ -254,10 +248,10 @@
         "description": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ &nbsp;&nbsp; 碳索氢能网"
       },
       {
-        "title": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 - 联合早报",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNDEyZzNhTWVQa3MtX3VVQ2FXT0VWQ1drekJJYnlGN01zM1FXcU9Ua080Y3BBYXhONVp1em9PZnBjNktuSlNGTWRfaE5RMl9ZYkxHTGMwZ21TaVhyWWgybGs1MWFsZ0p2bUZxeGE5NG8?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 03:42:47 GMT",
-        "description": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 &nbsp;&nbsp; 联合早报"
+        "title": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 - 世纪新能源网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQZkhqU0Y2TFJ2WmhLU0RhZU93akJzOFE1VXZxUlAzbWR6LUc5VGtTbWpSZWxablFFc3FUSmRlUVBla25SUHhBZFlWemdzLTJTSzBsRg?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 06:33:49 GMT",
+        "description": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 &nbsp;&nbsp; 世纪新能源网"
       },
       {
         "title": "【前方视野】解码绿氢：能源转型的“最后一块拼图” ——专访水电水利规划设计总院副院长张益国 - UN News",
@@ -272,10 +266,10 @@
         "description": "氢能产业正走向“精选赛道” &nbsp;&nbsp; 中国石化新闻网"
       },
       {
-        "title": "为什么氢能可能成为绿色能源的未来| World Economic Forum - World Economic Forum",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2k0c3pzMUg5dlhOc1V0eV9HMkJKVkJEcVVFdU5yanJQSFdGN2RrMlNsNXFqVVEwc1dBQ3BkQUh3ak5tQlBoM2JBeHNDaHVzM0l1b1Y2bXdhak5jWC1RQzF1eWhJVWw3QnJKbkhUNl9SWUcxY3RkOGNqUjhNZWdqZ2F2aFBaSjZvU3E0ejgzLUh2a1RucDllT3RKaHpvenhRQllWOVd5ZFBtNjZHOTRYeHBhZGR5bUgxMHZXNFlrZFMxTkE?oc=5",
-        "pubDate": "Thu, 29 Oct 2026 03:24:30 GMT",
-        "description": "为什么氢能可能成为绿色能源的未来| World Economic Forum &nbsp;&nbsp; World Economic Forum"
+        "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+        "description": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 &nbsp;&nbsp; 国际氢能网"
       },
       {
         "title": "深化氢电协同融合 助力新型能源体系建设——《中国氢能发展报告（2026）》解读 - ideacarbon.org",
@@ -288,10 +282,16 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnLTdQNmhtdjBOTjJ0dzFFWDVnNDFPVE05Y1QwODNHMVVuQmJPTmw5bnJlYi02TUxTYVpVNEJNdGJnV2Y1eWhwSW1qVElscEZTLTNUQUNaemlfbTMySE0xTVJXRzlra2x0NU00UTJUQy1tNTNhQU9PRkE5QjU4eG8?oc=5",
         "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
         "description": "全球氢能产业迈向规模化应用关键期（国际视点） &nbsp;&nbsp; 人民日报"
+      },
+      {
+        "title": "为什么氢能可能成为绿色能源的未来| World Economic Forum - World Economic Forum",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2k0c3pzMUg5dlhOc1V0eV9HMkJKVkJEcVVFdU5yanJQSFdGN2RrMlNsNXFqVVEwc1dBQ3BkQUh3ak5tQlBoM2JBeHNDaHVzM0l1b1Y2bXdhak5jWC1RQzF1eWhJVWw3QnJKbkhUNl9SWUcxY3RkOGNqUjhNZWdqZ2F2aFBaSjZvU3E0ejgzLUh2a1RucDllT3RKaHpvenhRQllWOVd5ZFBtNjZHOTRYeHBhZGR5bUgxMHZXNFlrZFMxTkE?oc=5",
+        "pubDate": "Thu, 29 Oct 2026 03:24:30 GMT",
+        "description": "为什么氢能可能成为绿色能源的未来| World Economic Forum &nbsp;&nbsp; World Economic Forum"
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-18 18:51 UTC"
+    "updated": "2026-12-19 07:51 UTC"
   },
   "hydrogen": {
     "items": [
@@ -300,7 +300,7 @@
         "link": "https://fuelcellsworks.com/2026/12/15/fuel-cells/japan-s-obayashi-trials-mobile-hydrogen-refuelling-network-for-kobelco-excavators-using-toyota-tanks",
         "pubDate": "Fri, 18 Dec 2026 17:01:56 GMT",
         "description": "",
-        "title_cn": "日本大林组试用丰田储氢罐为小松挖掘机建立移动式加氢网络"
+        "title_cn": "日本大林组试用丰田储氢罐为小松挖掘机建立移动加氢网络"
       },
       {
         "title": "HYTING Secures €1.14 Million in EU Funding for ProSYS Project to Decarbonise Industrial Process Heating",
@@ -349,11 +349,11 @@
         "link": "https://fuelcellsworks.com/2026/12/18/electrolyzer/on-site-hydrogen-faster-power-pcc-hydrogen-starts-up-first-of-its-kind-ethanol-to-hydrogen-plant-in-cloverdale-indiana",
         "pubDate": "Fri, 18 Dec 2026 15:56:21 GMT",
         "description": "",
-        "title_cn": "现场制氢，更快供能：PCC Hydrogen在印第安纳州克洛弗代尔启动首座乙醇制氢厂"
+        "title_cn": "现场制氢，更快供能：PCC Hydrogen在印第安纳州克洛弗代尔启动首个乙醇制氢厂"
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-19 01:15 UTC"
+    "updated": "2026-12-19 07:51 UTC"
   },
   "papers": {
     "items": [
@@ -362,14 +362,14 @@
         "link": "https://arxiv.org/abs/2612.29450v1",
         "pubDate": "2026-12-17T18:59:59Z",
         "description": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ",
-        "title_cn": "文本嵌入的后验降维"
+        "title_cn": "关于文本嵌入的事后降维"
       },
       {
         "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
         "link": "https://arxiv.org/abs/2612.29446v1",
         "pubDate": "2026-12-17T18:59:57Z",
         "description": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human l",
-        "title_cn": "相信什么，学习什么：面向自我进化的大型多模态模型的基础学习课程"
+        "title_cn": "相信什么，学习什么：用于自我进化的大型多模态模型的基础学习课程"
       },
       {
         "title": "Broad Hierarchy of Relaxation Times at the Edge of Ergodicity Breaking in the Imbrie Model",
@@ -383,7 +383,7 @@
         "link": "https://arxiv.org/abs/2612.29393v1",
         "pubDate": "2026-12-17T18:51:00Z",
         "description": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments.",
-        "title_cn": "基准测试具身流体智力"
+        "title_cn": "基准测试体现流体智力"
       },
       {
         "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
@@ -404,7 +404,7 @@
         "link": "https://arxiv.org/abs/2612.29353v1",
         "pubDate": "2026-12-17T18:39:33Z",
         "description": "Given lists $S_x\\subseteq\\mathbb F_q$ for $x\\in\\mathbb F_q$, Andreev's problem asks whether a polynomial $f$ of bounded degree satisfies $f(x)\\in S_x$ for all $x$. We resolve Johnson's 1986 question by proving NP-completeness under deterministic many-one reductions at the strict degree bound $°f<\\fr",
-        "title_cn": "可编程多项式图：Andreev问题的NP-完全性和全长Nisan-Wigderson族的VNP-完全性"
+        "title_cn": "可编程多项式图：Andreev问题的NP完全性和全长Nisan-Wigderson族的VNP完全性"
       },
       {
         "title": "Investigating the Relationship Between Supernovae Types and Host Galaxy Morphology using Galaxy Zoo",
@@ -429,7 +429,7 @@
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-19 01:15 UTC"
+    "updated": "2026-12-19 07:51 UTC"
   },
   "policy_nea": {
     "items": [
@@ -458,12 +458,6 @@
         "description": "重磅！国家能源局：氢（氨、醇）储能纳入《新型储能项目管理规范》 &nbsp;&nbsp; 国际氢能网"
       },
       {
-        "title": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 - 碳索氢能网",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qcFJ5UzJna2tDaFNjMGpkT0lRT0hYMTdNMk14NjdvcEdYSGpjNi1taF8xN3I4OFg2N0NmOHpjZ2ROOXdFUjhveERKaUFSaHRteXlVSUs3cmNQaWlmbGhzNg?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 01:13:30 GMT",
-        "description": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 &nbsp;&nbsp; 碳索氢能网"
-      },
-      {
         "title": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 - ThePaper.cn",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdTdEUWZiS0xiZlhxQnZ1cldkS0cwdUJ4WXRXclRFcDhnUW1ERUFoYmZMY2dIbVBHdG5vWUstSnREQl9YaXJVRnpBZ2pIdmNfTmxJN0JSWTlLN1Q5ODA2ag?oc=5",
         "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
@@ -480,17 +474,23 @@
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5",
         "pubDate": "Fri, 30 Jan 2026 07:04:07 GMT",
         "description": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 &nbsp;&nbsp; 财联社"
+      },
+      {
+        "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSk9paHJFVWh0N0QxTUJ1ZktCdFg3STB1akI4VWRxLTdlenhLUURPRThxZ0c0aGI2YTFMUGxnZElJRkJZd0NkMlpfdGMzUQ?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "description": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 &nbsp;&nbsp; 弗戈工业在线"
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-19 01:15 UTC"
+    "updated": "2026-12-19 07:51 UTC"
   },
   "policy_ndrc": {
     "items": [
       {
         "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 13:28:11 GMT",
+        "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
         "description": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 &nbsp;&nbsp; 财联社"
       },
       {
@@ -530,13 +530,13 @@
         "description": "发改委688号文！有序推动多用户绿电直连发展！ &nbsp;&nbsp; 新浪财经"
       },
       {
-        "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5",
-        "pubDate": "Tue, 10 Feb 2026 08:00:00 GMT",
-        "description": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” &nbsp;&nbsp; 新京报"
+        "title": "“绿电直连”升级版政策出台 推动绿电就近消纳 - 财新网",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMlBNM202bzhnVTNOY1dhUHB5NEtVOUtBYmNLT1Q1cWZ5Y3p6MHF1WFRXXzhUQ1drUVlza1ZZRUw4N2c0Mm5JRHktdEVfNWpqYVo1VEpaYWdBUG40?oc=5",
+        "pubDate": "Thu, 21 May 2026 07:00:00 GMT",
+        "description": "“绿电直连”升级版政策出台 推动绿电就近消纳 &nbsp;&nbsp; 财新网"
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-19 01:15 UTC"
+    "updated": "2026-12-19 07:51 UTC"
   }
 }
