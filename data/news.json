@@ -20,7 +20,7 @@
         "link": "https://www.nature.com/articles/d41586-026-04046-3",
         "pubDate": "2026-12-18",
         "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.",
-        "title_cn": "神奇的叶子和挖掘出的诗歌：书籍简介"
+        "title_cn": "神奇的叶子和被挖掘的诗歌：书籍简介"
       },
       {
         "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
@@ -34,14 +34,14 @@
         "link": "https://www.nature.com/articles/d41586-026-04172-y",
         "pubDate": "2026-12-18",
         "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.",
-        "title_cn": "简报聊天：2027年人工智能将有何发展？"
+        "title_cn": "简报聊天：2027年人工智能将迎来哪些发展？"
       },
       {
         "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
         "link": "https://www.nature.com/articles/d41586-026-04162-0",
         "pubDate": "2026-12-18",
         "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.",
-        "title_cn": "10万年前，一群神秘的人生活在阿拉伯半岛——新线索暗示其起源于非洲"
+        "title_cn": "10万年前，一群神秘的人生活在阿拉伯半岛——新的线索暗示他们起源于非洲"
       },
       {
         "title": "The nostalgia trap",
@@ -55,127 +55,127 @@
         "link": "https://www.nature.com/articles/d41586-026-04073-0",
         "pubDate": "2026-12-18",
         "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0 Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.",
-        "title_cn": "让这14位科学家一举成名的挫折"
+        "title_cn": "让这14位科学家取得职业成功的挫折"
       }
     ],
     "source": "Nature",
-    "updated": "2026-12-20 00:55 UTC"
+    "updated": "2026-12-20 08:04 UTC"
   },
   "tech_cn": {
     "items": [
       {
-        "title": "华为鸿蒙 HarmonyOS 系统扫码能力升级，支持微信小程序“一步直达”",
-        "link": "https://www.ithome.com/1/044/661.htm",
-        "pubDate": "Sun, 20 Dec 2026 00:44:53 GMT",
-        "description": "IT之家 12 月 20 日消息，华为官方宣布，近日，微信小程序系统扫码直达能力在 HarmonyOS 端全新上线：用户通过负一屏、锁屏、控制中心、华为浏览器、桌面下划搜索等 HarmonyOS 系统级的扫一扫入口， 都能识别微信二维码并“一步直达”小程序页面 ，点餐、购物等场景均能“一扫即达”。 作为参考，在 2024 年的 HDC 华为开发者大会上，时任华为终端 BG 扫码服务产品经理 Spark 就分享过华为鸿蒙 HarmonyOS NEXT 聚合扫码 功能。该功能可常驻在控制中心，点击即可扫码，支持扫码付款 / 点餐 / 骑行 / 租借充电宝 / 存取快递等功能。 据IT之家此前报道，"
+        "title": "安克推出 MagStand 风冷无线充电器：25W 磁吸、1.2 米伸缩线、USB-C 接口三合一设计，599 元",
+        "link": "https://www.ithome.com/1/044/754.htm",
+        "pubDate": "Sun, 20 Dec 2026 08:04:51 GMT",
+        "description": "IT之家 12 月 20 日消息，安克推出 MagStand 风冷无线充电器，有黑色和米色两个颜色可选， 售价 599 元 。 该充电器采用三合一设计，将磁吸无线快充、USB-C 伸缩线与额外 USB-C 充电口集于一身； 磁吸无线端最高支持 25W 输出 ，内置离心风扇实现主动风冷散热； 内置 1.2m USB-C 伸缩线 ，单口使用时最高支持 60W 输出； 额外自带一个 USB-C 接口 ，单口使用时最高支持 30W 输出。 机身配备显示屏，搭配对应 App 实现双端交互，接入设备后可智能识别对应机型，定制专属充电曲线，屏幕可实时显示各接口功率、剩余充电时长与设备温度。 IT之家附这款新"
       },
       {
-        "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
-        "link": "https://www.ithome.com/1/044/660.htm",
-        "pubDate": "Sun, 20 Dec 2026 00:33:24 GMT",
-        "description": "IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。 数据显示，OpenAI 的 Codex 编程智能体在 2026 年 11 月作出的设计决策数量，已经达到同年 4 月的 16 倍。不过，这一统计尚未包含大规模自动化工作流程中的决策。 OpenAI 研究发现， Codex 已越来越多地参与科研设计 ，尽管其大多数决策并不会造成明显影响，但部分案例已经涉及重要研究环节。例如，智能体曾在预训练数据集中排除多模态数据，或在未明确告知研究人员的情况下修改奖励函数。 更值"
+        "title": "中国车企唯一：比亚迪入选彭博 2027 年重点关注企业名单，李云飞回应称是对长期出海路线的印证",
+        "link": "https://www.ithome.com/1/044/746.htm",
+        "pubDate": "Sun, 20 Dec 2026 08:02:52 GMT",
+        "description": "IT之家 12 月 20 日消息，比亚迪集团-品牌及公关处总经理李云飞今日发文，回应了彭博行业研究和彭博商业周刊把比亚迪放进 2027 重点关注企业名单一事。 今天看到彭博行业研究和彭博商业周刊把比亚迪放进 2027 重点关注企业名单， 也是入选的唯一一家中国车企 。 彭博看好我们的全球化布局，认为丰富的产品矩阵、海外本地化工厂，将持续提升全球市场份额，对冲关税风险， 并预测 2027 年营收 1,470 亿美元 （IT之家注：现汇率约合 9,868.84 亿元人民币） ，同比增长 15%。 这份认可，是对我们长期出海路线的印证 ，今年 1-11 月比亚迪累计销量 412 万辆， 海外销量近 "
       },
       {
-        "title": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器",
-        "link": "https://www.ithome.com/1/044/659.htm",
-        "pubDate": "Sun, 20 Dec 2026 00:32:51 GMT",
-        "description": "IT之家 12 月 20 日消息，荣耀手机官方在 12 月 16 日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。同日，全新 X90 Pro Max 开启预约，“年年有鱼”外观同步公开。 据博主 @熊猫很禿然 爆料，该机将配备 7 英寸 1.5K 屏幕，内置 13500mAh 电池，支持 90W 快充。另外， 荣耀 X90 Pro Max 还将搭载天玑 7550 Elite 处理器 。 据IT之家昨日报道，博主 @体验more 爆料， 荣耀 X90 Pro Max 采用微阔屏设计 ，参考华为 Mate 90 Air，屏幕比例是 18.8:9，采用 "
+        "title": "OPPO 推出 Reno 17 F 5G 手机：5000 万像素潜望长焦、 7000mAh 电池",
+        "link": "https://www.ithome.com/1/044/733.htm",
+        "pubDate": "Sun, 20 Dec 2026 07:49:26 GMT",
+        "description": "IT之家 12 月 20 日消息，OPPO 现已在印尼市场推出 Reno 17 F 5G 手机，新机拥有 5000 万像素三摄、7000mAh 电池，支持 80W 快充和 IP69K 级防尘防水， 售价暂未公布 。 据IT之家了解，这款手机的尺寸为 157.64 × 75.27 × 8.47mm，重量为 208g。官方暂未公布屏幕规格和处理器型号。 同时，该手机采用后置三摄设计，由 5000 万像素主摄、5000 万像素潜望式长焦摄像头和 800 万像素超广角摄像头组成，前置一颗 5000 万像素自拍摄像头。该机拥有 Find X10 系列下放的调色盘（Color Palette）功能，提供 "
       },
       {
-        "title": "特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%",
-        "link": "https://www.ithome.com/1/044/658.htm",
-        "pubDate": "Sun, 20 Dec 2026 00:30:54 GMT",
-        "description": "IT之家 12 月 20 日消息，特斯拉半导体研发工厂的建设规模、人员配置及投资成本正逐渐明朗。这座工厂将为马斯克雄心勃勃的 Terafab 芯片制造计划奠定技术基础。 埃隆 · 马斯克（Elon Musk）最初预计该工厂的建设成本约为 30 亿美元 （IT之家注：现汇率约合 201.41 亿元人民币） ，但据美国得克萨斯州州长格雷格 · 阿博特（Greg Abbott）办公室公布的最新信息，该项目的预计投资已增至 80 亿美元 （现汇率约合 537.08 亿元人民币） 。得州政府将为该项目提供 4,000 万美元 （现汇率约合 2.69 亿元人民币） 的补助。 特斯拉计划在奥斯汀附近的得州超"
+        "title": "索尼 PS Blog 2026 年度游戏大奖揭晓，《GTA 6》夺得 9 项头牌",
+        "link": "https://www.ithome.com/1/044/732.htm",
+        "pubDate": "Sun, 20 Dec 2026 07:45:27 GMT",
+        "description": "IT之家 12 月 20 日消息，当地时间 12 月 18 日，索尼公布了 PS Blog 2026 年度游戏大奖。 本次游戏大奖共有 19 个类别，所有奖项均由玩家投票产生，与往年不同，PlayStation 官方博客今年未公布具体的累计投票总数。 在象征最高荣誉的白金奖杯中，《侠盗猎车手 VI》（GTA 6）独揽 9 项头牌，加上《侠盗猎车手 Online》和年度最佳工作室，Rockstar 相关共斩获 11 项白金奖。 IT之家附本次大奖获奖作品如下： 最佳新角色 白金奖：露西亚 · 卡米诺斯（《侠盗猎车手 6》） 金奖：杰森 · 杜瓦尔（《侠盗猎车手 6》） 银奖：格蕾丝 · 阿什克罗"
       },
       {
-        "title": "Linux Mint 27 开始摆脱 GNOME 核心应用依赖：已替换终端 / 日历等五款 App，改用自主维护替代项目",
-        "link": "https://www.ithome.com/1/044/657.htm",
-        "pubDate": "Sun, 20 Dec 2026 00:28:37 GMT",
-        "description": "IT之家 12 月 20 日消息，据外媒 XDA 报道，Linux Mint 27 将进一步摆脱对 GNOME 核心应用的依赖，转而提供由社区自行开发和维护的替代软件，此举旨在解决 GNOME 应用与 Linux Mint 默认 Cinnamon 桌面环境在界面风格、主题适配及软件维护方面长期存在的矛盾。 外媒表示，Linux Mint 长期以来受到希望获得类似 Ubuntu 使用体验、但不愿使用 GNOME 桌面环境的 Linux 用户青睐。过去十年间，Linux Mint 开发团队一直尝试让 GNOME 应用更好地融入 Cinnamon 桌面，包括分叉部分 GNOME 应用、回退软件更新，"
+        "title": "央视曝光多电商平台销售“藏手机神器”，号称可屏蔽安检",
+        "link": "https://www.ithome.com/1/044/731.htm",
+        "pubDate": "Sun, 20 Dec 2026 07:42:05 GMT",
+        "description": "IT之家 12 月 20 日消息，据央视新闻 12 月 20 日报道，在 2027 年全国硕士研究生招生考试期间，记者调查发现，多家电商平台存在宣称可屏蔽手机信号、逃避安检设备的商品，以“学生藏手机”等广告词销售。 据报道，此类商品价格从几十元到上百元不等，初步统计多个平台有 超过 100 家店铺销售 。商品介绍中写有“防金属探测”“安检仪绝对不响”等醒目字样，主打“学生藏手机”卖点，商家还宣称“500% 屏蔽率”“800% 屏蔽，能查到分文不取”。 报道举例，一家名为“云端铺子小店”的店铺在视频中演示，手机装入屏蔽袋后，安检设备警报声随即消失； 部分店铺销售记录超过 800 单 ，平台还标注"
       },
       {
-        "title": "特斯拉美国警告超充站插队车主，多次违规或被限制使用繁忙站点",
-        "link": "https://www.ithome.com/1/044/656.htm",
-        "pubDate": "Sun, 20 Dec 2026 00:21:00 GMT",
-        "description": "IT之家 12 月 20 日消息，特斯拉开始对在繁忙超级充电站插队的车主发出警告，如果屡次违规，他们可能会被限制使用这些充电站。 一名特斯拉车主晒出了自己在尚未轮到充电时就插枪充电后收到的警告。警告内容显示：“您在未加入等候队列的情况下进行了充电，当时您前面还有［具体车辆数］辆车在排队。多次违规可能导致您被限制使用繁忙的超级充电站。” IT之家注意到，特斯拉于今年 5 月在美国推出了排队等候功能，为抵达充电站却没有空闲充电桩可用的车主提供虚拟排队服务。 该功能最初在五座使用率较高的超级充电站上线，其中四座位于加利福尼亚州，一座位于纽约州。今年感恩节假期前夕，特斯拉将该功能的覆盖范围扩大至全美 "
+        "title": "FIST 车队回应 9 月 5 日 China GT 上海站事故处理结果：尊重并认可相关行政处理结论",
+        "link": "https://www.ithome.com/1/044/729.htm",
+        "pubDate": "Sun, 20 Dec 2026 07:30:43 GMT",
+        "description": "IT之家 12 月 20 日消息，上海市体育局 12 月 18 日发布通报， 就 2026 年 9 月 5 日 China GT 上海站 GT3 组别比赛赛车碰撞起火事故公布处理结果 。通报称，该起事故导致 2 名车手受伤，造成较大不良社会影响。赛事承办单位上海擎速赛事策划有限公司被责令改正并处罚款 50 万元。 IT之家注意到，FIST_Auto 车队官方微博今日发布了《关于 2026 年 9 月 5 日 China GT 上海站事故处理结果的声明》。 关于 2026 年 9 月 5 日 China GT 上海站事故处理结果的声明 我方已获悉上海市体育局关于 2026 年 9 月 5 日 C"
       },
       {
-        "title": "酒旅巨头踩雷：Booking.com 平台第三方服务商发生数据泄露，部分旅客身份证件外泄",
-        "link": "https://www.ithome.com/1/044/655.htm",
-        "pubDate": "Sun, 20 Dec 2026 00:17:34 GMT",
-        "description": "IT之家 12 月 20 日消息，酒旅巨头 Booking.com 发布安全警告，称一家负责为其核验用户身份的第三方服务商发生数据泄露事件，未经授权的人员可能获取了平台用户身份证件信息、身份验证过程中提交的图片以及相关审核结果。 据 BleepingComputer 获取的通知邮件， Booking.com 正在向可能受到影响的用户发送安全提醒。此次数据泄露发生在一家外部服务商的系统中， 涉及用户此前为完成身份验证而提交的个人信息，包括身份证件中的相关资料、用于身份核验的图片以及身份验证结果 。 Booking.com 尚未说明具体涉及哪些类型的身份证件，也没有披露攻击者可能获取了证件中的哪些"
+        "title": "949 元起：ANBERNIC 安伯尼克 RG 47G1 竖版掌机开售，高通骁龙芯片、120Hz 屏幕",
+        "link": "https://www.ithome.com/1/044/728.htm",
+        "pubDate": "Sun, 20 Dec 2026 07:30:29 GMT",
+        "description": "IT之家 12 月 20 日消息，ANBERNIC 安伯尼克 RG 47G1 竖版掌机现已开售，新品采用高通第二代骁龙 G1 处理器，提供多种配置， 售价 949 元起 。 据介绍，这款掌机搭载 4.7 英寸屏幕，分辨率为 1280*960，支持 120Hz 高刷。搭载骁龙 G1 Gen 2 处理器（SG4250P），采用八核（P2+E6 ）架构、4nm 制程。 同时，该掌机配备双霍尔摇杆、导电胶 ABXY 按键，具备主动散热系统，拥有 5500mAh 大容量电池，内置立体声双扬声器，提供皮卡黄、复古紫、黑三种配色。 此外，该掌机拥有全新安卓游戏生态，支持游戏前端、按键映射等功能。 IT之家附"
       },
       {
-        "title": "意大利最大独立律所确认数据泄露，黑客声称窃取收购协议草案等机密文件",
-        "link": "https://www.ithome.com/1/044/654.htm",
-        "pubDate": "Sun, 20 Dec 2026 00:13:03 GMT",
-        "description": "IT之家 12 月 20 日消息，据彭博社报道，一个黑客组织声称，已从意大利知名律师事务所 Chiomenti 窃取机密文件。该律所曾为意大利多起规模最大的企业交易提供法律咨询服务。 这个自称“2027 Dataleaks”的黑客组织于当地时间周五晚间将 Chiomenti 列入其网站的受害者名单。彭博社查阅的文件目录显示， 其中包括据称属于 Chiomenti 的收购协议草案、税务评估文件及内部资料，部分文件的日期显示为本月早些时候 。 Chiomenti 表示，此次数据泄露源于一起针对其一名员工的社会工程学攻击，律所已第一时间向有关部门报告。 所谓社会工程学攻击，是指通过欺骗手段诱使他人泄"
+        "title": "维信诺 ViP 中尺寸量产，全球首条搭载无 FMM 技术第 8.6 代 AMOLED 生产线点亮",
+        "link": "https://www.ithome.com/1/044/727.htm",
+        "pubDate": "Sun, 20 Dec 2026 07:19:10 GMT",
+        "description": "IT之家 12 月 20 日消息，维信诺 ViP 中尺寸交付暨全球首条搭载无 FMM（ViP）技术第 8.6 代 AMOLED 生产线点亮仪式今日在合肥举行。 官方表示，ViP AMOLED 中尺寸产品交付意味着 ViP 技术将向笔电、车载等中大尺寸应用进一步拓展 。该产线采用维信诺自主研发的 ViP 技术，彻底摆脱传统精细金属掩模版（FMM）的限制，让显示性能成倍数级增长。 此次点亮的第 8.6 代 AMOLED 生产线，位于合肥新站高新区，由维信诺与合肥市投资平台出资建设， 总投资 550 亿元 ，设计月产能 3.2 万片玻璃基板（2290mm×2620mm），是合肥新型显示产业单体投资最"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-20 00:55 UTC"
+    "updated": "2026-12-20 08:04 UTC"
   },
   "energy_intl": {
     "items": [
       {
-        "title": "Gary Gensler On The Possibilty Of An AI Boom And Bust Cycle",
+        "title": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy",
+        "link": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
+        "pubDate": "Sun, 20 Dec 2026 03:41:16 +0000",
+        "description": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced my initial impressions and made me want it even more. &#160; Starting ... [continued] The post XPENG ",
+        "title_cn": "小鹏P7：一款几近完美的电动汽车，但美国政客不让您购买"
+      },
+      {
+        "title": "Hyundai Motor Group to Donate Battery Research Equipment to Support Joint Research at IIT Bombay and IIT Madras",
+        "link": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras/",
+        "pubDate": "Sun, 20 Dec 2026 02:41:20 +0000",
+        "description": "Agreement signed to donate 25 items of equipment, including charge-discharge testers, environmental chambers and chillers Hyundai CoE Mobility Innovation Ideathon final held, with Eye-20 of IIT Hyderabad named grand prize winner Research Synergy Forum held for Hyundai CoE member universities, coveri",
+        "title_cn": "现代汽车集团将捐赠电池研究设备，以支持印度理工学院孟买分校和印度理工学院马德拉斯分校的联合研究"
+      },
+      {
+        "title": "AI Über Alles (Conquers All)",
+        "link": "https://cleantechnica.com/2026/12/19/ai-uber-alles-conquers-all/",
+        "pubDate": "Sun, 20 Dec 2026 01:22:56 +0000",
+        "description": "We hear so much about AI these days. Are there significant breakthroughs or is it just so much hype? I personally interact with AI primarily in three different ways: 1) Automatic driving, specifically Tesla’s &#8220;Full Self-Driving,&#8221; on my car; 2) Automatic colorization of historical photos;",
+        "title_cn": "人工智能至上（征服一切）"
+      },
+      {
+        "title": "Gary Gensler On The Possibilty Of An AI Boom & Bust Cycle",
         "link": "https://cleantechnica.com/2026/12/19/gary-gensler-on-the-possibilty-of-an-ai-boom-and-bust-cycle/",
         "pubDate": "Sat, 19 Dec 2026 17:33:09 +0000",
         "description": "&#8220;Things go up and things go down,&#8221; my old Irish grandmother liked to say. The most famous example may be the great tulip bulb mania that took place in Amsterdam in the winter of 1636, when prices skyrocketed, then crashed as the bottom fell out of the market. Many readers ... [continued]",
-        "title_cn": "加里·詹斯勒谈人工智能繁荣与萧条周期的可能性"
+        "title_cn": "加里·詹斯勒谈论人工智能繁荣与萧条周期的可能性"
       },
       {
         "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
         "link": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
         "pubDate": "Sat, 19 Dec 2026 17:02:36 +0000",
         "description": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapp",
-        "title_cn": "ARENA资助骏马的电池更换货运走廊"
+        "title_cn": "ARENA资助骏马的换电货运走廊"
       },
       {
         "title": "Diptyque Is Just The Tip Of The Wind Power Iceberg",
         "link": "https://cleantechnica.com/2026/12/19/wind-power-diptyque-cargo-shipping-emissions-vela-norsepower-neoline-gtwings/",
         "pubDate": "Sat, 19 Dec 2026 15:48:29 +0000",
         "description": "Next-generation sailing technology leverages wind power to cut carbon emissions from cargo ships. The post Diptyque Is Just The Tip Of The Wind Power Iceberg appeared first on CleanTechnica .",
-        "title_cn": "Diptyque只是风能冰山的一角"
+        "title_cn": "Diptyque 只是风能冰山的一角"
       },
       {
         "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
         "link": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
         "pubDate": "Sat, 19 Dec 2026 14:45:32 +0000",
         "description": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just",
-        "title_cn": "日本希望从轨道上向地面输送太阳能。它已经在地球上削减了 2.5 TWh 的用电量。"
+        "title_cn": "日本希望从轨道上向地面输送太阳能。它已经在地球上削减了2.5太瓦时的用电量。"
       },
       {
         "title": "E‑bike & E‑scooter Injuries in Children Rising Sharply Across the US — New Research",
         "link": "https://cleantechnica.com/2026/12/18/e-bike-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research/",
         "pubDate": "Sat, 19 Dec 2026 04:12:35 +0000",
         "description": "Injuries from electric bicycles and scooters among children are rising at an alarming rate. That’s the main finding from our newly published research in the Journal of American Medical Association. Using electronic health records from six major U.S. pediatric health systems participating in PEDSnet,",
-        "title_cn": "一项新研究表明，美国儿童因电动自行车和电动滑板车受伤的事件急剧增加"
-      },
-      {
-        "title": "Solar & Storage Industry Statement on Senate Passage of Farm Bill",
-        "link": "https://cleantechnica.com/2026/12/18/solar-storage-industry-statement-on-senate-passage-of-farm-bill/",
-        "pubDate": "Sat, 19 Dec 2026 03:15:56 +0000",
-        "description": "Farm, Food, and National Security Act of 2026 Now Heads to President&#8217;s Desk WASHINGTON D.C. — Following is a statement from Tim Pawlenty, CEO of the Solar Energy Industries Association (SEIA) on Senate passage of the Farm, Food, and National Security Act of 2026: “This long-awaited Farm Bill w",
-        "title_cn": "太阳能与储能行业就参议院通过《农业法案》发表声明"
-      },
-      {
-        "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects",
-        "link": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/",
-        "pubDate": "Sat, 19 Dec 2026 02:53:48 +0000",
-        "description": "SEOUL, South Korea — Hyundai Motor Group (the Group) has signed investment agreements with the Saemangeum Development and Investment Agency (SDIA), Jeonbuk State, Gunsan City and other relevant organizations for the development of an artificial intelligence (AI) data center and solar power facilitie",
-        "title_cn": "现代汽车集团签署新万金人工智能数据中心和太阳能发电项目投资协议"
-      },
-      {
-        "title": "Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power",
-        "link": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power/",
-        "pubDate": "Sat, 19 Dec 2026 02:15:09 +0000",
-        "description": "MYSTIC, Connecticut — Today, environmental organizations, elected officials, and local offshore wind supporters celebrated ten years of offshore wind powering communities across the Northeast. State Representatives Joe Courtney and Aundre Bumgarder, Sierra Club, Save the Sound, and others gathered t",
-        "title_cn": "拥抱风能：塞拉俱乐部、当选官员和合作伙伴庆祝美国海上风电10周年"
+        "title_cn": "美国儿童因电动自行车和电动滑板车受伤的事件急剧增加——最新研究"
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-20 00:55 UTC"
+    "updated": "2026-12-20 08:04 UTC"
   },
   "energy": {
     "items": [
@@ -237,7 +237,7 @@
       }
     ],
     "source": "Nature Energy",
-    "updated": "2026-12-20 00:55 UTC"
+    "updated": "2026-12-20 08:04 UTC"
   },
   "energy_cn": {
     "items": [
@@ -260,16 +260,22 @@
         "description": "【前方视野】解码绿氢：能源转型的“最后一块拼图” ——专访水电水利规划设计总院副院长张益国 &nbsp;&nbsp; UN News"
       },
       {
+        "title": "绿色氢能革命已经开始：电解槽与燃料电池成本大幅下降 | World Economic Forum - World Economic Forum",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc25KUU8ydzNMSlh3RzkxRU1jcWsxMFJiWW5kWG1aOXhHeEotakVndWpLY0MwY00zR1hreWN0SzVVaThnUkxlZXl6c08zQVg1SWZyTHV4eVdrOTYxUWptcF9hZ0s2Z1BibHd4Q3VxaXpRQ3VMOXV5SEktUXZEZWZkbXlqdU0wckd4WHdTX0t3S0tLQWl6SUU5QVRONUwzd3VuQ0w4cHNSbWlfcmdkX1p2bw?oc=5",
+        "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
+        "description": "绿色氢能革命已经开始：电解槽与燃料电池成本大幅下降 | World Economic Forum &nbsp;&nbsp; World Economic Forum"
+      },
+      {
         "title": "氢能产业正走向“精选赛道” - 中国石化新闻网",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclFfdWhnN1A4UFZMOHBIM08zTlF4YzJOUFJPbkItWnBVQTg1ektOY19VVlhPY0FDdGM1N0VjY0d2NU1tUFRDTDR2Q29xNk5sOGhFa1lpMGlCaXJjM1VacmVUTEpRclBZcTdjUWlzeDlrMHpOOVhfWnZVVWNUa280bQ?oc=5",
         "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
         "description": "氢能产业正走向“精选赛道” &nbsp;&nbsp; 中国石化新闻网"
       },
       {
-        "title": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 - 联合早报",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNDEyZzNhTWVQa3MtX3VVQ2FXT0VWQ1drekJJYnlGN01zM1FXcU9Ua080Y3BBYXhONVp1em9PZnBjNktuSlNGTWRfaE5RMl9ZYkxHTGMwZ21TaVhyWWgybGs1MWFsZ0p2bUZxeGE5NG8?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 03:42:47 GMT",
-        "description": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 &nbsp;&nbsp; 联合早报"
+        "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+        "description": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 &nbsp;&nbsp; 国际氢能网"
       },
       {
         "title": "深化氢电协同融合 助力新型能源体系建设——《中国氢能发展报告（2026）》解读 - ideacarbon.org",
@@ -278,20 +284,14 @@
         "description": "深化氢电协同融合 助力新型能源体系建设——《中国氢能发展报告（2026）》解读 &nbsp;&nbsp; ideacarbon.org"
       },
       {
-        "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "description": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 &nbsp;&nbsp; 国际氢能网"
-      },
-      {
-        "title": "全球氢能产业迈向规模化应用关键期（国际视点） - 人民日报",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnLTdQNmhtdjBOTjJ0dzFFWDVnNDFPVE05Y1QwODNHMVVuQmJPTmw5bnJlYi02TUxTYVpVNEJNdGJnV2Y1eWhwSW1qVElscEZTLTNUQUNaemlfbTMySE0xTVJXRzlra2x0NU00UTJUQy1tNTNhQU9PRkE5QjU4eG8?oc=5",
-        "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
-        "description": "全球氢能产业迈向规模化应用关键期（国际视点） &nbsp;&nbsp; 人民日报"
+        "title": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 - 联合早报",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNDEyZzNhTWVQa3MtX3VVQ2FXT0VWQ1drekJJYnlGN01zM1FXcU9Ua080Y3BBYXhONVp1em9PZnBjNktuSlNGTWRfaE5RMl9ZYkxHTGMwZ21TaVhyWWgybGs1MWFsZ0p2bUZxeGE5NG8?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 03:42:47 GMT",
+        "description": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 &nbsp;&nbsp; 联合早报"
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-20 00:55 UTC"
+    "updated": "2026-12-20 08:04 UTC"
   },
   "hydrogen": {
     "items": [
@@ -307,7 +307,7 @@
         "link": "https://fuelcellsworks.com/2026/12/18/h2/hyting-secures-1-14-million-in-eu-funding-for-prosys-project-to-decarbonise-industrial-process-heating",
         "pubDate": "Fri, 18 Dec 2026 16:45:21 GMT",
         "description": "",
-        "title_cn": "HYTING获得114万欧元欧盟资助，用于ProSYS项目以实现工业过程加热脱碳"
+        "title_cn": "HYTING为ProSYS项目获得114万欧元欧盟资助，用于工业工艺加热脱碳"
       },
       {
         "title": "Cell Impact Secures SEK 6 Million in Bridge Financing",
@@ -353,7 +353,7 @@
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-20 00:55 UTC"
+    "updated": "2026-12-20 08:04 UTC"
   },
   "papers": {
     "items": [
@@ -362,7 +362,7 @@
         "link": "https://arxiv.org/abs/2612.29450v1",
         "pubDate": "2026-12-17T18:59:59Z",
         "description": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ",
-        "title_cn": "文本嵌入的事后降维"
+        "title_cn": "文本嵌入的后验降维"
       },
       {
         "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
@@ -376,14 +376,14 @@
         "link": "https://arxiv.org/abs/2612.29407v1",
         "pubDate": "2026-12-17T18:54:43Z",
         "description": "Disorder averages can be deceptive, particularly near a localization transition where fluctuations across initial states, samples, and sites reveal the rich physics underlying ergodicity breaking. Here, building on GPU-accelerated Chebyshev propagation, we simulate the exact long-time evolution of t",
-        "title_cn": "在Imbrie模型中遍历性破缺边缘的弛豫时间宽层次结构"
+        "title_cn": "在Imbrie模型中遍历性破缺边缘的弛豫时间宽泛层次结构"
       },
       {
         "title": "Benchmarking Embodied Fluid Intelligence",
         "link": "https://arxiv.org/abs/2612.29393v1",
         "pubDate": "2026-12-17T18:51:00Z",
         "description": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments.",
-        "title_cn": "基准测试体现流体智力"
+        "title_cn": "基准测试具身流体智力"
       },
       {
         "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
@@ -404,7 +404,7 @@
         "link": "https://arxiv.org/abs/2612.29353v1",
         "pubDate": "2026-12-17T18:39:33Z",
         "description": "Given lists $S_x\\subseteq\\mathbb F_q$ for $x\\in\\mathbb F_q$, Andreev's problem asks whether a polynomial $f$ of bounded degree satisfies $f(x)\\in S_x$ for all $x$. We resolve Johnson's 1986 question by proving NP-completeness under deterministic many-one reductions at the strict degree bound $°f<\\fr",
-        "title_cn": "可编程多项式图：Andreev问题的NP完全性和全长Nisan-Wigderson族的VNP完全性"
+        "title_cn": "可编程多项式图：Andreev问题的NP-完全性和全长Nisan-Wigderson族的VNP-完全性"
       },
       {
         "title": "Investigating the Relationship Between Supernovae Types and Host Galaxy Morphology using Galaxy Zoo",
@@ -429,7 +429,7 @@
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-20 00:55 UTC"
+    "updated": "2026-12-20 08:04 UTC"
   },
   "policy_nea": {
     "items": [
@@ -446,28 +446,16 @@
         "description": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 &nbsp;&nbsp; 国家能源集团"
       },
       {
-        "title": "国家能源局新闻发布会文字实录 - 国家能源局",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2J2T2ljR19GSFVOUnQ4dlJmeTA1d19PY0JSbElvSlJrYmU3Q3g1RnVqbWphODVTaEtaYnNWWVZOb2ZDRlc3RmItZlRZX05adEFaWTQ5RmkxUU5Fb0NkZ3ZMLVNIYkhUWjVjNEhLZ05iVFNOZ0FERzd2dw?oc=5",
-        "pubDate": "Mon, 27 Apr 2026 07:00:00 GMT",
-        "description": "国家能源局新闻发布会文字实录 &nbsp;&nbsp; 国家能源局"
-      },
-      {
         "title": "重磅！国家能源局：氢（氨、醇）储能纳入《新型储能项目管理规范》 - 国际氢能网",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ES2V1NmNaY2FkWGl6MDFuS2hZdXgtRGdIUkpzeTdXU3o3cVJjaWFMVGZqa3VzX2ZZaFpCZG1QZGtBdmxscDMxT2NXNGloUkNGcHk4NQ?oc=5",
         "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
         "description": "重磅！国家能源局：氢（氨、醇）储能纳入《新型储能项目管理规范》 &nbsp;&nbsp; 国际氢能网"
       },
       {
-        "title": "全球氢能产业平稳增长 中国绿氢产能占比过半 - 人民日报",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYU9QSzBYZ0k4bDlrRWhEb3BxVTRkRWJYZHNsYnR2LXZfWmkzb3Rfci1HTURqOHctelo5d0lENlQ0ZzFuVENoZm5VVkp0Q3YwcVBKRTB6QUR5TWdIRHhiRW9yc1pWOXJ1cEd1RFlIbEswaG9oZGxQTTZEZE44UE4zb0pR?oc=5",
-        "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
-        "description": "全球氢能产业平稳增长 中国绿氢产能占比过半 &nbsp;&nbsp; 人民日报"
-      },
-      {
-        "title": "国家能源局召开能源领域氢能区域试点工作推进会 - 国家能源局",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5",
-        "pubDate": "Wed, 15 Apr 2026 07:00:00 GMT",
-        "description": "国家能源局召开能源领域氢能区域试点工作推进会 &nbsp;&nbsp; 国家能源局"
+        "title": "国家能源局新闻发布会文字实录 - 国家能源局",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BR0k1eXlBcWtoRmNkX0RCM01XQldKMUsxdGI1ZVNTREVMbDJZNHJjTS1oV1l5Ujl5MHZETHNlNjVzRXR3YWp2MHNaYVBReFR6SWtiaXR6R0VMWUVfRml1dTJCTzNkOE52MHRKMl9CY29VeENuaW9kbzRMRQ?oc=5",
+        "pubDate": "Fri, 30 Jan 2026 08:00:00 GMT",
+        "description": "国家能源局新闻发布会文字实录 &nbsp;&nbsp; 国家能源局"
       },
       {
         "title": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 - ThePaper.cn",
@@ -476,14 +464,26 @@
         "description": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 &nbsp;&nbsp; ThePaper.cn"
       },
       {
+        "title": "全球氢能产业平稳增长 中国绿氢产能占比过半 - 人民日报",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYU9QSzBYZ0k4bDlrRWhEb3BxVTRkRWJYZHNsYnR2LXZfWmkzb3Rfci1HTURqOHctelo5d0lENlQ0ZzFuVENoZm5VVkp0Q3YwcVBKRTB6QUR5TWdIRHhiRW9yc1pWOXJ1cEd1RFlIbEswaG9oZGxQTTZEZE44UE4zb0pR?oc=5",
+        "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
+        "description": "全球氢能产业平稳增长 中国绿氢产能占比过半 &nbsp;&nbsp; 人民日报"
+      },
+      {
         "title": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 - 财联社",
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5",
         "pubDate": "Fri, 30 Jan 2026 07:04:07 GMT",
         "description": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 &nbsp;&nbsp; 财联社"
+      },
+      {
+        "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSk9paHJFVWh0N0QxTUJ1ZktCdFg3STB1akI4VWRxLTdlenhLUURPRThxZ0c0aGI2YTFMUGxnZElJRkJZd0NkMlpfdGMzUQ?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "description": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 &nbsp;&nbsp; 弗戈工业在线"
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-20 00:55 UTC"
+    "updated": "2026-12-20 08:04 UTC"
   },
   "policy_ndrc": {
     "items": [
@@ -537,6 +537,6 @@
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-20 00:55 UTC"
+    "updated": "2026-12-20 08:04 UTC"
   }
 }
