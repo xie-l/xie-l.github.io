@@ -1,13 +1,21 @@
 {
   "reading": {
-    "title": "岛上书店（修订版）",
-    "author": "加·泽文",
-    "cover": "https://cdn.weread.qq.com/weread/cover/95/3300016795/t6_3300016795.jpg",
+    "title": "逆天邪神",
+    "author": "火星引力",
+    "cover": "https://cdn.weread.qq.com/weread/cover/37/YueWen_561816/t6_YueWen_561816.jpg",
     "progress": null,
     "finished": false,
-    "last_read": "2026-12-11"
+    "last_read": "2026-12-19"
   },
   "recent": [
+    {
+      "title": "逆天邪神",
+      "author": "火星引力",
+      "cover": "https://cdn.weread.qq.com/weread/cover/37/YueWen_561816/t6_YueWen_561816.jpg",
+      "progress": null,
+      "finished": false,
+      "last_read": "2026-12-19"
+    },
     {
       "title": "岛上书店（修订版）",
       "author": "加·泽文",
@@ -15,14 +23,6 @@
       "progress": null,
       "finished": false,
       "last_read": "2026-12-11"
-    },
-    {
-      "title": "逆天邪神",
-      "author": "火星引力",
-      "cover": "https://cdn.weread.qq.com/weread/cover/37/YueWen_561816/t6_YueWen_561816.jpg",
-      "progress": null,
-      "finished": false,
-      "last_read": "2026-12-10"
     },
     {
       "title": "精准拉伸：低头族和电脑族一学就会的脊椎养护练习",
@@ -49,6 +49,6 @@
       "last_read": "2026-11-19"
     }
   ],
-  "updated": "2026-12-19 07:35 UTC",
+  "updated": "2026-12-20 07:44 UTC",
   "source": "微信读书官方 Agent API（仅公开电子书）"
 }
