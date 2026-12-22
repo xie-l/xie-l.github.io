@@ -6,7 +6,7 @@
         "link": "https://www.nature.com/articles/s41586-026-11555-8",
         "pubDate": "2026-12-21",
         "description": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-        "title_cn": "作者勘误：持续性神经元应激信号传导是天使综合征表型的基础"
+        "title_cn": "作者勘误：持续性神经元应激信号传导是安格尔曼综合征表型的基础"
       },
       {
         "title": "Rest Ye Merry, Scientists: a song for this year's science news",
@@ -20,14 +20,14 @@
         "link": "https://www.nature.com/articles/d41586-026-04133-5",
         "pubDate": "2026-12-21",
         "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.",
-        "title_cn": "美国国家科学基金会推动为理科学生提供快速攻读博士学位的途径"
+        "title_cn": "美国国家科学基金会（NSF）推动为理科学生提供快速通道博士学位"
       },
       {
         "title": "How to spot the career wins sitting in your inbox",
         "link": "https://www.nature.com/articles/d41586-026-03968-2",
         "pubDate": "2026-12-21",
         "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2 Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.",
-        "title_cn": "如何从收件箱中发现职业发展的机会"
+        "title_cn": "如何发现收件箱中的职业机会"
       },
       {
         "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
@@ -44,79 +44,93 @@
         "title_cn": "通用人工智能即将到来：驯服它需要民主改革"
       },
       {
+        "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+        "link": "https://www.nature.com/articles/d41586-026-04177-7",
+        "pubDate": "2026-12-21",
+        "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04177-7 The company has already filed patent applications related to some of its early findings from the initiative.",
+        "title_cn": "Anthropic呼吁开展生物学“猜想”合作，此举正受到密切关注"
+      },
+      {
         "title": "Microbe mug shots: what drawing cartoons taught me about communicating science",
         "link": "https://www.nature.com/articles/d41586-026-03477-2",
         "pubDate": "2026-12-21",
         "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03477-2 Marta Tufet used her decades of experience in global health to make illustrations that became a viral hit.",
-        "title_cn": "微生物的“大头照”：绘制卡通教给我的科学传播之道"
-      },
-      {
-        "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
-        "link": "https://www.nature.com/articles/d41586-026-04135-3",
-        "pubDate": "2026-12-21",
-        "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04135-3 Those who participate in trials of cell and gene therapies — especially children — need better protection.",
-        "title_cn": "儿童因基因编辑而悲惨死亡的事件暴露了中国伦理治理的缺陷"
+        "title_cn": "微生物的“大头照”：绘制卡通教给我哪些科学传播的知识"
       }
     ],
     "source": "Nature",
-    "updated": "2026-12-21 22:03 UTC"
+    "updated": "2026-12-22 03:19 UTC"
   },
   "tech_cn": {
     "items": [
       {
-        "title": "苹果 macOS 27.3.1 正式版发布",
-        "link": "https://www.ithome.com/1/045/424.htm",
-        "pubDate": "Mon, 21 Dec 2026 19:08:34 GMT",
-        "description": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史： 2026-12-16：macOS 27.4 Beta (26D5036g) 2026-12-15：macOS 27.3 (26C62) 2026-12-08：macOS 27.3 RC (26C60) 2026-12-0"
+        "title": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
+        "link": "https://www.ithome.com/1/045/492.htm",
+        "pubDate": "Tue, 22 Dec 2026 02:41:07 GMT",
+        "description": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计将于 2027 年上半年开始出货。 AMD 在 \"Zen 6\" EPYC 上采用了差异化的平台策略，SP8 和此前已发货的 SP7 各有特色，面向不同的细分市场。 最大核心数量 内存 PCIe Gen6 通道 最大功耗 SP7 256 核 Zen 6c / 96 核 Zen 6 16 通道 1DPC 96 600W SP8 128 核 Zen 6c / 96 核 Zen 6 8 通道 2DPC 1"
       },
       {
-        "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
-        "link": "https://www.ithome.com/1/045/423.htm",
-        "pubDate": "Mon, 21 Dec 2026 19:08:33 GMT",
-        "description": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 27 发布历史： 2026-12-16：iOS 27.4 Beta (24D5036h) 2026-12-15：iPadOS 27.3 (24C69) 2026-12-15：iOS 27.3 (24C"
+        "title": "澳大利亚最大连锁超市伍尔沃斯遭黑客攻击，瑞银预计其本季度营收损失将达 11 亿澳元",
+        "link": "https://www.ithome.com/1/045/491.htm",
+        "pubDate": "Tue, 22 Dec 2026 02:38:41 GMT",
+        "description": "IT之家 12 月 22 日消息，据彭博社报道，瑞银集团（UBS）预计，澳大利亚最大连锁超市伍尔沃斯集团（Woolworths）在遭受严重网络攻击后，部分消费者将转投竞争对手科尔斯集团（Coles）。 瑞银预计伍尔沃斯本季度将损失 11 亿澳元（IT之家注：现汇率约合 47.83 亿元人民币）的销售收入，较此前的估计增加约 69%。 当地时间 12 月 8 日，伍尔沃斯遭遇第二次网络攻击。瑞银当时预计，此次事件将导致该公司损失约 6.5 亿澳元 （现汇率约合 28.26 亿元人民币） 的营收。然而，伍尔沃斯随后披露，网络攻击造成的破坏远比预想的严重， 其在线购物服务最早要到 2027 年才能恢"
       },
       {
-        "title": "苹果 iPadOS 17.7.12 正式版发布",
-        "link": "https://www.ithome.com/1/045/422.htm",
-        "pubDate": "Mon, 21 Dec 2026 19:07:13 GMT",
-        "description": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 17 发布历史： 2026-05-12：iPadOS 17.7.11 (21H461) 2025-07-22：iPadOS 17.7.9 RC (21H446) 2025-05-07：iOS 17.7.7 RC (21H433) 2025-05-0"
+        "title": "微软下月推动 Win11 版 Copilot / Edge 数据互通，用户可自愿同步密码等",
+        "link": "https://www.ithome.com/1/045/490.htm",
+        "pubDate": "Tue, 22 Dec 2026 02:38:12 GMT",
+        "description": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，报道称微软推迟 Edge 和 Copilot 应用数据同步功能，原定本月（2026 年 12 月）推出， 现推迟到 2027 年 1 月推广，2 月底完成部署。 报告指出该同步默认关闭，采用双向方案， 用户自愿勾选相关选项后 ，会同步已登录账号的密码、个人信息、设置和浏览历史记录等，但会剔除支付信息。 微软强调此举可以“节省时间并提高连续性”，开启密码和地址同步后，相关信息将与微软账户一同存储在云端。微软还称，Copilot 代用户填写或提交密码前，需获得用户许可。 本次推送覆盖 Wi"
       },
       {
-        "title": "苹果 iOS/iPadOS 18.7.13 正式版发布",
-        "link": "https://www.ithome.com/1/045/421.htm",
-        "pubDate": "Mon, 21 Dec 2026 19:07:13 GMT",
-        "description": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 18 发布历史： 2026-11-10：iOS 18.7.12 (22H390) 2026-10-27：iOS 18.7.11 (22H384) 2026-08-11：iOS 18.7.10 (2"
+        "title": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
+        "link": "https://www.ithome.com/1/045/486.htm",
+        "pubDate": "Tue, 22 Dec 2026 02:28:54 GMT",
+        "description": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。 Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。与其他前沿模型相比，K3.2 Flash 的能力也有明显差距。 今天起，Kimi K3.2 Flash 将陆续上线最新版 Kimi"
       },
       {
-        "title": "苹果 iPadOS 26.7.5 正式版发布",
-        "link": "https://www.ithome.com/1/045/420.htm",
-        "pubDate": "Mon, 21 Dec 2026 19:07:12 GMT",
-        "description": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 26 发布历史： 2026-12-08：iPadOS 26.7.4 (23H226) 2026-11-10：iPadOS 26.7.3 (23H131) 2026-10-27：iPadOS 26.7.2 (23H128) 2026-09-29：iPad"
+        "title": "索尼获 800 亿日元关税退款，玩家要求退还 PS5 涨价差额遭法院驳回",
+        "link": "https://www.ithome.com/1/045/485.htm",
+        "pubDate": "Tue, 22 Dec 2026 02:28:49 GMT",
+        "description": "IT之家 12 月 22 日消息，据 PC Gamer 报道，针对索尼拒绝将约 800 亿日元 （IT之家注：现汇率约合 33.21 亿元人民币） 的关税退款返还给消费者而提起的诉讼，已被美国联邦法院驳回。 负责审理此案的法官查尔斯 · 布雷耶（Charles R. Breyer）在裁定中直言： “原告向索尼付钱购买了 PlayStation，也确实拿到了 PlayStation。” 索尼此前要求法院作出不得再次起诉的驳回裁定，但法官并未完全采纳这一请求， 而是给予原告 45 天时间修改诉状并重新提交。 这起针对索尼的诉讼于今年 5 月提起。此前数月，美国最高法院裁定，美国总统唐纳德 · 特朗"
       },
       {
-        "title": "苹果 watchOS 27.3.1 正式版发布",
-        "link": "https://www.ithome.com/1/045/419.htm",
-        "pubDate": "Mon, 21 Dec 2026 19:07:12 GMT",
-        "description": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 watchOS 27 发布历史： 2026-12-16：watchOS 27.4 Beta (24S5531e) 2026-12-15：watchOS 27.3 (24S310) 2026-12-08：watchOS 27.3 RC"
+        "title": "摩托罗拉 Moto AI Pin 可穿戴智能吊坠曝光，集成 16MP 方形摄像头",
+        "link": "https://www.ithome.com/1/045/483.htm",
+        "pubDate": "Tue, 22 Dec 2026 02:22:42 GMT",
+        "description": "IT之家 12 月 22 日消息，外媒 MIXED News 当地时间昨日曝光了摩托罗拉可穿戴智能吊坠 Moto AI Pin。这一设备 集成 16MP 方形摄像头 ，支持 4K 拍摄和录制 (30fps)，具备电子防抖。 可以看到，Moto AI Pin 可选黑 /银配色。其 正面包含一个摄像头窗口和一个白色亮点 ； 侧面则有按键、多个开孔与开槽 ；顶部配备用于系挂的环状结构。 他人隐私永远是摄像型智能穿戴设备最值得关注的问题。摩托罗拉的解决方案是 Moto AI Pin 的镜头盖在不拍摄时会自动关闭 ，此外其还集成了录像指示灯。 IT之家了解到，Moto AI Pin 可通过语音控制拍摄方"
       },
       {
-        "title": "苹果 visionOS 27.3.1 正式版发布",
-        "link": "https://www.ithome.com/1/045/418.htm",
-        "pubDate": "Mon, 21 Dec 2026 19:07:11 GMT",
-        "description": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-12-16：visionOS 27.4 Beta (24N5531g) 2026-12-15：visionOS 27.3 (24N311) 2026-12-08：visionOS 27."
+        "title": "累计处置账号 6.4 万余个，网信部门从严整治短视频虚假人设乱象",
+        "link": "https://www.ithome.com/1/045/482.htm",
+        "pubDate": "Tue, 22 Dec 2026 02:21:47 GMT",
+        "description": "IT之家 12 月 22 日消息，网信办网站今天（22 日）上午公告，近期，中央网信办组织开展“清朗 · 整治短视频虚假人设乱象”专项行动，集中整治 假扮弱势群体、虚构职业资质、利用 AI 等仿冒人物、鼓吹奢靡迷信、编造冲突剧情 等五类问题，各地网信部门督导网站平台深入推进短视频发布传播各环节规范化，依法从严查处违法违规信息和账号，有效打击遏制短视频虚假人设乱象。 专项行动期间， 累计清理违法违规短视频 30.1 万余条，处置账号 6.4 万余个 。IT之家汇总此次通报的部分典型案例如下： 打造 AI 数字人“小海”“卖惨”带货。 抖音账号“心 **8”“生 *”“夏 ** 了”、快手账号“小"
       },
       {
-        "title": "Epic 喜加一：《我地麻》游戏免费领取",
-        "link": "https://www.ithome.com/1/045/416.htm",
-        "pubDate": "Mon, 21 Dec 2026 16:05:23 GMT",
-        "description": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： 《我地麻》是一款以麻将为灵感并结合了麻将基础玩法的卡牌构筑肉鸽游戏，在这个大家都疯狂沉迷打麻将的地府，上至阎罗、下至女鬼，个个都是搓麻高手，当然，这里的麻将与阳间大有不同 —— 它更狂野、更丰富、充满了策略性和意外性。用你手中的麻将构筑出强大的番型组合、胡出难以想象的超高分数、针对 Boss 特点形成独特的制胜策略吧！ 像麻将，又不是麻将 得分遵循基本胡牌番"
+        "title": "Arc 浏览器今日停止运行：官方发出最后提醒，用户需尽快备份数据",
+        "link": "https://www.ithome.com/1/045/481.htm",
+        "pubDate": "Tue, 22 Dec 2026 02:19:30 GMT",
+        "description": "IT之家 12 月 22 日消息，据 Android Authority 报道，曾经备受追捧的 Arc 浏览器即将正式退出历史舞台，留给用户下载数据或将其迁移至其他浏览器的时间已不足一天。 Arc 开发商 The Browser Company 已向用户发送最后一封停运提醒邮件，警告称， 12 月 21 日是用户能够完整访问 Arc 账户及其关联数据的最后一天。 IT之家注意到，两个月前，The Browser Company 宣布将关闭 Arc 浏览器，并公布了分阶段停运的时间表。目前，该公司正按照原定计划推进，12 月 22 日将是整个停运流程的最后阶段。 自 12 月 22 日起，Win"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-21 22:03 UTC"
+    "updated": "2026-12-22 03:19 UTC"
   },
   "energy_intl": {
     "items": [
+      {
+        "title": "BYD Sales Outside of China Up 84.7% in 2026",
+        "link": "https://cleantechnica.com/2026/12/21/byd-sales-outside-of-china-up-84-7-in-2026/",
+        "pubDate": "Tue, 22 Dec 2026 01:54:44 +0000",
+        "description": "Following up on my reports on BYD&#8217;s November passenger vehicle sales and BYD&#8217;s November electric bus and commercial vehicle sales compared to November of last year, as well as comparisons across the first 11 months of the year, here&#8217;s a look at BYD&#8217;s sales outside of China. O",
+        "title_cn": "2026年比亚迪海外销售额将增长84.7%"
+      },
+      {
+        "title": "Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer",
+        "link": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/",
+        "pubDate": "Tue, 22 Dec 2026 01:33:20 +0000",
+        "description": "Solar panels equipped with new internal \"brains\" can optimize the output of solar arrays under weather, shade, and other adverse conditions. The post Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer appeared first on CleanTechnica .",
+        "title_cn": "有云层？没问题！美国空军测试新型太阳能电池板优化器"
+      },
       {
         "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
         "link": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/",
@@ -150,32 +164,18 @@
         "link": "https://cleantechnica.com/2026/12/21/what-con-edison-actually-got-for-162-million-in-grid-flexibility/",
         "pubDate": "Mon, 21 Dec 2026 14:57:23 +0000",
         "description": "In Brooklyn and Queens, New York&#8217;s Con Edison faced the prospect of reinforcing a heavily used electricity network as local demand grew. The utility assembled a programme of efficiency improvements, voltage management, batteries and targeted construction to relieve the most demanding hours. It",
-        "title_cn": "Con Edison 斥资 1.62 亿美元换来电网灵活性的真正意义是什么？"
+        "title_cn": "Con Edison 斥资 1.62 亿美元换来了哪些电网灵活性"
       },
       {
         "title": "EV Share Jumps to 73%(!) and Chinese Startups Shine — China EV Sales Report for November",
         "link": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/",
         "pubDate": "Mon, 21 Dec 2026 04:55:23 +0000",
         "description": "Thanks to high gas prices and a never-ending wave of new BEVs, electrification is sprinting forward every passing month, with November reaching a new record, 73% EV market share! This record achievement is thanks to a significant ICE (internal combustion engine) vehicle crash. The overall market dro",
-        "title_cn": "电动汽车市场份额飙升至 73%（！） ，中国初创企业大放异彩——11 月中国电动汽车销量报告"
-      },
-      {
-        "title": "The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice?",
-        "link": "https://cleantechnica.com/2026/12/20/the-2027-nissan-rogue-hybrid-brings-the-serial-hybrid-to-america-good-choice/",
-        "pubDate": "Sun, 20 Dec 2026 23:57:07 +0000",
-        "description": "I&#8217;ve been hearing about the Nissan e-POWER for close to 10 years, so when Nissan finally brought this e-POWER hybrid tech to the US in the 2027 Rogue Hybrid, I wanted to see it for myself. I recently test drove it, and I&#8217;ll share my driving impressions below. First, I&#8217;ll ... [conti",
-        "title_cn": "2027款日产Rogue Hybrid将串联式混合动力车型带到美国。这是个好选择吗？"
-      },
-      {
-        "title": "Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part",
-        "link": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/",
-        "pubDate": "Sun, 20 Dec 2026 14:56:05 +0000",
-        "description": "The $7 billion on-again, off-again Regional Clean Hydrogen Hubs program is on again, with California among the awardees to benefit from the restoration of funding. The post Zombie Clean Hydrogen Project Survives The Trump Chopper&#8230;Now Comes The Hard Part appeared first on CleanTechnica .",
-        "title_cn": "“僵尸”清洁氢能项目躲过了特朗普的砍伐……现在到了最艰难的阶段"
+        "title_cn": "电动汽车市场份额飙升至 73%（！） ，中国初创企业表现亮眼——中国 11 月电动汽车销量报告"
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-21 22:03 UTC"
+    "updated": "2026-12-22 03:19 UTC"
   },
   "energy": {
     "items": [
@@ -226,7 +226,7 @@
         "link": "https://www.nature.com/articles/s41560-026-02165-9",
         "pubDate": "2026-12-02",
         "description": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
-        "title_cn": "通过混合堆叠实现层状电介质的织构工程，用于高效率电容储能"
+        "title_cn": "通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能"
       },
       {
         "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
@@ -237,7 +237,7 @@
       }
     ],
     "source": "Nature Energy",
-    "updated": "2026-12-21 22:03 UTC"
+    "updated": "2026-12-22 03:19 UTC"
   },
   "energy_cn": {
     "items": [
@@ -291,145 +291,145 @@
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-21 22:03 UTC"
+    "updated": "2026-12-22 03:19 UTC"
   },
   "hydrogen": {
     "items": [
       {
-        "title": "Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks",
-        "link": "https://fuelcellsworks.com/2026/12/15/fuel-cells/japan-s-obayashi-trials-mobile-hydrogen-refuelling-network-for-kobelco-excavators-using-toyota-tanks",
-        "pubDate": "Fri, 18 Dec 2026 17:01:56 GMT",
+        "title": "Portland Road-Tests a Hydrogen Semi as City Weighs Fuel Cells for Its Fleet",
+        "link": "https://fuelcellsworks.com/2026/12/19/fuel-cells/portland-road-tests-a-hydrogen-semi-as-city-weighs-fuel-cells-for-its-fleet",
+        "pubDate": "Mon, 21 Dec 2026 17:32:45 GMT",
         "description": "",
-        "title_cn": "日本大林组试用丰田储氢罐为小松挖掘机建立移动加氢网络"
+        "title_cn": "波特兰试驾氢动力半挂车，该市正在考虑为其车队配备燃料电池"
       },
       {
-        "title": "HYTING Secures €1.14 Million in EU Funding for ProSYS Project to Decarbonise Industrial Process Heating",
-        "link": "https://fuelcellsworks.com/2026/12/18/h2/hyting-secures-1-14-million-in-eu-funding-for-prosys-project-to-decarbonise-industrial-process-heating",
-        "pubDate": "Fri, 18 Dec 2026 16:45:21 GMT",
+        "title": "Hamburg’s New Port Power Hydrogen Ready Plant Sends First District Heat Into the City Grid",
+        "link": "https://fuelcellsworks.com/2026/12/21/h2/hamburg-s-new-port-power-hydrogen-ready-plant-sends-first-district-heat-into-the-city-grid",
+        "pubDate": "Mon, 21 Dec 2026 17:29:23 GMT",
         "description": "",
-        "title_cn": "HYTING获得114万欧元欧盟资助，用于ProSYS项目以实现工业过程加热脱碳"
+        "title_cn": "汉堡新港氢能就绪发电厂向城市管网输送首批区域供热"
       },
       {
-        "title": "Cell Impact Secures SEK 6 Million in Bridge Financing",
-        "link": "https://fuelcellsworks.com/2026/12/18/fuel-cells/cell-impact-secures-sek-6-million-in-bridge-financing",
-        "pubDate": "Fri, 18 Dec 2026 16:36:27 GMT",
+        "title": "Toyota Explores Expandable Hydrogen Storage Technology in New Patent",
+        "link": "https://fuelcellsworks.com/2026/12/14/h2/toyota-explores-expandable-hydrogen-storage-technology-in-new-patent",
+        "pubDate": "Mon, 21 Dec 2026 17:23:43 GMT",
         "description": "",
-        "title_cn": "Cell Impact获得600万瑞典克朗的过桥融资"
+        "title_cn": "丰田在新专利中探索可扩展的氢储存技术"
       },
       {
-        "title": "Germany’s Netze BW Targets 2027 Opening of €11M Gas Station Designed for Future Hydrogen Conversion",
-        "link": "https://fuelcellsworks.com/2026/12/14/h2/germany-s-netze-bw-targets-2027-opening-of-11m-gas-station-designed-for-future-hydrogen-conversion",
-        "pubDate": "Fri, 18 Dec 2026 16:30:50 GMT",
+        "title": "Solar Foods Secures 50MW Grid Deal for Hydrogen-Based Protein Plant",
+        "link": "https://fuelcellsworks.com/2026/12/21/h2/solar-foods-secures-50mw-grid-deal-for-hydrogen-based-protein-plant",
+        "pubDate": "Mon, 21 Dec 2026 17:07:43 GMT",
         "description": "",
-        "title_cn": "德国Netze BW计划于2027年开设耗资1100万欧元的加油站，该加油站专为未来氢能转换而设计"
+        "title_cn": "Solar Foods为氢基蛋白质工厂赢得50兆瓦的电网交易"
       },
       {
-        "title": "Is Hydrogen the Answer to Renewable Power in Nunavut?",
-        "link": "https://fuelcellsworks.com/2026/12/17/clean-energy/is-hydrogen-the-answer-to-renewable-power-in-nunavut",
-        "pubDate": "Fri, 18 Dec 2026 16:26:55 GMT",
+        "title": "Fuel Cell and Hydrogen News Highlights From China: Dec. 14-Dec. 18, 2026",
+        "link": "https://fuelcellsworks.com/2026/12/19/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-14-dec-18-2026",
+        "pubDate": "Mon, 21 Dec 2026 16:45:52 GMT",
         "description": "",
-        "title_cn": "氢能是努纳武特可再生能源的答案吗？"
+        "title_cn": "中国燃料电池和氢能新闻亮点：2026年12月14日至12月18日"
       },
       {
-        "title": "Move2Green: Kalmar Joins the FLHyPorts Project to Drive Hydrogen Innovation in Port Operations",
-        "link": "https://fuelcellsworks.com/2026/12/18/h2/move2green-kalmar-joins-the-flhyports-project-to-drive-hydrogen-innovation-in-port-operations",
-        "pubDate": "Fri, 18 Dec 2026 16:17:19 GMT",
+        "title": "Green Hydrogen From New Zealand Powers a Construction Site in Singapore",
+        "link": "https://fuelcellsworks.com/2026/12/21/electrolyzer/green-hydrogen-from-new-zealand-powers-a-construction-site-in-singapore",
+        "pubDate": "Mon, 21 Dec 2026 16:45:03 GMT",
         "description": "",
-        "title_cn": "Move2Green：卡尔玛加入FLHyPorts项目，推动港口运营中的氢能创新"
+        "title_cn": "来自新西兰的绿氢为新加坡的建筑工地提供动力"
       },
       {
-        "title": "European Space Agency Tests Hydrogen-Powered Trucks at French Guiana Spaceport as HYGUANE Project Advances",
-        "link": "https://fuelcellsworks.com/2026/12/18/h2/european-space-agency-tests-hydrogen-powered-trucks-at-french-guiana-spaceport-as-hyguane-project-advances",
-        "pubDate": "Fri, 18 Dec 2026 16:11:12 GMT",
+        "title": "US Judge Orders Trump Administration to Restore Funding for California’s $1.2Bn Hydrogen Hub",
+        "link": "https://fuelcellsworks.com/2026/12/21/h2/us-judge-orders-trump-administration-to-restore-funding-for-california-s-1-2bn-hydrogen-hub",
+        "pubDate": "Mon, 21 Dec 2026 16:17:45 GMT",
         "description": "",
-        "title_cn": "随着HYGUANE项目的推进，欧洲航天局在法属圭亚那航天中心测试氢动力卡车"
+        "title_cn": "美国法官下令特朗普政府恢复对加州12亿美元氢能枢纽的资助"
       },
       {
-        "title": "On-Site Hydrogen, Faster Power: PCC Hydrogen Starts Up First-of-Its-Kind Ethanol-to-Hydrogen Plant in Cloverdale, Indiana",
-        "link": "https://fuelcellsworks.com/2026/12/18/electrolyzer/on-site-hydrogen-faster-power-pcc-hydrogen-starts-up-first-of-its-kind-ethanol-to-hydrogen-plant-in-cloverdale-indiana",
-        "pubDate": "Fri, 18 Dec 2026 15:56:21 GMT",
+        "title": "Yeoncheon Rail Line to Get Hydrogen Trains in 2028, With a ₩9 Billion Fuelling Station Under Way",
+        "link": "https://fuelcellsworks.com/2026/12/19/fuel-cells/idle-yeoncheon-rail-line-to-get-hydrogen-trains-in-2028-with-a-9-billion-fuelling-station-under-way",
+        "pubDate": "Mon, 21 Dec 2026 15:50:48 GMT",
         "description": "",
-        "title_cn": "现场制氢，更快供能：PCC Hydrogen在印第安纳州克洛弗代尔启动首座乙醇制氢厂"
+        "title_cn": "涟川铁路线将于2028年引进氢动力列车，耗资90亿韩元的加氢站正在建设中"
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-21 22:03 UTC"
+    "updated": "2026-12-22 03:19 UTC"
   },
   "papers": {
     "items": [
       {
-        "title": "Effective Field Theory of Global Axion Strings I. Derivation of the Worldsheet Action",
-        "link": "https://arxiv.org/abs/2612.31357v1",
-        "pubDate": "2026-12-18T18:58:35Z",
-        "description": "For a global axion string of unit winding, the classical action of a complex scalar field is written as the sum of a worldsheet action and a bulk action for the Kalb--Ramond field. The solutions inside and outside a tube surrounding the string are matched at its surface. The radius $r_\\star$ of the ",
-        "title_cn": "全局轴子弦的有效场论I. 世界面作用量的推导"
+        "title": "KQS: Kernel Quantile-Coordinate Scenario Laws for Long-Horizon Forecasting",
+        "link": "https://arxiv.org/abs/2612.32505v1",
+        "pubDate": "2026-12-19T18:57:54Z",
+        "description": "Lead-wise quantiles describe plausible values at each future time without specifying which values occur together. We developed Kernel-Quantile Scenarios (KQS) to learn 64 weighted paths through a frozen forecaster's quantile field while preserving its median exactly. At 720 steps, KQS gained 0.869 E",
+        "title_cn": "KQS：用于长期预测的核分位数-坐标情景定律"
       },
       {
-        "title": "Stasis in the string landscape",
-        "link": "https://arxiv.org/abs/2612.31355v1",
-        "pubDate": "2026-12-18T18:58:09Z",
-        "description": "A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation. Towers of states becoming light at large field distances in string compactifications admit a different possibility. A populated tower can drive the evolution o",
-        "title_cn": "弦理论景观中的停滞"
+        "title": "Spin Me Right Round: Accretion Spin-up and Spin-down in Wide-Binary Dwarf Carbon Stars",
+        "link": "https://arxiv.org/abs/2612.32503v1",
+        "pubDate": "2026-12-19T18:56:03Z",
+        "description": "Dwarf carbon (dC) stars are main-sequence stars that accreted carbon-rich material and angular momentum from a former asymptotic giant branch (AGB) companion, now a white dwarf (WD). All X-ray-detected dCs with known rotation periods are in short-period binaries, where tidal locking rather than accr",
+        "title_cn": "旋转我：宽双星碳矮星的吸积加速旋转和减速旋转"
       },
       {
-        "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-        "link": "https://arxiv.org/abs/2612.31348v1",
-        "pubDate": "2026-12-18T18:54:15Z",
-        "description": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that ",
-        "title_cn": "使用结构曲率分解对未见数据进行建模，可在不同背景下生成基因表达的准确预测"
+        "title": "Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression",
+        "link": "https://arxiv.org/abs/2612.32499v1",
+        "pubDate": "2026-12-19T18:48:54Z",
+        "description": "Compressing a trained dynamic Gaussian representation requires understanding both how parameter perturbations affect rendered images and when a primitive's contribution can be transferred to a persistent substitute. We introduce ORDO-GS (Observability-guided Rate-Distortion Optimization), a post-tra",
+        "title_cn": "将比特用于渲染器关注的位置：面向可观察性的动态高斯溅射压缩率失真优化"
       },
       {
-        "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
-        "link": "https://arxiv.org/abs/2612.31324v1",
-        "pubDate": "2026-12-18T18:46:58Z",
-        "description": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple customer orders simu",
-        "title_cn": "多舱位提货和派送问题：并行和强化学习引导的ALNS方法"
+        "title": "Nonlocal quantum field theory approach to a blackbody-radiation crossover in a magnetized pair-photon plasma",
+        "link": "https://arxiv.org/abs/2612.32495v1",
+        "pubDate": "2026-12-19T18:45:35Z",
+        "description": "In magnetic fields exceeding the characteristic scale of quantum electrodynamics, cyclotron resonances substantially alter the properties of thermal radiation. A nonlocal effective field theory framework is developed for stable radiation modes in an intrinsically anisotropic magnetized medium, consi",
+        "title_cn": "非局域量子场论方法研究磁化对光子等离子体中的黑体辐射跃迁"
       },
       {
-        "title": "Pairwise encounter rates between range-resident animals with interdependent movement",
-        "link": "https://arxiv.org/abs/2612.31318v1",
-        "pubDate": "2026-12-18T18:43:07Z",
-        "description": "Encounters between individuals drive a wide range of ecological processes, linking individual movement to population-level dynamics. Many animals are range resident and use a limited region of space during their daily activities. The Ornstein-Uhlenbeck (OU) process is a standard model for this behav",
-        "title_cn": "具有相互依存运动的栖息地常驻动物之间的成对遭遇率"
+        "title": "First observational appearance of the continuum spectrum of the accretion disc in a sub-Eddington super massive black hole",
+        "link": "https://arxiv.org/abs/2612.32493v1",
+        "pubDate": "2026-12-19T18:41:25Z",
+        "description": "Most supermassive black holes at the centres of galaxies are up to six orders of magnitude less luminous than those in quasars. Although they have sufficient surrounding mass to produce stronger radiative emission, this could be limited by an inefficient mode of accretion. Quasars produce spectra in",
+        "title_cn": "首次观测到次埃丁顿超大质量黑洞吸积盘的连续光谱"
       },
       {
-        "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
-        "link": "https://arxiv.org/abs/2612.31313v1",
-        "pubDate": "2026-12-18T18:40:03Z",
-        "description": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising ",
-        "title_cn": "DispatchEvolve：面向工业网约车调度引擎的多目标约束自主策略演化"
+        "title": "Long-range condensate interference in unconventional superconductors",
+        "link": "https://arxiv.org/abs/2612.32486v1",
+        "pubDate": "2026-12-19T18:28:47Z",
+        "description": "Motivated by long-range changes observed in the tunneling spectrum near twin boundaries in FeSe, we study a simple microscopic model with competing onsite $s$-wave and nearest-neighbor $d$-wave pairing. In the homogeneous tetragonal system the two channels can form a narrow time-reversal-symmetry-br",
+        "title_cn": "非常规超导体中的长程凝聚态干扰"
       },
       {
-        "title": "Intertwining between bosonic and classical Ornstein-Uhlenbeck semigroups",
-        "link": "https://arxiv.org/abs/2612.31301v1",
-        "pubDate": "2026-12-18T18:35:46Z",
-        "description": "A basic fact of quantum optics is that the Schrödinger evolution induced by harmonic oscillators preserves the set of coherent states and in fact the evolution of a coherent state is obtained by solving the classical equations. We here provide a dissipative counterpart to this statement by showing t",
-        "title_cn": "玻色子半群与经典Ornstein-Uhlenbeck半群之间的交织"
+        "title": "Metamorphic Novae II. V1405 Cas - Mass Ejection Mechanism",
+        "link": "https://arxiv.org/abs/2612.32480v1",
+        "pubDate": "2026-12-19T18:24:05Z",
+        "description": "We identified the slow nova V1405 Cas to be a member of the metamorphic nova class, in addition to HR Del, V723 Cas, V5558 Sgr, and Gaia22alz. In our metamorphic nova theory, a nova outburst begins from a static evolution, but through a violent relaxation phase, it eventually metamorphoses into a wi",
+        "title_cn": "变质新星II。仙王座V1405 - 物质喷射机制"
       },
       {
-        "title": "Zone-wise Free-Form Deformation and Orthogonal Autoencoders for Local Reduced-Order Modelling of Multi-Zone Parametrised Geometries: A Kernel Ridge Regression Comparison",
-        "link": "https://arxiv.org/abs/2612.31296v1",
-        "pubDate": "2026-12-18T18:32:35Z",
-        "description": "Reduced order models (ROMs) for parametrised PDEs typically employ a single global map from a low-dimensional latent space to the high-fidelity solution. For systems with multiple well-separated geometric subdomains, a global basis may not capture zone-specific variability, which can force larger la",
-        "title_cn": "用于多区域参数化几何形状局部降阶建模的分区自由形变和正交自编码器：核岭回归比较"
+        "title": "Augmented Truncated Policy Gradients for Quickback Experiments",
+        "link": "https://arxiv.org/abs/2612.32477v1",
+        "pubDate": "2026-12-19T18:18:21Z",
+        "description": "Switchback experiments are widely used to evaluate marketplace interventions in the presence of interference. Conventional switchbacks require the treatment-switching frequency to be simultaneously slow enough to mitigate carryover bias and fast enough to control variance and preserve operational fl",
+        "title_cn": "用于 Quickback 实验的增强截断策略梯度"
       },
       {
-        "title": "Sharp area bounds for immersed minimal annuli in a slab",
-        "link": "https://arxiv.org/abs/2612.31286v1",
-        "pubDate": "2026-12-18T18:26:37Z",
-        "description": "We determine the least area of an immersed minimal annulus spanning a slab in $\\mathbb{R}^3$ under the sole additional requirement that one of its interior horizontal sections be a figure eight. If $W$ denotes a vertical catenoidal waist of least area in the same slab and $A$ denotes area counted wi",
-        "title_cn": "板状域中浸没最小环的尖锐区域边界"
+        "title": "Are Electric Vehicle Platoons More Vulnerable to Cyberattacks? Policy Implications of Fleet Electrification",
+        "link": "https://arxiv.org/abs/2612.32475v1",
+        "pubDate": "2026-12-19T18:16:05Z",
+        "description": "As vehicle automation and electrification converge, the sensing and control systems of partially automated vehicles, such as those equipped with adaptive cruise control (ACC), introduce cybersecurity vulnerabilities that extend beyond the individual vehicle to the traffic stream. Of particular conce",
+        "title_cn": "电动汽车车队是否更容易受到网络攻击？车队电气化所带来的政策影响"
       },
       {
-        "title": "Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices",
-        "link": "https://arxiv.org/abs/2612.31282v1",
-        "pubDate": "2026-12-18T18:24:15Z",
-        "description": "As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical. Among the many superconducting materials and substrates under consideration for quantum computing applications, niobium (Nb) thin films on silicon (Si",
-        "title_cn": "铌超导量子器件中界面铌硅化物的多模表征"
+        "title": "Phase-error budgets and quantum memory control in decoy-state BB84 under temporally correlated noise",
+        "link": "https://arxiv.org/abs/2612.32459v1",
+        "pubDate": "2026-12-19T18:05:04Z",
+        "description": "In quantum repeaters and memory-assisted quantum key distribution (QKD), a node may need to store a qubit until a classical signal arrives. During storage, environmental noise randomizes the qubit phase. We study a decoy-state BB84 receiver that stores every qubit for a fixed time $τ$ before measuri",
+        "title_cn": "在时间相关噪声下诱骗态BB84的相位误差预算和量子存储控制"
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-21 22:03 UTC"
+    "updated": "2026-12-22 03:19 UTC"
   },
   "policy_nea": {
     "items": [
@@ -483,16 +483,10 @@
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-21 22:03 UTC"
+    "updated": "2026-12-22 03:19 UTC"
   },
   "policy_ndrc": {
     "items": [
-      {
-        "title": "国家发改委、国家能源局印发《新型电力系统建设“十五五”规划》 - 安全内参",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBNlRYUU1POGlUTGJqamNqUV9vcmw3NUt2ZEhIUzJ4QzZRVnNOWnU0Q2dja3VnUGpWajJoWGhHNDNITFh0VHR2RDlZazI3QQ?oc=5",
-        "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
-        "description": "国家发改委、国家能源局印发《新型电力系统建设“十五五”规划》 &nbsp;&nbsp; 安全内参"
-      },
       {
         "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5",
@@ -510,6 +504,12 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TbXBCNUxHbHlNTmxXR2UwRFBPZ0FpMzFGYmYyb0JJYk1pSnlKbDNCam5UOV9OYXllTGRzdXdGem1rWFJ3SmZIekh6ZmZzUUtKX2x4Zy05ZHdPYTBjSXc?oc=5",
         "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
         "description": "绿电一步直达工厂车间零碳园区、算力设施用电将更便宜- 湖北日报新闻客户端 &nbsp;&nbsp; 湖北日报传媒集团"
+      },
+      {
+        "title": "国家发改委、国家能源局印发《新型电力系统建设“十五五”规划》 - 安全内参",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBNlRYUU1POGlUTGJqamNqUV9vcmw3NUt2ZEhIUzJ4QzZRVnNOWnU0Q2dja3VnUGpWajJoWGhHNDNITFh0VHR2RDlZazI3QQ?oc=5",
+        "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
+        "description": "国家发改委、国家能源局印发《新型电力系统建设“十五五”规划》 &nbsp;&nbsp; 安全内参"
       },
       {
         "title": "湖北多用户绿电直连方案印发直连！ - 国际新能源网",
@@ -537,6 +537,6 @@
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-21 22:03 UTC"
+    "updated": "2026-12-22 03:19 UTC"
   }
 }
