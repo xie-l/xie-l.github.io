@@ -37,6 +37,13 @@
         "title_cn": ""
       },
       {
+        "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+        "link": "https://www.nature.com/articles/d41586-026-03980-6",
+        "pubDate": "2026-12-22",
+        "description": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03980-6 Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.",
+        "title_cn": ""
+      },
+      {
         "title": "Fixing a hole in vertebrate evolution",
         "link": "https://www.nature.com/articles/d41586-026-04097-6",
         "pubDate": "2026-12-22",
@@ -49,136 +56,136 @@
         "pubDate": "2026-12-21",
         "description": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
         "title_cn": ""
-      },
-      {
-        "title": "Rest Ye Merry, Scientists: a song for this year's science news",
-        "link": "https://www.nature.com/articles/d41586-026-04166-w",
-        "pubDate": "2026-12-21",
-        "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style.",
-        "title_cn": ""
       }
     ],
     "source": "Nature",
-    "updated": "2026-12-22 14:58 UTC"
+    "updated": "2026-12-23 02:16 UTC"
   },
   "tech_cn": {
     "items": [
       {
-        "title": "微软 XBOX 登录服务故障，官方正全力修复",
-        "link": "https://www.ithome.com/1/045/960.htm",
-        "pubDate": "Tue, 22 Dec 2026 14:34:40 GMT",
-        "description": "IT之家 12 月 22 日消息，据多名用户反馈， 微软 XBOX 服务处于中断状态 ，导致玩家无法登录账户及游玩游戏。XBOX 官方在 X 平台表示：“我们已注意到部分玩家在登录 Xbox Live 时可能遇到困难。团队正展开调查，努力恢复服务，感谢大家的耐心等待。” IT之家查询 XBOX 官网仪表板获悉， XBOX 服务的登录服务出现重大中断 ，影响 XBOX Series X|S、XBOX One、云游戏、逆向兼容、安卓设备、苹果设备、XBOX on Windows、Xbox 360 和网页服务，官方于北京时间 10:29 称即将解决该问题。 此外， 本次故障导致用户可能无法登录 XB"
+        "title": "中国数学家王虹再获国际大奖：解决三维挂谷猜想，获 2027 年露丝 · 利特尔 · 萨特奖",
+        "link": "https://www.ithome.com/1/046/076.htm",
+        "pubDate": "Wed, 23 Dec 2026 02:09:14 GMT",
+        "description": "IT之家 12 月 23 日消息，美国数学学会官网 12 月 21 日发文， 宣布将 2027 年露丝 · 利特尔 · 萨特奖（2027 Ruth Lyttle Satter Prize）授予中国数学家王虹 ，以表彰她在调和分析与几何测度理论方面的深远贡献，她与约书亚 · 扎尔（Joshua Zahl）共同解决了三维空间中的挂谷猜想（Kakeya 猜想）。 文中称，在过去十年里，王虹已成为她这一代最具影响力的分析学家之一，通过几何洞察与复杂的组合技术的独特融合，多次将长期存在的猜想推向完全证明的范围。 对于获得 2027 年露丝 · 利特尔 · 萨特奖，王虹表示：“这是莫大的荣誉。我非常感激我"
       },
       {
-        "title": "中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想",
-        "link": "https://www.ithome.com/1/045/957.htm",
-        "pubDate": "Tue, 22 Dec 2026 14:19:26 GMT",
-        "description": "IT之家 12 月 22 日消息，中国半导体行业协会今日就美国《出口管制现代化法案》发表声明，称它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会也呼吁业界同仁不要再抱有任何幻想。 IT之家附声明原文如下： 中国半导体行业协会 声明 今日冬至，北半球迎来一年中黑夜最长的一天。美国也即将出台《出口管制现代化法案》（S.6088）。 它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击 。 协会全力支持政府采取一切必要措施，维护我国半导体产业合法权益。同时，我们代表行业恳请政府： 一、在相关极端法案严重损害我国企业合法权益时， 采取必要、有力的反制措施 "
+        "title": "超频三推出 RP200 显卡供电预警盒，支持六路独立电流监测",
+        "link": "https://www.ithome.com/1/046/075.htm",
+        "pubDate": "Wed, 23 Dec 2026 02:07:03 GMT",
+        "description": "IT之家 12 月 23 日消息，超频三 (CPS, Pccooler) 昨日宣布推出显卡供电预警盒 RP200。其支持六路独立电流监测、电流失衡预警、声光双重提醒等功能， 保障用户 12+4 Pin 供电安全 。 IT之家了解到，RP200 三维 67×37×25 (mm)，拥有立体条纹黑色机身，集成环形 RGB 灯带， 满足 600W 功率通过要求 。 其通电后即可对各组供电线路进行电流监测，能找出整体负载正常下的个别分路过载，当检测到电流分配不均且单路电流超过 6A 时， RP200 将触发灯环变色 + 蜂鸣器运作的声光预警 ，提醒用户及时检查显卡供电状态。 其正常运行时，灯环处于 RG"
       },
       {
-        "title": "索尼 & 任天堂《塞尔达传说》真人电影首支预告片公开，2027 年 4 月 30 日上映",
-        "link": "https://www.ithome.com/1/045/956.htm",
-        "pubDate": "Tue, 22 Dec 2026 14:18:16 GMT",
-        "description": "IT之家 12 月 22 日消息，任天堂今晚通过一场专门的直面会，首次公开了《塞尔达传说》真人电影的首支预告片，首次展示了海拉鲁王国的真人影像，以及林克、塞尔达等角色的电影形象。 任天堂宣布，该影片已定档 2027 年 4 月 30 日全球上映，但日本地区将提前至 4 月 29 日上映。宫本茂在直面会上确认，电影目前已经进入最后剪辑阶段。 预告片展现了海拉鲁王国的广阔场景、战斗画面以及系列游戏中的经典元素，包括三角力量、鼓隆族等。系列标志性的背景音乐也出现在预告片中。 预告片确认了此前公布的演员阵容与角色对应关系： 本杰明 · 埃文 · 安斯沃思（Benjamin Evan Ainsworth"
+        "title": "英伟达为何不立“太子”？黄仁勋回应称：提拔 1 人，等于打压另外 59 人",
+        "link": "https://www.ithome.com/1/046/074.htm",
+        "pubDate": "Wed, 23 Dec 2026 02:01:44 GMT",
+        "description": "IT之家 12 月 23 日消息，当地时间 12 月 22 日接受 @NoPriorsPod 采访时候，英伟达首席执行官黄仁勋回应了“英伟达为何不指定接班人”话题。 黄仁勋表示英伟达是培养首席执行官（CEO）的组织。 不少人对于英伟达都存在误读，认为英伟达的所有决策都出自黄仁勋一人之手， 但事实上在很多公司事务上，他麾下管理团队的 60 位高管会各自独立拍板。 对于提前指定接班人，黄仁勋表示： 指定继承人的问题在于，一旦你选定了继承人，就会打击其它高管的积极性。 表面上你只是选了一个人，但你并没有真正抬高谁，反而是把另外 59 个人给“压低”了。 IT之家附上完整采访视频如下："
       },
       {
-        "title": "谷歌又要做迷你主机？ Google Lime 曝光",
-        "link": "https://www.ithome.com/1/045/955.htm",
-        "pubDate": "Tue, 22 Dec 2026 14:16:47 GMT",
-        "description": "IT之家 12 月 22 日消息，外媒 Chrome Unboxed 昨日发文，称其在 Chromium 源代码中发现一款代号为“Google Lime”的设备， 可能是搭载 Googlebook OS 的迷你主机 。 代码显示，Google Lime 不带显示屏、电池，而是直接使用 USB-C 接口将画面输出至显示设备， 该机采用 USB-C 接口供电 ，取代传统的 DC 圆口。 不过这些代码并没有披露 Google Lime 的具体规格，我们无法得知其处理器架构，以及谷歌究竟是自行推出相应产品，还是交由第三方厂商开发。 此外，这款迷你主机将可以和安卓设备深度互联，还能直接运行安卓应用。因此"
+        "title": "智库警告：若企业用 AI 替代员工，英国未来十年每年或损失 1100 亿英镑税收收入",
+        "link": "https://www.ithome.com/1/046/073.htm",
+        "pubDate": "Wed, 23 Dec 2026 02:01:02 GMT",
+        "description": "IT之家 12 月 23 日消息，据路透社报道，当地时间 22 日，英国公共政策研究所估计，如果企业用 AI 取代员工，利润又流向海外，未来十年内，英国每年可能因此 少收 1,100 亿英镑 （IT之家注：现汇率约合 9,440.31 亿元人民币） 的税款 。 该机构认为，英国财政收入高度依赖对劳动收入征税，因而容易受到 AI 普及的冲击。随着 AI 普及，工资在国民收入中的占比可能逐步下降，企业利润的占比则相应上升。 公共政策研究所副所长卡斯滕 · 荣格说：“最坏的情况下，AI 可能让英国遭受双重打击。数百万人失去工作，我们能花在学校、医院和其他公共服务上的钱也会少数十亿英镑。” 根据公共政"
       },
       {
-        "title": "铭凡将推英特尔 \"Nova Lake H\" 迷你主机，多款 AMD \"Medusa Point\" 新品泄露",
-        "link": "https://www.ithome.com/1/045/954.htm",
-        "pubDate": "Tue, 22 Dec 2026 14:16:44 GMT",
-        "description": "IT之家 12 月 22 日消息，外媒 VideoCardz 注意到，迷你主机制造商 MINISFORUM（铭凡）在其 CES 2027 专题页中预览了 搭载第 4 代英特尔酷睿 Ultra 处理器 \"Nova Lake H\" 的紧凑型游戏迷你主机 M3 。 ▲ M3 (Nova_Lake-H-PC) 而根据进一步的分析， 该专题页使用的部分图片的文件名包含 \"Medusa_Series\" ，很显然这些新品将采用 AMD 锐龙 (AI) 500 \"Medusa Point\" 处理器。 ▲ Medusa_Series-X2-PC 搭载 \"Medusa Point\" 的新款 X2 迷你主机支持至高"
+        "title": "宏碁推出 PE270Xsmipruzx 显示器：5120×2880 72Hz，Calman 色彩认证",
+        "link": "https://www.ithome.com/1/046/072.htm",
+        "pubDate": "Wed, 23 Dec 2026 01:51:43 GMT",
+        "description": "IT之家 12 月 23 日消息，宏碁 (Acer) 当地时间昨日面向日本市场发布了专业创意显示器 ProDesigner PE270Xsmipruzx。 该型号采用一块 27\" IPS 面板， 支持 5120×2880 72Hz / 2560×1440 144Hz 双模切换 ，灰阶 (GtG) 响应时间 4ms；SDR 亮度 400nits、HDR 峰值亮度 600nits，静态对比度 2000:1，获得 VESA DisplayHDR 600 认证。 PE270Xsmipruzx 拥有 8bit + FRC 的色深， 色域 99% DCI-P3 / 99% Adobe RGB ，色偏 ΔE"
       },
       {
-        "title": "英特尔为 Xe3P 显卡架构加入原生 FP8 支持，覆盖 Nova Lake-P 和 Crescent Island",
-        "link": "https://www.ithome.com/1/045/953.htm",
-        "pubDate": "Tue, 22 Dec 2026 14:09:32 GMT",
-        "description": "IT之家 12 月 22 日消息，英特尔正在为下一代 X e 3P 图形架构完善 Linux 开源图形驱动支持。 据 Phoronix 报道，相关代码已经合并至 Mesa 27.0 开发分支，涉及英特尔 Iris OpenGL 驱动和 ANV Vulkan 驱动。此次更新还将 HF8、BF8 浮点类型接入英特尔着色器编译器，为新架构提供相应的软件支持。 英特尔最新合并至 Mesa 27.0 的代码已经加入原生 FP8 浮点运算支持，同时扩展了 HF8 和 BF8 两种低精度浮点格式。这也是英特尔首次在 Mesa 图形驱动栈中公开启用 X e 3P 架构的原生 FP8 支持。 此次更新主要面向英"
+        "title": "亿咖通宣布 Flyme Auto 3.0 计划 2027 年推出，以智能体架构为核心",
+        "link": "https://www.ithome.com/1/046/071.htm",
+        "pubDate": "Wed, 23 Dec 2026 01:50:01 GMT",
+        "description": "IT之家 12 月 23 日消息，汽车智能全栈解决方案企业亿咖通科技控股今日宣布，公司技术方案全球累计装机量已突破 1,300 万辆，覆盖 19 家主机厂、28 个汽车品牌，落地 159 个市场。同期， 旗下智能座舱操作系统 Flyme Auto 累计装机量突破 400 万辆 。 目前，亿咖通科技国际业务已覆盖欧洲、北美、拉美、东南亚及中东等区域。 面向拉丁美洲的大众集团项目正在稳步推进，计划于 2027 年启动 ；同时，该公司已将 Google Automotive Services（GAS）认证周期由行业常规的 12 至 18 个月压缩至 8 个月，为海外车型接入谷歌车载生态、交付合规座舱"
       },
       {
-        "title": "索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币",
-        "link": "https://www.ithome.com/1/045/952.htm",
-        "pubDate": "Tue, 22 Dec 2026 14:05:19 GMT",
-        "description": "IT之家 12 月 22 日消息，索尼 PSN 港服现已开启“假日优惠”游戏促销活动，本次活动将于 1 月 20 日结束，IT之家附游戏促销活动页（ https://store.playstation.com/zh-hans-hk/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/df5c14f5-e4cd-11f1-acfb-7aaf57713233 ）。 首次打折 《羊蹄山之魂》完整版：原价 568 港币 （IT之家注：现汇率约合 486.8 元人民币） ，现 7.1 折后 403.28 港币 （现汇率约合 345.7 元人民币） 《空之轨迹 the 2n"
+        "title": "华为 FreeBuds Pro 5 羊年典藏版耳机预售，1499 元",
+        "link": "https://www.ithome.com/1/046/070.htm",
+        "pubDate": "Wed, 23 Dec 2026 01:42:13 GMT",
+        "description": "IT之家 12 月 23 日消息，华为 FreeBuds Pro 5 羊年典藏版耳机官宣今日（12 月 23 日）10:08 开启预售， 定价 1,499 元 。 从图中可以看到，华为 FreeBuds Pro 5 羊年典藏版耳机在原版雪域白的基础上， 增加了金色线条勾勒，耳机盒有金色的小羊图案 。 IT之家注意到， 华为 FreeBuds Pro 5 去年也曾推出马年典藏版 ，定价同样是 1,499 元，拥有专属弹窗效果和红色包装盒。 华为 FreeBuds Pro 5 是首款支持星闪音频技术的无线耳机 ，搭载星闪 E2.0 新一代无线短距音频传输技术，配合麒麟 A3 芯片可实现 2.4 G"
       },
       {
-        "title": "OpenWrt 25.12.7 发布：修复 CVSS 9.8 分严重漏洞，无需登录即可尝试获取 root 权限",
-        "link": "https://www.ithome.com/1/045/951.htm",
-        "pubDate": "Tue, 22 Dec 2026 13:57:04 GMT",
-        "description": "IT之家 12 月 22 日消息，OpenWrt 项目于当地时间 12 月 21 日发布了最新的 25.12.7 版本，这也是 25.12 稳定版的第七个维护更新。 本次更新重点修复了 Web 管理服务 uhttpd 中一个严重安全漏洞，其漏洞评分（CVSS）高达 9.8 分。 借助该漏洞，攻击者无需身份验证，只要能够访问路由器的 Web 管理界面，就有可能以 root 权限执行系统命令。 根据 OpenWrt 官方发布说明，该漏洞源于 uhttpd Web 服务器中 ubus JSON-RPC 接口（ /ubus ）的 list 方法存在堆内存损坏问题。该接口被 LuCI Web 管理界面使"
+        "title": "Cox Automotive：预计今年美国纯电新车销量约 97.1 万辆，同比下滑 24%",
+        "link": "https://www.ithome.com/1/046/069.htm",
+        "pubDate": "Wed, 23 Dec 2026 01:41:44 GMT",
+        "description": "IT之家 12 月 23 日消息，当地时间 22 日，据外媒 insideevs 报道，美国电动汽车市场今年的日子并不好过，消费者既想省油钱，又不想改变加油习惯，混动车型因而风靡市场，多家车企叫停纯电新车项目，转投混动阵营。 Cox Automotive 预计，2026 年美国电动汽车 新车销量约为 97.1 万辆，同比下滑 24% 。不过，今年第四季度的销售前景仍透露出一丝希望。该季度电动汽车销量预计将同比增长 4.7%，达到约 24.5 万辆，市场份额有望从去年同期的 5.8% 升至 6.2%。 2025 年 9 月，美国取消 7,500 美元 （IT之家注：现汇率约合 50,343 元人"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-22 14:58 UTC"
+    "updated": "2026-12-23 02:16 UTC"
   },
   "energy_intl": {
     "items": [
+      {
+        "title": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
+        "link": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
+        "pubDate": "Wed, 23 Dec 2026 01:56:39 +0000",
+        "description": "XPENG YOYO opens its Level 4 Robotaxi service to the public in designated areas of Guangzhou, China. Since internal testing began in July 2026, XPENG YOYO has served more than 5,000 internal users and completed over 10,000 test rides. XPENG YOYO and XPENG’s AI cars share a full-stack in-house-develo",
+        "title_cn": ""
+      },
+      {
+        "title": "Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did",
+        "link": "https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing/",
+        "pubDate": "Tue, 22 Dec 2026 23:56:57 +0000",
+        "description": "The leading independent solar power producer Silicon Ranch, known for its farm-friendly business model, says good-bye to Shell, hello to Apollo. The post Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did appeared first on CleanTechnica .",
+        "title_cn": ""
+      },
+      {
+        "title": "PJM Energy Auction Caps at Record High Energy Prices",
+        "link": "https://cleantechnica.com/2026/12/22/pjm-energy-auction-caps-at-record-high-energy-prices/",
+        "pubDate": "Tue, 22 Dec 2026 22:43:59 +0000",
+        "description": "Audubon, PA — Today, the country’s largest electrical grid held its capacity auction for the 2029/2030 year. The auction ran December 9th through 15th, closing at the pre-determined auction cap ($337.82/MW-day UCAP or unforced capacity), a function of the legacy price collar negotiated by PJM Govern",
+        "title_cn": ""
+      },
+      {
+        "title": "Sometimes Survival Of The Fittest Needs A Helping Hand",
+        "link": "https://cleantechnica.com/2026/12/22/animal-oddballs-honeybees-colony-collapse-disorder/",
+        "pubDate": "Tue, 22 Dec 2026 18:41:12 +0000",
+        "description": "The new Animal Oddballs series from National Geographic spotlights unique survival strategies in a challenging world. The post Sometimes Survival Of The Fittest Needs A Helping Hand appeared first on CleanTechnica .",
+        "title_cn": ""
+      },
+      {
+        "title": "Why Do We Need To Protect Natural Watersheds?",
+        "link": "https://cleantechnica.com/2026/12/22/why-do-we-need-to-protect-natural-watersheds/",
+        "pubDate": "Tue, 22 Dec 2026 18:25:55 +0000",
+        "description": "This week US Senator Alex Padilla (D-CA) announced that the Senate passed the Water Resources Development Act of 2026 (WRDA). It is legislation that would authorize flood risk management, navigation, and ecosystem restoration projects for the US Army Corps of Engineers. Padilla&#8217;s bill is part ",
+        "title_cn": ""
+      },
+      {
+        "title": "Is Now The Time To Buy Rivian Stock?",
+        "link": "https://cleantechnica.com/2026/12/22/is-now-the-time-to-buy-rivian-stock/",
+        "pubDate": "Tue, 22 Dec 2026 16:08:35 +0000",
+        "description": "I read an article this week about why Rivian stock might be &#8220;absurdly cheap&#8221; at the moment, and it piqued my interest. I don&#8217;t own Rivian stock, and I have no idea whether it would be a good or bad (or wonderful or disastrous) idea to buy Rivian stock at ... [continued] The post Is",
+        "title_cn": ""
+      },
+      {
+        "title": "The Hydrogen Fuel Cell Whack-A-Mole Continues, Railway Edition",
+        "link": "https://cleantechnica.com/2026/12/22/hydrogen-fuel-cell-tram-trains-korea-china-romania-italy/",
+        "pubDate": "Tue, 22 Dec 2026 15:27:52 +0000",
+        "description": "Hyundai Motor Group is banking that its sleek new Hyundai Rotem hydrogen fuel cell trams will go where few, if any, trams have gone before. The post The Hydrogen Fuel Cell Whack-A-Mole Continues, Railway Edition appeared first on CleanTechnica .",
+        "title_cn": ""
+      },
       {
         "title": "Britain Finally Put Hydrogen’s Customers Ahead of Production Targets",
         "link": "https://cleantechnica.com/2026/12/22/britain-finally-put-hydrogens-customers-ahead-of-production-targets/",
         "pubDate": "Tue, 22 Dec 2026 14:46:30 +0000",
         "description": "Britain&#8217;s December hydrogen policy has a sentence its 2021 strategy badly needed: electrification will almost always be cheaper than hydrogen where both can do the job. The Department for Energy Security and Net Zero&#8217;s new framework puts that judgement into its funding approach. Instead ",
         "title_cn": ""
-      },
-      {
-        "title": "The NIO All-New ET5T Unveiled, Starting at RMB 278,800 ($41,575)",
-        "link": "https://cleantechnica.com/2026/12/21/the-nio-all-new-et5t-unveiled-starting-at-rmb-278800-41575/",
-        "pubDate": "Tue, 22 Dec 2026 04:57:26 +0000",
-        "description": "On December 19, at NIO Day 2026 in Wuhan, NIO officially launched the All-New ET5T, its smart electric tourer, and announced the pricing. The Long Range Version starts at RMB 278,800, or RMB 170,800 with the Battery as a Service (BaaS) plan. The Performance Signature Version starts at RMB 298,800, .",
-        "title_cn": ""
-      },
-      {
-        "title": "NIO Day 2026: “Journey Ahead”",
-        "link": "https://cleantechnica.com/2026/12/21/nio-day-2026-journey-ahead/",
-        "pubDate": "Tue, 22 Dec 2026 04:50:58 +0000",
-        "description": "Wuhan, China — NIO Day 2026 was held at the Optics Valley International Tennis Center in Wuhan under the theme “Journey Ahead.” The All-New ET5T, a smart electric tourer, made its official debut at the event. “Journey Ahead” represents the passion and courage of the NIO community to keep exploring .",
-        "title_cn": ""
-      },
-      {
-        "title": "Nissan LEAF Is Still Going — 2027 Pricing & Specs",
-        "link": "https://cleantechnica.com/2026/12/21/nissan-leaf-is-still-going-2027-pricing-specs/",
-        "pubDate": "Tue, 22 Dec 2026 04:46:36 +0000",
-        "description": "The Nissan LEAF was the best selling electric vehicle of all time for quite a while, until the Tesla Model 3 and Tesla Model Y came along and quickly stole its thunder. It may not be a superstar like those Tesla models, but the LEAF has improved tremendously in the ... [continued] The post Nissan LE",
-        "title_cn": ""
-      },
-      {
-        "title": "BYD Sales Outside of China Up 84.7% in 2026",
-        "link": "https://cleantechnica.com/2026/12/21/byd-sales-outside-of-china-up-84-7-in-2026/",
-        "pubDate": "Tue, 22 Dec 2026 01:54:44 +0000",
-        "description": "Following up on my reports on BYD&#8217;s November passenger vehicle sales and BYD&#8217;s November electric bus and commercial vehicle sales compared to November of last year, as well as comparisons across the first 11 months of the year, here&#8217;s a look at BYD&#8217;s sales outside of China. O",
-        "title_cn": ""
-      },
-      {
-        "title": "Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer",
-        "link": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/",
-        "pubDate": "Tue, 22 Dec 2026 01:33:20 +0000",
-        "description": "Solar panels equipped with new internal \"brains\" can optimize the output of solar arrays under weather, shade, and other adverse conditions. The post Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer appeared first on CleanTechnica .",
-        "title_cn": ""
-      },
-      {
-        "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
-        "link": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/",
-        "pubDate": "Mon, 21 Dec 2026 20:31:34 +0000",
-        "description": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, all while setting new records along the w",
-        "title_cn": ""
-      },
-      {
-        "title": "Recyclable Plastics From Carbon Dioxide Are Scientists’ Christmas Present To The World",
-        "link": "https://cleantechnica.com/2026/12/21/recyclable-plastics-from-carbon-dioxide-are-scientists-christmas-present-to-the-world/",
-        "pubDate": "Mon, 21 Dec 2026 20:08:41 +0000",
-        "description": "The building blocks for most plastics are carbon and oxygen. Those who took organic chemistry in college know those two molecules can be used, in combination with others, to form a dizzying array of materials, all of which can be considered plastics. Some are soft and clear enough to act ... [contin",
-        "title_cn": ""
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-22 14:58 UTC"
+    "updated": "2026-12-23 02:16 UTC"
   },
   "energy": {
     "items": [
+      {
+        "title": "Publisher Correction: Resilience implications of consumer energy resources control",
+        "link": "https://www.nature.com/articles/s41560-026-02193-5",
+        "pubDate": "2026-12-22",
+        "description": "Nature Energy, Published online: 22 December 2026; doi:10.1038/s41560-026-02193-5 Publisher Correction: Resilience implications of consumer energy resources control",
+        "title_cn": ""
+      },
       {
         "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
         "link": "https://www.nature.com/articles/s41560-026-02140-4",
@@ -227,17 +234,10 @@
         "pubDate": "2026-12-02",
         "description": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
         "title_cn": ""
-      },
-      {
-        "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
-        "link": "https://www.nature.com/articles/s41560-026-02167-7",
-        "pubDate": "2026-11-30",
-        "description": "Nature Energy, Published online: 30 November 2026; doi:10.1038/s41560-026-02167-7 Bismuth telluride is widely used in commercial thermoelectric generators, but improving n-type performance and stability remains challenging. Zhang, Yuan, Li et al. now show an ion-pinning strategy for kilogram-scale s",
-        "title_cn": ""
       }
     ],
     "source": "Nature Energy",
-    "updated": "2026-12-22 14:58 UTC"
+    "updated": "2026-12-23 02:16 UTC"
   },
   "energy_cn": {
     "items": [
@@ -260,6 +260,12 @@
         "description": "【前方视野】解码绿氢：能源转型的“最后一块拼图” ——专访水电水利规划设计总院副院长张益国 &nbsp;&nbsp; UN News"
       },
       {
+        "title": "氢能如何从“示范”走向“市场” - 人民日报",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2dnTHQ2UVlscl8zdlJNWnE3OWQ1NnN0SnFqUmg2dzRIU2dGNTR5aXJIRm1ESE5oaXhnbTBtVk45eEF0elJhbV9STEpmYUtGTS1RVUFGVHdpYllxZ09PQTM1Y2ZxTUxhWU1ncUJsQnc5MGxQclVfVVVCWFdtaTVVUg?oc=5",
+        "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
+        "description": "氢能如何从“示范”走向“市场” &nbsp;&nbsp; 人民日报"
+      },
+      {
         "title": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ - 碳索氢能网",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNjQ3RWI5dUFiYmh2TUxQVlZET1pzQWk3S3ZSbnRVeFVrSE1GZUVpU2ZaZnVTZkgyUlRoc0pPQWpUTVlmTld6NHNxcUtEbF9JRXJvYVhDQkZnZ2IwcDdB?oc=5",
         "pubDate": "Tue, 15 Dec 2026 01:12:20 GMT",
@@ -272,173 +278,161 @@
         "description": "氢能产业正走向“精选赛道” &nbsp;&nbsp; 中国石化新闻网"
       },
       {
-        "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-        "description": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 &nbsp;&nbsp; 国际氢能网"
+        "title": "储能全链条入法！电力法修订草案征求意见稿发布 - 世纪新能源网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03bE9abEc3Q1ZPQkJQdDVpTjZvamVQN2k2dHNGbXZaU1EzV3RINWpQM0E4YzVCTjBxREZEVHFiY1p5U2tzYzZ1a2l1YTRyS01yeEI0dA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 15:21:59 GMT",
+        "description": "储能全链条入法！电力法修订草案征求意见稿发布 &nbsp;&nbsp; 世纪新能源网"
       },
       {
         "title": "深化氢电协同融合 助力新型能源体系建设——《中国氢能发展报告（2026）》解读 - ideacarbon.org",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPOWtVS1NIbUdyY0JvcEJIcU1NTTIxclp4enVIQ0M3aGJOdThYWDJhZUxyV2lEQUlJT0l6cUFFeF8zbWJnamNRNUt4N2VrNnM?oc=5",
         "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
         "description": "深化氢电协同融合 助力新型能源体系建设——《中国氢能发展报告（2026）》解读 &nbsp;&nbsp; ideacarbon.org"
-      },
-      {
-        "title": "全球氢能产业迈向规模化应用关键期（国际视点） - 人民日报",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnLTdQNmhtdjBOTjJ0dzFFWDVnNDFPVE05Y1QwODNHMVVuQmJPTmw5bnJlYi02TUxTYVpVNEJNdGJnV2Y1eWhwSW1qVElscEZTLTNUQUNaemlfbTMySE0xTVJXRzlra2x0NU00UTJUQy1tNTNhQU9PRkE5QjU4eG8?oc=5",
-        "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
-        "description": "全球氢能产业迈向规模化应用关键期（国际视点） &nbsp;&nbsp; 人民日报"
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-22 14:58 UTC"
+    "updated": "2026-12-23 02:16 UTC"
   },
   "hydrogen": {
     "items": [
       {
-        "title": "Portland Road-Tests a Hydrogen Semi as City Weighs Fuel Cells for Its Fleet",
-        "link": "https://fuelcellsworks.com/2026/12/19/fuel-cells/portland-road-tests-a-hydrogen-semi-as-city-weighs-fuel-cells-for-its-fleet",
-        "pubDate": "Mon, 21 Dec 2026 17:32:45 GMT",
+        "title": "CRRC Sifang’s Hydrogen Train Clears 59 Tests, Hits 176 Km/H With 825 Passengers",
+        "link": "https://fuelcellsworks.com/2026/12/20/fuel-cells/crrc-sifang-s-hydrogen-train-clears-59-tests-hits-176-km-h-with-825-passengers",
+        "pubDate": "Tue, 22 Dec 2026 17:55:15 GMT",
         "description": "",
         "title_cn": ""
       },
       {
-        "title": "Hamburg’s New Port Power Hydrogen Ready Plant Sends First District Heat Into the City Grid",
-        "link": "https://fuelcellsworks.com/2026/12/21/h2/hamburg-s-new-port-power-hydrogen-ready-plant-sends-first-district-heat-into-the-city-grid",
-        "pubDate": "Mon, 21 Dec 2026 17:29:23 GMT",
+        "title": "EU Drafts Rules to Count Natural Hydrogen, Ease Nuclear-Powered Hydrogen and Rework Blue and Turquoise Rules",
+        "link": "https://fuelcellsworks.com/2026/12/22/h2/eu-drafts-rules-to-count-natural-hydrogen-ease-nuclear-powered-hydrogen-and-rework-blue-and-turquoise-rules",
+        "pubDate": "Tue, 22 Dec 2026 17:06:22 GMT",
         "description": "",
         "title_cn": ""
       },
       {
-        "title": "Toyota Explores Expandable Hydrogen Storage Technology in New Patent",
-        "link": "https://fuelcellsworks.com/2026/12/14/h2/toyota-explores-expandable-hydrogen-storage-technology-in-new-patent",
-        "pubDate": "Mon, 21 Dec 2026 17:23:43 GMT",
+        "title": "Hyundai Launches 1,130Km Elec City Low-Floor Hydrogen Regional Bus in South Korea",
+        "link": "https://fuelcellsworks.com/2026/12/22/fuel-cells/hyundai-launches-1-130km-elec-city-low-floor-hydrogen-regional-bus-in-south-korea",
+        "pubDate": "Tue, 22 Dec 2026 16:52:12 GMT",
         "description": "",
         "title_cn": ""
       },
       {
-        "title": "Solar Foods Secures 50MW Grid Deal for Hydrogen-Based Protein Plant",
-        "link": "https://fuelcellsworks.com/2026/12/21/h2/solar-foods-secures-50mw-grid-deal-for-hydrogen-based-protein-plant",
-        "pubDate": "Mon, 21 Dec 2026 17:07:43 GMT",
+        "title": "Dutch Farm Hydrogen Pilot Targets 50 Installations After Five-Site Trial",
+        "link": "https://fuelcellsworks.com/2026/12/21/h2/dutch-farmers-launch-five-site-hydrogen-storage-trial-with-conditional-plan-to-scale-to-50",
+        "pubDate": "Tue, 22 Dec 2026 16:46:35 GMT",
         "description": "",
         "title_cn": ""
       },
       {
-        "title": "Fuel Cell and Hydrogen News Highlights From China: Dec. 14-Dec. 18, 2026",
-        "link": "https://fuelcellsworks.com/2026/12/19/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-14-dec-18-2026",
-        "pubDate": "Mon, 21 Dec 2026 16:45:52 GMT",
+        "title": "Hydrogen Pioneers Choose Washington for New R&D Facility",
+        "link": "https://fuelcellsworks.com/2026/12/22/electrolyzer/hydrogen-pioneers-choose-washington-for-new-r-and-d-facility",
+        "pubDate": "Tue, 22 Dec 2026 16:36:52 GMT",
         "description": "",
         "title_cn": ""
       },
       {
-        "title": "Green Hydrogen From New Zealand Powers a Construction Site in Singapore",
-        "link": "https://fuelcellsworks.com/2026/12/21/electrolyzer/green-hydrogen-from-new-zealand-powers-a-construction-site-in-singapore",
-        "pubDate": "Mon, 21 Dec 2026 16:45:03 GMT",
+        "title": "Czech Coal Region to Use Spanish Land-Mapping Tool to Identify Green Hydrogen Sites",
+        "link": "https://fuelcellsworks.com/2026/12/22/clean-energy/czech-coal-region-to-use-spanish-land-mapping-tool-to-identify-green-hydrogen-sites",
+        "pubDate": "Tue, 22 Dec 2026 16:30:43 GMT",
         "description": "",
         "title_cn": ""
       },
       {
-        "title": "US Judge Orders Trump Administration to Restore Funding for California’s $1.2Bn Hydrogen Hub",
-        "link": "https://fuelcellsworks.com/2026/12/21/h2/us-judge-orders-trump-administration-to-restore-funding-for-california-s-1-2bn-hydrogen-hub",
-        "pubDate": "Mon, 21 Dec 2026 16:17:45 GMT",
+        "title": "U.S. Senator Alex Padilla Statement on Hydrogen Hub Ruling",
+        "link": "https://fuelcellsworks.com/2026/12/21/h2/u-s-senator-alex-padilla-statement-on-hydrogen-hub-ruling",
+        "pubDate": "Tue, 22 Dec 2026 16:21:45 GMT",
         "description": "",
         "title_cn": ""
       },
       {
-        "title": "Yeoncheon Rail Line to Get Hydrogen Trains in 2028, With a ₩9 Billion Fuelling Station Under Way",
-        "link": "https://fuelcellsworks.com/2026/12/19/fuel-cells/idle-yeoncheon-rail-line-to-get-hydrogen-trains-in-2028-with-a-9-billion-fuelling-station-under-way",
-        "pubDate": "Mon, 21 Dec 2026 15:50:48 GMT",
+        "title": "AKTOR Buys 50% of Greek LNG Project with Hydrogen-Ready Pipeline",
+        "link": "https://fuelcellsworks.com/2026/12/22/h2/aktor-buys-50-percent-of-greek-lng-project-with-hydrogen-ready-pipeline",
+        "pubDate": "Tue, 22 Dec 2026 16:20:56 GMT",
         "description": "",
         "title_cn": ""
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-22 14:58 UTC"
+    "updated": "2026-12-23 02:16 UTC"
   },
   "papers": {
     "items": [
       {
-        "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-        "link": "https://arxiv.org/abs/2612.35525v1",
-        "pubDate": "2026-12-21T18:59:53Z",
-        "description": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video ",
+        "title": "Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances",
+        "link": "https://arxiv.org/abs/2612.36147v1",
+        "pubDate": "2026-12-22T02:33:32Z",
+        "description": "Direct-thruster policies map feedback directly to actuator commands, making physical deployment sensitive to hydrodynamic mismatch, actuator dynamics, and partially observed flow disturbances. We present a sim-to-real direct-thruster policy for six-degree-of-freedom (6-DoF) underwater trajectory tra",
         "title_cn": ""
       },
       {
-        "title": "Compressed coupled-cluster representation for antisymmetric functions",
-        "link": "https://arxiv.org/abs/2612.35506v1",
-        "pubDate": "2026-12-21T18:58:01Z",
-        "description": "Constructing compact representations of high-dimensional functions is a central problem in applied mathematics. We study the approximation of antisymmetric functions arising in quantum many-body problems using the coupled-cluster exponential ansatz. Truncating this parametrization defines a nonlinea",
+        "title": "Modified-Exponential \"Optimal Waveforms\" (MEOWs): Mimicking true steady planar extensional flows in shear across materials by solving the inverse problem",
+        "link": "https://arxiv.org/abs/2612.36138v1",
+        "pubDate": "2026-12-22T02:23:14Z",
+        "description": "We introduce a new large-amplitude shear rheometry technique to mimic a true steady planar extensional flow in time by modifying the waveform known as Exponential Shear. This new class of strain history, termed Modified-Exponential \"Optimal Waveforms\" (MEOWs), is designed to match the stress evoluti",
         "title_cn": ""
       },
       {
-        "title": "Controlling spurious higher-order interactions in sampled time series via generator moment analysis",
-        "link": "https://arxiv.org/abs/2612.35502v1",
-        "pubDate": "2026-12-21T18:56:48Z",
-        "description": "Determining whether the components of complex systems interact in pairs or larger groups requires distinguishing dynamical couplings from dependencies introduced by observation. Here, we show that finite sampling can alter both the interaction order and the collective dynamics recovered by common es",
+        "title": "Collective Field Theory of Neural Systems.III. Nonequilibrium Collective Dynamics and Phase Organization",
+        "link": "https://arxiv.org/abs/2612.36129v1",
+        "pubDate": "2026-12-22T02:09:52Z",
+        "description": "Biological neural systems exhibit collective dynamics, including oscillations, temporal coherence, and dynamical transitions across diverse scales. Building on the theory of collective neural order in Part I and internal structural dynamics in Part II, we extend Cognitive Field Theory to nonequilibr",
         "title_cn": ""
       },
       {
-        "title": "Gauge-invariant off-shell actions for massive $4D,\\mathcal N=2$ BPS higher-spin supermultiplets",
-        "link": "https://arxiv.org/abs/2612.35496v1",
-        "pubDate": "2026-12-21T18:55:25Z",
-        "description": "We construct gauge-invariant off-shell harmonic superspace actions for massive \\(4D,\\mathcal N=2\\) BPS higher-spin supermultiplets of arbitrary integer spin \\(s\\geq 2\\) by Kaluza--Klein reduction of massless \\(5D,\\mathcal N=1\\) theories. The reduction is performed at the level of unconstrained analy",
+        "title": "Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations",
+        "link": "https://arxiv.org/abs/2612.36126v1",
+        "pubDate": "2026-12-22T02:03:55Z",
+        "description": "Multiple robotic arms can improve agricultural throughput through simultaneous target handling, but their size, structural mass, and workspace requirements limit their integration within dense crop canopies. To address this challenge, this study presents the design, development, and laboratory evalu",
         "title_cn": ""
       },
       {
-        "title": "Weak Miura Reconstruction and Singular Waves in the Modified Camassa--Holm and Modified Hunter--Saxton Systems",
-        "link": "https://arxiv.org/abs/2612.35495v1",
-        "pubDate": "2026-12-21T18:55:13Z",
-        "description": "We study weak traveling-wave solutions and inverse Miura reconstruction for the Górka--Reyes modified Camassa--Holm (MoCH) system and its modified Hunter--Saxton (MoHS) analogue. Using Hamiltonian desingularization, we derive a traveling-wave quadrature involving a quartic polynomial and distinguish",
+        "title": "ORBIT: Exact Symmetry Reduction for Distributed Training Simulation",
+        "link": "https://arxiv.org/abs/2612.36121v1",
+        "pubDate": "2026-12-22T01:59:50Z",
+        "description": "Message-level simulators of distributed training replay one trace per rank, so their cost grows with the simulated cluster. Most ranks perform the same operations, but a rank can be omitted only if its messages still arrive at the right times, which depends on the placement of the ranks. Before the ",
         "title_cn": ""
       },
       {
-        "title": "A Hubble-Scale Dark Force and the Apparent DESI Phantom Crossing",
-        "link": "https://arxiv.org/abs/2612.35494v1",
-        "pubDate": "2026-12-21T18:55:05Z",
-        "description": "When a scalar field has a Yukawa interaction with dark matter in an expanding universe, the dark matter density acts as a source for the scalar, displacing it from its vacuum minimum. As the universe expands, the dilution of the dark matter density causes the scalar to evolve with time. The evolutio",
+        "title": "Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates",
+        "link": "https://arxiv.org/abs/2612.36032v1",
+        "pubDate": "2026-12-21T23:59:37Z",
+        "description": "Trotterization approximates molecular time evolution by applying Hamiltonian-term exponentials in sequence. Because these terms generally do not commute, choosing a better ordering can reduce error at fixed Trotter order and step count. Simulation-driven search can find effective orderings, but eval",
         "title_cn": ""
       },
       {
-        "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-        "link": "https://arxiv.org/abs/2612.35479v1",
-        "pubDate": "2026-12-21T18:50:39Z",
-        "description": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a frame",
+        "title": "Spectral regularized density matrix downfolding: one-band model for the hydrogen chain",
+        "link": "https://arxiv.org/abs/2612.36012v1",
+        "pubDate": "2026-12-21T23:36:14Z",
+        "description": "A natural way to derive an effective model Hamiltonian from first principles is to fit its spectrum to that of a high-accuracy $\\textit{ab initio}$ calculation. However, matching energies alone is ill-posed: the loss surface is rough, and the optimal model can have the wrong ground state. We present",
         "title_cn": ""
       },
       {
-        "title": "The metric and convex structures of Wasserstein spaces",
-        "link": "https://arxiv.org/abs/2612.35447v1",
-        "pubDate": "2026-12-21T18:43:38Z",
-        "description": "We prove that, for $1<p<\\infty$, every isometry of the $p$-Wasserstein space over any geodesic Polish space preserves both the set of Dirac measures and the set of two-point measures. Dirac measures are recognized by contact with averages of distance potentials, and two-point measures by the defect ",
+        "title": "Gromov-Witten invariants with weighted twisted stable maps",
+        "link": "https://arxiv.org/abs/2612.36009v1",
+        "pubDate": "2026-12-21T23:33:22Z",
+        "description": "For a smooth proper tame Deligne-Mumford stack $X$ with projective coarse moduli space, we define twisted Gromov-Witten invariants of $X$ with respect to weight data $ (a_1, \\ldots, a_n) \\in (0, 1]^n$, using the theory of generalized log twisted curves and stable maps developed by Olsson and the aut",
         "title_cn": ""
       },
       {
-        "title": "Bundles with non-reductive structure group and Hitchin-Kobayashi correspondence",
-        "link": "https://arxiv.org/abs/2612.35430v1",
-        "pubDate": "2026-12-21T18:33:50Z",
-        "description": "We propose a gauge-theoretical approach to the moduli problem of classifying holomorphic principal bundles with a connected complex non-reductive structure group over a compact Kähler manifold and prove a Hitchin-Kobayashi correspondence when the structure group is a parabolic subgroup of a connecte",
+        "title": "HILT: Hazard-Informed Localized Teaching for Safer Language Models",
+        "link": "https://arxiv.org/abs/2612.35995v1",
+        "pubDate": "2026-12-21T23:11:25Z",
+        "description": "Safety training for tool-using language models must correct hazardous decisions while retaining useful task behavior. Trajectory-level feedback identifies unsafe episodes but leaves unclear where corrective learning should begin and what evidence should guide it. We introduce HILT (Hazard-Informed L",
         "title_cn": ""
       },
       {
-        "title": "Local heights on non-split Cartan modular curves",
-        "link": "https://arxiv.org/abs/2612.35425v1",
-        "pubDate": "2026-12-21T18:30:50Z",
-        "description": "We prove that the modular curves $X_{ns}^+(19)$ and $X_{ns}^+(23)$ each have precisely seven rational points, and that $X_{ns}^+(29)$ and $X_{ns}^+(31)$ each have eight rational points, all of which are CM. The proof uses quadratic Chabauty, relying on an explicit determination of the local heights ",
+        "title": "Role of Size and Shape in Reversal of Single Permanent Magnetic Particles",
+        "link": "https://arxiv.org/abs/2612.35991v1",
+        "pubDate": "2026-12-21T23:08:26Z",
+        "description": "To provide a fundamental basis for designing magnetic particles across applications, we present a micromagnetic study of their coercive field and magnetization reversal. We simulate Nd$_2$Fe$_{14}$B particles, which have large uniaxial magnetocrystalline anisotropy, across thirteen shapes, with volu",
         "title_cn": ""
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-22 14:58 UTC"
+    "updated": "2026-12-23 02:16 UTC"
   },
   "policy_nea": {
     "items": [
-      {
-        "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISjVUbEFOWnZsdlZPbjZBaWdhakNWTkoxN1dwSDJvemYwWGFlRGJyTnhxUGt1Z2lIQ2tyV3hkUFR3bzduT3BoM1JOVjlsckQyRU40Rw?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 06:26:38 GMT",
-        "description": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 &nbsp;&nbsp; 世纪新能源网"
-      },
       {
         "title": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 - 国家能源集团",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGMxVDNycGZaMEJvMTBYSnNMdWN2OXVnek5hREp6dTFxOTloNGdXRG1vejJfQzVsUG1iMWdwcXJILXJUeUcwOGNqdG5lZXdkTmZFTUVBLUs1TmpjaVdPaVZNcE4tMERORE50T29yYWZ4dkNXRVJROVJWUWg0bGVjbVphQ1JWWEVldkQtY1pn?oc=5",
@@ -480,24 +474,30 @@
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5",
         "pubDate": "Fri, 30 Jan 2026 07:04:07 GMT",
         "description": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 &nbsp;&nbsp; 财联社"
+      },
+      {
+        "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSk9paHJFVWh0N0QxTUJ1ZktCdFg3STB1akI4VWRxLTdlenhLUURPRThxZ0c0aGI2YTFMUGxnZElJRkJZd0NkMlpfdGMzUQ?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "description": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 &nbsp;&nbsp; 弗戈工业在线"
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-22 14:58 UTC"
+    "updated": "2026-12-23 02:16 UTC"
   },
   "policy_ndrc": {
     "items": [
-      {
-        "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
-        "description": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 &nbsp;&nbsp; 财联社"
-      },
       {
         "title": "绿电直连进入“一对多”共享时代 - 人民日报",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEUzMWJvSmpCM1ppQ0gzRWRkbU12cDRoQVpqZU5KalFla1FDV0Y1U2d0LUI3ekdCRHozQWZEbEdTU2VMY3pBcTVoWmVpdmNiZVZzYi1oNFNwVS1sZW9xVXJkcnFaZVZ4ektyYWJwa2dGM2t3MXFaZ2RyakRwbmJ4WV93?oc=5",
         "pubDate": "Mon, 25 May 2026 07:00:00 GMT",
         "description": "绿电直连进入“一对多”共享时代 &nbsp;&nbsp; 人民日报"
+      },
+      {
+        "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+        "description": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 &nbsp;&nbsp; 财联社"
       },
       {
         "title": "绿电一步直达工厂车间零碳园区、算力设施用电将更便宜- 湖北日报新闻客户端 - 湖北日报传媒集团",
@@ -537,6 +537,6 @@
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-22 14:58 UTC"
+    "updated": "2026-12-23 02:16 UTC"
   }
 }
