@@ -64,59 +64,66 @@
   "tech_cn": {
     "items": [
       {
-        "title": "比亚迪智能化发布会定档 12 月 27 日，号称将“超越期待”",
-        "link": "https://www.ithome.com/1/047/307.htm",
-        "pubDate": "Fri, 25 Dec 2026 02:16:48 GMT",
-        "description": "IT之家 12 月 25 日消息，今天（25 日）上午，比亚迪汽车官微宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。 目前，官方暂未披露此次发布会的具体内容和将会登场的技术，IT之家将持续关注并带来详细报道。 今年 11 月， 比亚迪乘用车累计销售 493,087 辆 ，同比增长 3.8%；全年累计销量 4,054,756 辆。数据显示，比亚迪本年累计产量 4,127,279 辆，去年同期 4,117,552 辆，累计同比增长 0.24%； 累计销量 4,121,914 辆 ，去年同期 4,182,038 辆 ，累计"
+        "title": "蔚来乐道 L70 新谍照曝光，有望采用全新设计语言",
+        "link": "https://www.ithome.com/1/047/750.htm",
+        "pubDate": "Fri, 25 Dec 2026 14:21:51 GMT",
+        "description": "IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。 IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补车型空白，为消费者带来更多选择。 作为参考，目前在售的新乐道 L60 于今年 6 月上市，该车提供 Pro、Max+、Ultra+ 三款配置，整车购买方案 19.28 万-22.28 万元，租电方案 13.58 万-16.58 万元。该车长宽高分别为 4828/1930/1616mm，轴距 2950"
       },
       {
-        "title": "国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS",
-        "link": "https://www.ithome.com/1/047/306.htm",
-        "pubDate": "Fri, 25 Dec 2026 02:16:25 GMT",
-        "description": "IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启动试运行。 据介绍，国家算力互联互通区域（福建）节点严格对照国家标准，落实工信部“三统一”（统一标识、统一标准、统一规则）规范要求，目前已完成六大核心模块部署及联调联测，具备启动试运行条件。 已接入 15 个算力中心，预计汇聚智能算力 3.8EFLOPS（每秒百亿亿次浮点运算），全省智算资源仍在持续接入中 。 在服务供给方面，目前平台已上架 310 款算力商品，汇集 48 个“AI+”创新应用，支持按性能"
+        "title": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
+        "link": "https://www.ithome.com/1/047/749.htm",
+        "pubDate": "Fri, 25 Dec 2026 14:19:35 GMT",
+        "description": "IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。 本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。 该属性目前支持三种形式： #[optimize(size)] 优先减少代码体积， #[optimize(speed)] 优先提升运行速度， #[optimize(none)] 则用于减少编译器优化，方便调试特定函数"
       },
       {
-        "title": "不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU",
-        "link": "https://www.ithome.com/1/047/305.htm",
-        "pubDate": "Fri, 25 Dec 2026 02:12:54 GMT",
-        "description": "IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文， 宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。 IT之家援引推文内容介绍，新版为了更快、更高质量地完成光追图像的空间与时间重建，升级采用全新的内核预测神经网络架构。 在技术实现上，新架构保留了 U-Net 设计，不过预测方式由直接预测图像转为预测内核。实时时间重建则利用上一帧的降噪结果、运动矢量和深度信息来重建当前帧。 不同传统空间降噪只处理单帧画面，时间降噪会利用多帧累积的"
+        "title": "完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据",
+        "link": "https://www.ithome.com/1/047/748.htm",
+        "pubDate": "Fri, 25 Dec 2026 14:08:21 GMT",
+        "description": "IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据导出问题进行了回应。 IT之家附原文如下： 尊敬的 88 完美邮箱用户： 自 88 完美邮箱发布停止运营公告以来，我们陆续收到了用户的诉求。针对用户主要关注的退款及邮箱数据导出问题，现公告如下： 一、关于 88 邮箱靓号用户退款 我们将为 88 邮箱靓号用户办理全额退款。具体退款渠道、退款时间等安排，我们将另行发布详细公告，请您留意后续通知。 二、关于 88 邮箱数据导出 88 完美邮箱停止运营前：您可自行登录 88.com 邮箱导出数据。 具体导出方"
       },
       {
-        "title": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
-        "link": "https://www.ithome.com/1/047/304.htm",
-        "pubDate": "Fri, 25 Dec 2026 02:12:46 GMT",
-        "description": "IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的封装布局改善了散热表现，同步提升了 AI 运算性能与能效。 据介绍，Exynos 2700 采用第二代 2nm GAA（环绕栅极）工艺制造， 是 2025 年发布的 Exynos 2600 的继任产品，目前已进入量产阶段 。 Exynos 2700 相较前代产品最显著的变化在于封装架构。此前三星电子采用 AP 与 DRAM 垂直堆叠的设计，新款芯片则改用并排封装（SbS）技术，将两颗芯片并排放置，"
+        "title": "全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一",
+        "link": "https://www.ithome.com/1/047/747.htm",
+        "pubDate": "Fri, 25 Dec 2026 14:06:38 GMT",
+        "description": "IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子， 构建出全球最小的圣诞树，将其命名为 Christmascene，从底部到顶端只有 1.3 纳米。 IT之家援引博文介绍，Christmascene 由四家机构联合完成，横跨葡萄牙、瑞士和德国： 国际伊比利亚纳米技术实验室（INL，葡萄牙） 瑞士联邦材料科学与技术研究所（Empa，瑞士） 德累斯顿工业大学（TU Dresden，德国） 马克斯 · 普朗克微结构物理研究所（德国哈雷） 这项工作的出发点是研究碳基材料的磁性。人们通常认为磁性来自铁、镍、钴等金属，但"
       },
       {
-        "title": "2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等",
-        "link": "https://www.ithome.com/1/047/302.htm",
-        "pubDate": "Fri, 25 Dec 2026 02:07:01 GMT",
-        "description": "IT之家 12 月 25 日消息，据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻 于 12 月 24 日揭晓。 入选的 2026 年国际十大科技新闻分别是： 规模最大生物学 AI 模型进化到“设计”生命 今年 3 月，《自然》杂志发表了一项汇聚 AI 与生命科学顶尖智慧的成果。 美国 Arc 研究所与英伟达公司联合斯坦福大学、加州大学伯克利分校及旧金山分校等机构， 发布了迄今规模最大、能力最强的生物学基础模型 —— Evo 2 。 它以超过十万个物种、9.3 万亿个核苷酸为“教材”，从猛犸象到细菌，几乎通读了整棵生命之树。 四名宇航员创载人飞"
+        "title": "日产汽车被曝寻求注资：本田考虑持股数个百分点，丰田态度谨慎",
+        "link": "https://www.ithome.com/1/047/746.htm",
+        "pubDate": "Fri, 25 Dec 2026 14:04:19 GMT",
+        "description": "IT之家 12 月 25 日消息，据共同社今日获悉，日产汽车为制定将于明年 2 月公布的经营计划，已向本田和丰田汽车寻求注资。 报道称日产正处于重组过程中，财务余力有限，缺乏用于增长型投资的资金。 据悉， 本田正在考虑购入日产数个百分点的股份 。不过，对于重启去年宣告破裂的经营合并谈判，双方均持否定态度。 丰田则对资本合作本身持谨慎态度 。 日产将截至 2026 年度排除关税影响后的汽车业务实现营业盈利列为目标，并推进了工厂关闭及人员削减等结构改革。但是，在中国市场表现低迷的背景下，销量增长乏力，能否达成计划仍存悬念。 本田已提出向日产注资的方案。目前的构想是：日产对本田与杰士汤浅（GS Yu"
       },
       {
-        "title": "盖世小鸡 × 《人中之龙》联名款 G7 Pro 手柄国行上市，549 元",
-        "link": "https://www.ithome.com/1/047/301.htm",
-        "pubDate": "Fri, 25 Dec 2026 02:02:52 GMT",
-        "description": "IT之家 12 月 25 日消息，盖世小鸡 (GameSir) 与世嘉经典游戏 IP《人中之龙》（如龙）合作推出的联名款 G7 Pro 手柄现已在国行渠道上市， 标价为 549 元 。 这款 XBOX 授权控制器主体采用经典银红配色，装饰以“堂岛之龙”图案，ABXY 字符刻印也与游戏日本黑道主题相契合；充电底座则反以红色为主并配有银色的东城会徽记。 盖世小鸡 G7 Pro 手柄支持三模连接，搭载定制隧道磁阻 (TMR) 传感器摇杆，扳机可在霍尔效应传感器 / 微动 2 种模式间切换，搭载光学微动 ABXY、微动 D-Pad、轻触开关肩键，额外提供微动小肩键和轻触开关背键，集成两对震动马达。 其"
+        "title": "Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单",
+        "link": "https://www.ithome.com/1/047/745.htm",
+        "pubDate": "Fri, 25 Dec 2026 14:02:07 GMT",
+        "description": "IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Spotify 正在开发一项名为 Library Doctor（曲库医生）的新功能。 该功能能够扫描用户的播放列表，帮助用户清理音乐库中的闲置、空白及重复的播放列表，并允许用户选择删除或将其移动至指定文件夹。 目前，用户需要手动启用该功能。进入页面后，系统会介绍相关功能，用户点击“Scan your playlists”（扫描播放列表）即可启动扫描。 扫描完成后，系统会将结果分为 Forgotten（已遗忘）和 Ghost towns（空）两个类别。前者主"
       },
       {
-        "title": "2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选",
-        "link": "https://www.ithome.com/1/047/300.htm",
-        "pubDate": "Fri, 25 Dec 2026 02:00:26 GMT",
-        "description": "IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新闻，于昨天（24 日）正式揭晓。 据IT之家了解， 入选的 2026 年国内十大科技新闻分别是： 加强基础研究座谈会召开 可扩展量子中继基本模块成功构建 全球首款侵入式脑机接口医疗器械获批上市 多年生水稻“基因开关”找到 “韬定律”引发广泛关注 我国运载火箭回收实现海陆“双突破” 两位中国数学家获菲尔兹奖 我国科学家证实胶球存在 钍-229 核光钟研制成功 中国空间站造出已知最冷物质 加强基础研究座谈会召开 4 月 30 日，加强基础研究座谈会召开。这次会议对加强基础研究、推"
+        "title": "北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭",
+        "link": "https://www.ithome.com/1/047/744.htm",
+        "pubDate": "Fri, 25 Dec 2026 13:54:14 GMT",
+        "description": "IT之家 12 月 25 日消息，北京移动、北京联通发布公告称，为防范境外电信诈骗风险，自 2026 年 12 月 24 日起，将陆续为用户关闭境外来电和短信接收功能。 用户如有相关通信需求，可以通过短信、中国移动 App、10086 客服热线或营业厅重新开通。 北京移动称，此次调整旨在降低境外电信诈骗风险，保护用户财产安全。北京移动表示，在关闭相关功能前，将通过短信或 10086 客服征求用户意见，用户需要留意相关通知，并根据自身需求作出选择。 IT之家提醒，对于仍需接收境外来电或短信的用户，北京移动提供了重新开通渠道。其中，用户发送短信“KTGJLH”至 10086，可以重新开通境外来电接"
       },
       {
-        "title": "两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为",
-        "link": "https://www.ithome.com/1/047/299.htm",
-        "pubDate": "Fri, 25 Dec 2026 01:58:47 GMT",
-        "description": "IT之家 12 月 25 日消息，《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。 回顾前情，OpenAI 于 12 月 14 推出了 Skydive 功能，该功能可以监控用户屏幕，并根据语音指令自动操作键盘和鼠标。 因此有主播 Lacy 和 StableRonaldo 很快想到在游戏中测试这项功能，尝试实现仅通过语音指令操控角色进行游戏 。 于是，这两名主播分别使用 Skydive 控制游戏角色，在《堡垒之夜》创意模式中展开对战，最终 StableRonaldo 以 "
+        "title": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计",
+        "link": "https://www.ithome.com/1/047/743.htm",
+        "pubDate": "Fri, 25 Dec 2026 13:51:06 GMT",
+        "description": "IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节。 IT之家注意到，阿维塔 T09 概念版于今年 10 月 12 日迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION XPECTRA，配备四激光雷达。 新车采用全新设计语言，晶钻阵列大灯搭配雕塑格栅，全新的 D 柱发光徽标与整体架构融为一体，车尾则配备修长的一体式晶钻尾灯。 新车内饰也迎来焕新升级，采用全新 Vortex 情感涡流设计， 配备三联屏 ，互动屏幕向外拓展延伸至车门一体化布局，拓宽视觉边界的同时，也能让"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-25 02:32 UTC"
+    "updated": "2026-12-25 14:45 UTC"
   },
   "energy_intl": {
     "items": [
+      {
+        "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
+        "link": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
+        "pubDate": "Fri, 25 Dec 2026 04:34:09 +0000",
+        "description": "Two months ago, on October 24, I wrote &#8220;If Tesla&#8217;s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.&#8221; Tesla&#8217;s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I s",
+        "title_cn": "两个月后，特斯拉的Robotaxi是否仍以每周20%的速度增长？"
+      },
       {
         "title": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
         "link": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
@@ -128,7 +135,7 @@
         "title": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells",
         "link": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/",
         "pubDate": "Thu, 24 Dec 2026 18:20:19 +0000",
-        "description": "A new report from the Sabine Center at Columbia University takes underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
+        "description": "A new report from the Sabine Center at Columbia University underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
         "title_cn": "先付费，后钻井：350万口废弃油井的教训"
       },
       {
@@ -150,7 +157,7 @@
         "link": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation/",
         "pubDate": "Thu, 24 Dec 2026 03:05:38 +0000",
         "description": "Members of the US Congress have some questions for SpaceX CEO Elon Musk. The post SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress appeared first on CleanTechnica .",
-        "title_cn": "SpaceX关于乌克兰的声明未能使首席执行官埃隆·马斯克（Elon Musk）免受国会的质询"
+        "title_cn": "SpaceX关于乌克兰的声明未能使首席执行官埃隆·马斯克（Elon Musk）免受国会的指责"
       },
       {
         "title": "US Solar Industry Cheers Passage of the Farm Bill",
@@ -165,17 +172,10 @@
         "pubDate": "Thu, 24 Dec 2026 01:36:08 +0000",
         "description": "Presenters invited to share research, projects, and ideas at the National Solar Conference, August 3–5, 2027, at Colorado School of Mines. BOULDER, Colorado — The American Solar Energy Society (ASES) has opened the call for participation for SOLAR 2027: Sunshine, Sustainability, &#38; the Next Gener",
         "title_cn": "美国太阳能学会面向SOLAR 2027征集参会者"
-      },
-      {
-        "title": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
-        "link": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
-        "pubDate": "Wed, 23 Dec 2026 18:46:58 +0000",
-        "description": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials",
-        "title_cn": "Power Roll的轻质柔性薄膜采用与印刷类似的完全卷对卷工艺制成，创下了全球效率纪录！"
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-25 02:32 UTC"
+    "updated": "2026-12-25 14:45 UTC"
   },
   "energy": {
     "items": [
@@ -254,16 +254,16 @@
         "description": "【国家电网报】同向发力，助推能源强国建设——访华北电力大学党委常委、副校长房方 &nbsp;&nbsp; 华北电力大学"
       },
       {
-        "title": "四川南充市：到2030年，电力储能装机规模达到30万千瓦 - 国际新能源网",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sN2Q1eUNpZmFEUTZBZ2Y2ZUstVU9VVlU3bVFjTHpzSDBXb1h4aUxTRXZfNllOTkx1b080eU00QUN0RHhUNXFnRWhRTFV0TERYc25WTWdSRmJqeTQzazBURVdYODlGTWsy?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 03:51:43 GMT",
-        "description": "四川南充市：到2030年，电力储能装机规模达到30万千瓦 &nbsp;&nbsp; 国际新能源网"
-      },
-      {
         "title": "时隔三十年《电力法》启动全面修订，氢能与绿色燃料首次写入 - 世纪新能源网",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1neVFnalU0eHdoUXJIdnRXMjBXVjNNdmRzNHhNX3U1UlZCbE1MZlh6bnVzQW9yRTB3a1oyQU5zcHdHOGZ0WHUyOHlDMUpDMm9MZUE?oc=5",
         "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
         "description": "时隔三十年《电力法》启动全面修订，氢能与绿色燃料首次写入 &nbsp;&nbsp; 世纪新能源网"
+      },
+      {
+        "title": "四川南充市：到2030年，电力储能装机规模达到30万千瓦 - 国际新能源网",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sN2Q1eUNpZmFEUTZBZ2Y2ZUstVU9VVlU3bVFjTHpzSDBXb1h4aUxTRXZfNllOTkx1b080eU00QUN0RHhUNXFnRWhRTFV0TERYc25WTWdSRmJqeTQzazBURVdYODlGTWsy?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 03:51:43 GMT",
+        "description": "四川南充市：到2030年，电力储能装机规模达到30万千瓦 &nbsp;&nbsp; 国际新能源网"
       },
       {
         "title": "【前方视野】解码绿氢：能源转型的“最后一块拼图” ——专访水电水利规划设计总院副院长张益国 - UN News",
@@ -278,10 +278,10 @@
         "description": "氢能如何从“示范”走向“市场” &nbsp;&nbsp; 人民日报"
       },
       {
-        "title": "天加能源亮相上海国际电力展，展示绿氢全链路解决方案 - 碳索储能网",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96MXg0eHFicjRoYjI2bVluc0JLdDVJZlBPdktfdEZoTzI2eEtwVl91WG5iS2dqZ0oybVBQc0VqUjQ0clJSNTBpNnZSOGY2VVR6X0NBZmNST2tNTW5Sallj?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 05:39:54 GMT",
-        "description": "天加能源亮相上海国际电力展，展示绿氢全链路解决方案 &nbsp;&nbsp; 碳索储能网"
+        "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTks5M3JmaXVBX0dRRVMyYlZ1ZGZXZzY2VmViMkRXdG5TemNTSmF4YkFEXzhjc2NhNUJnVHczN3JoYUZBZkFJY05JalVSSkdvRXc?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 06:26:38 GMT",
+        "description": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 &nbsp;&nbsp; 世纪新能源网"
       },
       {
         "title": "氢能产业正走向“精选赛道” - 中国石化新闻网",
@@ -291,7 +291,7 @@
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-25 02:32 UTC"
+    "updated": "2026-12-25 14:45 UTC"
   },
   "hydrogen": {
     "items": [
@@ -307,7 +307,7 @@
         "link": "https://fuelcellsworks.com/2026/12/22/green-investment/5-million-euro-funding-for-hydrogen-powered-special-vehicles-in-schleswig-holstein",
         "pubDate": "Thu, 24 Dec 2026 17:31:07 GMT",
         "description": "",
-        "title_cn": "石勒苏益格-荷尔斯泰因州为氢动力特种车辆提供500万欧元资助"
+        "title_cn": "石勒苏益格-荷尔斯泰因州为氢动力专用车辆提供500万欧元资助"
       },
       {
         "title": "Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility",
@@ -328,21 +328,21 @@
         "link": "https://fuelcellsworks.com/2026/12/03/h2/ruhr-university-bochum-develops-autonomous-system-to-speed-hydrogen-catalyst-discovery",
         "pubDate": "Thu, 24 Dec 2026 16:10:41 GMT",
         "description": "",
-        "title_cn": "波鸿鲁尔大学开发自主系统，以加快氢催化剂的发现"
+        "title_cn": "鲁尔大学波鸿分校开发自主系统，以加快氢催化剂的发现"
       },
       {
         "title": "Stadler’s First Hydrogen Trains for Italy’s Calabria Enter Testing Ahead of Regional Deployment",
         "link": "https://fuelcellsworks.com/2026/12/24/fuel-cells/stadler-s-first-hydrogen-trains-for-italy-s-calabria-enter-testing-ahead-of-regional-deployment",
         "pubDate": "Thu, 24 Dec 2026 16:02:03 GMT",
         "description": "",
-        "title_cn": "Stadler为意大利卡拉布里亚州打造的首批氢动力列车在区域部署前进入测试阶段"
+        "title_cn": "Stadler为意大利卡拉布里亚大区打造的首批氢动力列车在区域部署前进入测试阶段"
       },
       {
         "title": "Turning Waste Materials Into Hydrogen: Fraunhofer IST and Fraunhofer UMSICHT Continues to Develop Membrane Technologies",
         "link": "https://fuelcellsworks.com/2026/12/16/h2/turning-waste-materials-into-hydrogen-fraunhofer-ist-and-fraunhofer-umsicht-continues-to-develop-membrane-technologies",
         "pubDate": "Thu, 24 Dec 2026 15:56:34 GMT",
         "description": "",
-        "title_cn": "将废弃物转化为氢气：弗劳恩霍夫IST研究所和弗劳恩霍夫UMSICHT研究所继续开发膜技术"
+        "title_cn": "将废弃物转化为氢气：弗劳恩霍夫IST和弗劳恩霍夫UMSICHT继续开发膜技术"
       },
       {
         "title": "Spain Opens New Consultation on 130MW Jaulón Green Hydrogen Project",
@@ -353,92 +353,86 @@
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-25 02:32 UTC"
+    "updated": "2026-12-25 14:45 UTC"
   },
   "papers": {
     "items": [
       {
-        "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
-        "link": "https://arxiv.org/abs/2612.39814v1",
-        "pubDate": "2026-12-24T13:20:12Z",
-        "description": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches. Combining Uniform Manifold Approximation and Pro",
-        "title_cn": "使用UMAP识别GWTC-5.0双黑洞并合样本中的子群和异常值"
+        "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
+        "link": "https://arxiv.org/abs/2612.41452v1",
+        "pubDate": "2026-12-24T18:59:52Z",
+        "description": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches, ",
+        "title_cn": "五维无扭曲陈-西蒙斯引力的球面约化：永恒和蒸发的BTZ黑洞"
       },
       {
-        "title": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms",
-        "link": "https://arxiv.org/abs/2612.40290v1",
-        "pubDate": "2026-12-24T04:21:23Z",
-        "description": "Matrix multiplication (matmul) is the building block of large language models (LLMs). State-of-the-art matmul libraries implementing the cubic matmul algorithm achieve close to peak throughput of hardware. As matmul is the main bottleneck of training and inference of LLMs, to achieve more performanc",
-        "title_cn": "使用类 Strassen 矩阵乘法算法更快地进行大型语言模型的推理和训练"
+        "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+        "link": "https://arxiv.org/abs/2612.41428v1",
+        "pubDate": "2026-12-24T18:55:17Z",
+        "description": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co",
+        "title_cn": "MO-GEPA：反思性文本演化中的帕累托感知多目标搜索"
       },
       {
-        "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
-        "link": "https://arxiv.org/abs/2612.40287v1",
-        "pubDate": "2026-12-24T04:18:56Z",
-        "description": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular tempo",
-        "title_cn": "双重相互作用波动力学：计算波系统中的相位相干干涉和耗散积分"
+        "title": "A third flare from AT 2021aeuk: brighter, longer, final?",
+        "link": "https://arxiv.org/abs/2612.41385v1",
+        "pubDate": "2026-12-24T18:31:55Z",
+        "description": "Context. AT 2021aeuk was identified as a repeating nuclear transient, its third flare is currently ongoing. Aims. We aim at comparing the ongoing flare with the previous ones in the context of repeating nuclear flares. Methods. We present an analysis of multiband data of the new flare as well as Gai",
+        "title_cn": "AT 2021aeuk的第三次耀斑：更亮、更长、最后一次？"
       },
       {
-        "title": "Remarks on Estimates in Modulation Spaces and Wiener-amalgam Spaces for Schrödinger Evolution Operators with perturbed harmonic oscillators",
-        "link": "https://arxiv.org/abs/2612.40284v1",
-        "pubDate": "2026-12-24T04:17:22Z",
-        "description": "In this paper, we give estimates for the solution to the Schrödinger equation with perturbed harmonic oscillators in modulation spaces by the norm of the initial functions in Wiener-amalgam spaces, which follows the paper by K. Hamaoka, S. Takizawa and one of the authors.",
-        "title_cn": "关于具有扰动谐振子的薛定谔演化算子的调制空间和维纳-融合空间估计的注记"
+        "title": "Twisted endoscopy and triality",
+        "link": "https://arxiv.org/abs/2612.41383v1",
+        "pubDate": "2026-12-24T18:30:02Z",
+        "description": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups. As an application, we establish the weak functorial transfer of discrete automorphic representations of elliptic endoscopic groups of the twisted space $\\mathrm{PGSO}_8 \\rtimes",
+        "title_cn": "扭曲内窥镜和三元性"
       },
       {
-        "title": "Site-Selective Spin Cancellation and Strain-Tunable Surface Spin Texture in ZrTe5",
-        "link": "https://arxiv.org/abs/2612.40276v1",
-        "pubDate": "2026-12-24T04:09:26Z",
-        "description": "The van der Waals material ZrTe$_5$ provides a platform for controlling electronic topology and spin-polarized surface states through strain. Using first-principles calculations combined with Wannier-based surface-state simulations, we investigate the microscopic evolution of the surface spin textur",
-        "title_cn": "ZrTe5中的位点选择性自旋抵消和应变可调表面自旋织构"
+        "title": "Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures",
+        "link": "https://arxiv.org/abs/2612.41369v1",
+        "pubDate": "2026-12-24T18:22:05Z",
+        "description": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300",
+        "title_cn": "高压下层流边界层中稀氢火焰的火焰-壁面相互作用"
       },
       {
-        "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
-        "link": "https://arxiv.org/abs/2612.40275v1",
-        "pubDate": "2026-12-24T04:09:08Z",
-        "description": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. T",
-        "title_cn": "二次直觉的局限性：大步长 LLM 优化中的 Hessian 矩阵旋转"
+        "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+        "link": "https://arxiv.org/abs/2612.41368v1",
+        "pubDate": "2026-12-24T18:21:59Z",
+        "description": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agen",
+        "title_cn": "RSI-Galaxy：为总代理商提供演进、扩展和内部化线束"
       },
       {
-        "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
-        "link": "https://arxiv.org/abs/2612.40272v1",
-        "pubDate": "2026-12-24T04:01:55Z",
-        "description": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require nei",
-        "title_cn": "通过量子多臂老虎机进行不依赖能隙的基态制备"
+        "title": "A Unified Framework for Efficient Simulation of Linear and Nonlinear Vibronic Spectra",
+        "link": "https://arxiv.org/abs/2612.41360v1",
+        "pubDate": "2026-12-24T18:15:07Z",
+        "description": "Computational spectroscopy generally relies on theoretical models and computational protocols developed for specific experimental techniques. Extending simulations to new experimental setups may therefore require dedicated theoretical derivations and implementations, even when the underlying physica",
+        "title_cn": "用于高效模拟线性与非线性振动电子光谱的统一框架"
       },
       {
-        "title": "CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures",
-        "link": "https://arxiv.org/abs/2612.40270v1",
-        "pubDate": "2026-12-24T03:58:31Z",
-        "description": "Neutral-atom quantum computers (NAQCs) partition the atom array into long-lived storage zones and Rydberg-active entanglement zones. On such zoned hardware, atom transfer between zones takes ~42x longer than a Rydberg pulse, making movement the dominant compilation cost. Existing zoned compilers opt",
-        "title_cn": "CASCO：适用于分区中性原子架构的通信感知电路协同设计编译器"
+        "title": "On Numerically Flat Bundles on GIT Quotients",
+        "link": "https://arxiv.org/abs/2612.41353v1",
+        "pubDate": "2026-12-24T18:06:20Z",
+        "description": "Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty",
+        "title_cn": "关于GIT商上的数值平坦层"
       },
       {
-        "title": "ASKAP detection of the Type IIb supernova SN 2024uwq in NGC 6902",
-        "link": "https://arxiv.org/abs/2612.40266v1",
-        "pubDate": "2026-12-24T03:54:06Z",
-        "description": "We report the serendipitous radio-continuum detection of the Type IIb SN 2024uwq in NGC 6902 using Australian Square Kilometre Array Pathfinder (ASKAP) ASKAP Variables and Slow Transients (VAST) and Evolutionary Map of the Universe (EMU) observations. The 887.5 MHz VAST light curve reveals substanti",
-        "title_cn": "ASKAP探测到NGC 6902中的IIb型超新星SN 2024uwq"
+        "title": "Parseval-Rayleigh theory and Lefschetz properties of F-pure rings",
+        "link": "https://arxiv.org/abs/2612.41352v1",
+        "pubDate": "2026-12-24T18:05:34Z",
+        "description": "We prove that in characteristic 2, generic Artinian reductions of positive-dimensional standard graded Gorenstein F-pure algebras have the Strong Lefschetz Property for every choice of positive parameter degrees. Contrary to a folklore conjecture, we construct over every field of positive characteri",
+        "title_cn": "F-纯环的帕塞瓦尔-瑞利理论和勒夫谢茨性质"
       },
       {
-        "title": "Generalized Relativistic Bregman-Nesterov Dynamics for Optimization and Quantum Implementation",
-        "link": "https://arxiv.org/abs/2612.40265v1",
-        "pubDate": "2026-12-24T03:53:46Z",
-        "description": "We propose a relativistic quantum generalization of Euclidean Bregman dynamics for high-dimensional optimization. Starting from the Bregman Lagrangian, we replace the quadratic kinetic term with its relativistic counterpart, while keeping the same temporal scalings. We then propose an extension base",
-        "title_cn": "用于优化和量子实现的广义相对论布雷格曼-内斯特罗夫动力学"
+        "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
+        "link": "https://arxiv.org/abs/2612.41333v1",
+        "pubDate": "2026-12-24T17:56:57Z",
+        "description": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beats to music is likely to be subtle, an im",
+        "title_cn": "重新思考焦虑的多模态评估：一项关于将双耳节拍嵌入古典音乐的试点研究"
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-25 02:32 UTC"
+    "updated": "2026-12-25 14:45 UTC"
   },
   "policy_nea": {
     "items": [
-      {
-        "title": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 - 国家能源集团",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGMxVDNycGZaMEJvMTBYSnNMdWN2OXVnek5hREp6dTFxOTloNGdXRG1vejJfQzVsUG1iMWdwcXJILXJUeUcwOGNqdG5lZXdkTmZFTUVBLUs1TmpjaVdPaVZNcE4tMERORE50T29yYWZ4dkNXRVJROVJWUWg0bGVjbVphQ1JWWEVldkQtY1pn?oc=5",
-        "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
-        "description": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 &nbsp;&nbsp; 国家能源集团"
-      },
       {
         "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTks5M3JmaXVBX0dRRVMyYlZ1ZGZXZzY2VmViMkRXdG5TemNTSmF4YkFEXzhjc2NhNUJnVHczN3JoYUZBZkFJY05JalVSSkdvRXc?oc=5",
@@ -446,10 +440,16 @@
         "description": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 &nbsp;&nbsp; 世纪新能源网"
       },
       {
-        "title": "国家能源局新闻发布会文字实录 - 国家能源局",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BR0k1eXlBcWtoRmNkX0RCM01XQldKMUsxdGI1ZVNTREVMbDJZNHJjTS1oV1l5Ujl5MHZETHNlNjVzRXR3YWp2MHNaYVBReFR6SWtiaXR6R0VMWUVfRml1dTJCTzNkOE52MHRKMl9CY29VeENuaW9kbzRMRQ?oc=5",
-        "pubDate": "Fri, 30 Jan 2026 08:00:00 GMT",
-        "description": "国家能源局新闻发布会文字实录 &nbsp;&nbsp; 国家能源局"
+        "title": "国家能源局召开能源领域氢能区域试点工作推进会 - 国家能源局",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5",
+        "pubDate": "Wed, 15 Apr 2026 07:00:00 GMT",
+        "description": "国家能源局召开能源领域氢能区域试点工作推进会 &nbsp;&nbsp; 国家能源局"
+      },
+      {
+        "title": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 - 国家能源集团",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGMxVDNycGZaMEJvMTBYSnNMdWN2OXVnek5hREp6dTFxOTloNGdXRG1vejJfQzVsUG1iMWdwcXJILXJUeUcwOGNqdG5lZXdkTmZFTUVBLUs1TmpjaVdPaVZNcE4tMERORE50T29yYWZ4dkNXRVJROVJWUWg0bGVjbVphQ1JWWEVldkQtY1pn?oc=5",
+        "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
+        "description": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 &nbsp;&nbsp; 国家能源集团"
       },
       {
         "title": "重磅！国家能源局：氢（氨、醇）储能纳入《新型储能项目管理规范》 - 国际氢能网",
@@ -483,7 +483,7 @@
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-25 02:32 UTC"
+    "updated": "2026-12-25 14:45 UTC"
   },
   "policy_ndrc": {
     "items": [
@@ -537,6 +537,6 @@
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-25 02:32 UTC"
+    "updated": "2026-12-25 14:45 UTC"
   }
 }
