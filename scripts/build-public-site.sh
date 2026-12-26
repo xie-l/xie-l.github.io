@@ -15,5 +15,6 @@ done
 # Public repository contents remain public even if excluded here.
 test -s "$out/index.html"
 test -s "$out/growth/index.html"
+python3 scripts/build-morning.py "$out"
 touch "$out/.nojekyll"
 printf '{"commit":"%s","built_at":"%s"}\n' "$(git rev-parse HEAD)" "$(date -u +%FT%TZ)" > "$out/deployment.json"
