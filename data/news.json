@@ -64,56 +64,56 @@
   "tech_cn": {
     "items": [
       {
-        "title": "蔚来乐道 L70 新谍照曝光，有望采用全新设计语言",
-        "link": "https://www.ithome.com/1/047/750.htm",
-        "pubDate": "Fri, 25 Dec 2026 14:21:51 GMT",
-        "description": "IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。 IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补车型空白，为消费者带来更多选择。 作为参考，目前在售的新乐道 L60 于今年 6 月上市，该车提供 Pro、Max+、Ultra+ 三款配置，整车购买方案 19.28 万-22.28 万元，租电方案 13.58 万-16.58 万元。该车长宽高分别为 4828/1930/1616mm，轴距 2950"
+        "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
+        "link": "https://www.ithome.com/1/047/805.htm",
+        "pubDate": "Sat, 26 Dec 2026 02:13:55 GMT",
+        "description": "IT之家 12 月 26 日消息，当地时间 24 日，据美国 CNBC 报道，展望 2027 年，多位企业负责人认为，光会给 ChatGPT 或 Claude 写提示词，很难在求职时脱颖而出。雇主希望员工 具备批判性思维、创造力和判断力，懂得如何用好这些工具 。最具竞争优势的求职者，是能把自身能力与技术技能结合起来的人。 世界经济论坛发布的《2027 年未来就业报告》显示，雇主眼中的核心技能既包括技术能力，也包括人的思维能力等素质。IT之家从数据中获悉，其中，53% 的雇主 将 AI 素养列为核心技能 ，其次是 AI、自动化和数据应用能力（52%），敏捷性、灵活性和韧性（46%），分析思维和系"
       },
       {
-        "title": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
-        "link": "https://www.ithome.com/1/047/749.htm",
-        "pubDate": "Fri, 25 Dec 2026 14:19:35 GMT",
-        "description": "IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。 本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。 该属性目前支持三种形式： #[optimize(size)] 优先减少代码体积， #[optimize(speed)] 优先提升运行速度， #[optimize(none)] 则用于减少编译器优化，方便调试特定函数"
+        "title": "7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏",
+        "link": "https://www.ithome.com/1/047/804.htm",
+        "pubDate": "Sat, 26 Dec 2026 02:10:56 GMT",
+        "description": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一张二手 AMD Radeon VII 显卡上发现出厂疏漏， VRM（供电模块）导热垫上的保护膜 7 年来一直没被撕掉。 网友 u/brokeneditor 在 eBay 上购买了一块二手 AMD Radeon VII 显卡，卖家在商品页面上标注该卡“存在问题”。 买家拆开散热器后发现，VRM 区域的所有导热垫上，都还贴着一层蓝色塑料保护膜，膜上印有“REMOVE”（移除）字样。 该媒体指出按照常规装配流程，导热垫在使用前需要撕掉保护膜，让垫片直接接触发热元件和散热器，热量才能"
       },
       {
-        "title": "完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据",
-        "link": "https://www.ithome.com/1/047/748.htm",
-        "pubDate": "Fri, 25 Dec 2026 14:08:21 GMT",
-        "description": "IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据导出问题进行了回应。 IT之家附原文如下： 尊敬的 88 完美邮箱用户： 自 88 完美邮箱发布停止运营公告以来，我们陆续收到了用户的诉求。针对用户主要关注的退款及邮箱数据导出问题，现公告如下： 一、关于 88 邮箱靓号用户退款 我们将为 88 邮箱靓号用户办理全额退款。具体退款渠道、退款时间等安排，我们将另行发布详细公告，请您留意后续通知。 二、关于 88 邮箱数据导出 88 完美邮箱停止运营前：您可自行登录 88.com 邮箱导出数据。 具体导出方"
+        "title": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统",
+        "link": "https://www.ithome.com/1/047/803.htm",
+        "pubDate": "Sat, 26 Dec 2026 02:07:32 GMT",
+        "description": "IT之家 12 月 26 日消息，日本电信运营商 KDDI 于昨日 12 月 25 日推出 INFOBAR ZERO 手机， 新机售价 3.278 万日元 （IT之家注：现汇率约合 1,353 元人民币） 。作为参考，KDDI 上一次发布 INFOBAR 系列手机还是 2018 年的 INFOBAR xv。 在该机发售当天，就有爱好者 kazusa2go 进行开箱，并进入了手机工厂模式。设备信息中显示该机实际搭载联发科 MT6739 处理器，使用安卓 12 系统。该爱好者同时还在评论区透露自己正在尝试 Root 设备并安装 WhatsApp 聊天应用。 此前消息显示，INFOBAR ZERO "
       },
       {
-        "title": "全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一",
-        "link": "https://www.ithome.com/1/047/747.htm",
-        "pubDate": "Fri, 25 Dec 2026 14:06:38 GMT",
-        "description": "IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子， 构建出全球最小的圣诞树，将其命名为 Christmascene，从底部到顶端只有 1.3 纳米。 IT之家援引博文介绍，Christmascene 由四家机构联合完成，横跨葡萄牙、瑞士和德国： 国际伊比利亚纳米技术实验室（INL，葡萄牙） 瑞士联邦材料科学与技术研究所（Empa，瑞士） 德累斯顿工业大学（TU Dresden，德国） 马克斯 · 普朗克微结构物理研究所（德国哈雷） 这项工作的出发点是研究碳基材料的磁性。人们通常认为磁性来自铁、镍、钴等金属，但"
+        "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
+        "link": "https://www.ithome.com/1/047/801.htm",
+        "pubDate": "Sat, 26 Dec 2026 01:59:18 GMT",
+        "description": "IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验， 调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。 IT之家援引博文介绍，在原厂 F06 固件中，“静态控制”（Static Control）选项被锁定在 OLED Care 菜单内，显示为灰色，用户无法操作。只要面板检测到静态图像，例如动作角色扮演游戏的固定界面，这项功能就会自动降低屏幕亮度。 这位开发者借助 Anthropic 的 Claude Opus "
       },
       {
-        "title": "日产汽车被曝寻求注资：本田考虑持股数个百分点，丰田态度谨慎",
-        "link": "https://www.ithome.com/1/047/746.htm",
-        "pubDate": "Fri, 25 Dec 2026 14:04:19 GMT",
-        "description": "IT之家 12 月 25 日消息，据共同社今日获悉，日产汽车为制定将于明年 2 月公布的经营计划，已向本田和丰田汽车寻求注资。 报道称日产正处于重组过程中，财务余力有限，缺乏用于增长型投资的资金。 据悉， 本田正在考虑购入日产数个百分点的股份 。不过，对于重启去年宣告破裂的经营合并谈判，双方均持否定态度。 丰田则对资本合作本身持谨慎态度 。 日产将截至 2026 年度排除关税影响后的汽车业务实现营业盈利列为目标，并推进了工厂关闭及人员削减等结构改革。但是，在中国市场表现低迷的背景下，销量增长乏力，能否达成计划仍存悬念。 本田已提出向日产注资的方案。目前的构想是：日产对本田与杰士汤浅（GS Yu"
+        "title": "《GTA 6》非官方 PC 项目迎来路径追踪技术：性能损耗约 40%，RTX 3060 Ti 仅 16～17 帧",
+        "link": "https://www.ithome.com/1/047/800.htm",
+        "pubDate": "Sat, 26 Dec 2026 01:58:21 GMT",
+        "description": "IT之家 12 月 26 日消息，第三方开发者 noasden 宣布为《GTA 6》的非官方 PC 移植版本 VODKA 加入了路径追踪（Path Tracing）技术，为部分场景带来了相当明显的画面提升。 据介绍，noasden &nbsp;借助 ReSTIR、路径引导（Path Guiding）、光照缓存（Light Cache）以及 NVIDIA DLSS 光线重建技术，实现了游戏画面的路径追踪效果。 相比传统光栅化渲染及预烘焙光照所呈现的扁平化、色调失真的效果， 路径追踪能够提供更加符合物理规律的多次反弹全局光照、更清晰的接触阴影，以及更加连贯自然的镜面反射效果 。其中，最明显的变化之"
       },
       {
-        "title": "Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单",
-        "link": "https://www.ithome.com/1/047/745.htm",
-        "pubDate": "Fri, 25 Dec 2026 14:02:07 GMT",
-        "description": "IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Spotify 正在开发一项名为 Library Doctor（曲库医生）的新功能。 该功能能够扫描用户的播放列表，帮助用户清理音乐库中的闲置、空白及重复的播放列表，并允许用户选择删除或将其移动至指定文件夹。 目前，用户需要手动启用该功能。进入页面后，系统会介绍相关功能，用户点击“Scan your playlists”（扫描播放列表）即可启动扫描。 扫描完成后，系统会将结果分为 Forgotten（已遗忘）和 Ghost towns（空）两个类别。前者主"
+        "title": "映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型",
+        "link": "https://www.ithome.com/1/047/799.htm",
+        "pubDate": "Sat, 26 Dec 2026 01:46:31 GMT",
+        "description": "IT之家 12 月 26 日消息，映泰 (BIOSTAR) 本月 24 日宣布推出 BIWCL-IHT 工业主板。其采用 Thin Mini-ITX 板型， 基于第 3 代英特尔酷睿处理器 \"Wildcat Lake\" ，支持 9~24V DC 供电，集成散热器，工作温度 0~60℃。 IT之家注： Thin Mini-ITX 板型的长宽与标准 Mini-ITX 一致，均为 170×170 (mm)，但其允许的高度更低，更适合紧凑部署环境。 BIWCL-IHT 提供 1 条 DDR5-6400 CSO-DIMM 内存插槽，三个 M.2 插槽分别支持 SSD 存储 (PCIe Gen4 ×2)、"
       },
       {
-        "title": "北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭",
-        "link": "https://www.ithome.com/1/047/744.htm",
-        "pubDate": "Fri, 25 Dec 2026 13:54:14 GMT",
-        "description": "IT之家 12 月 25 日消息，北京移动、北京联通发布公告称，为防范境外电信诈骗风险，自 2026 年 12 月 24 日起，将陆续为用户关闭境外来电和短信接收功能。 用户如有相关通信需求，可以通过短信、中国移动 App、10086 客服热线或营业厅重新开通。 北京移动称，此次调整旨在降低境外电信诈骗风险，保护用户财产安全。北京移动表示，在关闭相关功能前，将通过短信或 10086 客服征求用户意见，用户需要留意相关通知，并根据自身需求作出选择。 IT之家提醒，对于仍需接收境外来电或短信的用户，北京移动提供了重新开通渠道。其中，用户发送短信“KTGJLH”至 10086，可以重新开通境外来电接"
+        "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+        "link": "https://www.ithome.com/1/047/798.htm",
+        "pubDate": "Sat, 26 Dec 2026 01:45:35 GMT",
+        "description": "IT之家 12 月 26 日消息，科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助， 把现有幻灯片转换为带旁白的视频。 根据微软 Microsoft 365 管理中心的 MC1605705 号公告，该功能将直接内置于 Windows 和 macOS 版 PowerPoint 应用内， 计划 2027 年 1 月底前推广部署。 IT之家援引博文介绍，使用该功能需要 Microsoft 365 Copilot 许可证，并需具备 Clipchamp 访问权限。 功能上线后，用户可"
       },
       {
-        "title": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计",
-        "link": "https://www.ithome.com/1/047/743.htm",
-        "pubDate": "Fri, 25 Dec 2026 13:51:06 GMT",
-        "description": "IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节。 IT之家注意到，阿维塔 T09 概念版于今年 10 月 12 日迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION XPECTRA，配备四激光雷达。 新车采用全新设计语言，晶钻阵列大灯搭配雕塑格栅，全新的 D 柱发光徽标与整体架构融为一体，车尾则配备修长的一体式晶钻尾灯。 新车内饰也迎来焕新升级，采用全新 Vortex 情感涡流设计， 配备三联屏 ，互动屏幕向外拓展延伸至车门一体化布局，拓宽视觉边界的同时，也能让"
+        "title": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度",
+        "link": "https://www.ithome.com/1/047/797.htm",
+        "pubDate": "Sat, 26 Dec 2026 01:43:34 GMT",
+        "description": "IT之家 12 月 26 日消息，Anthropic 研究员肖尔托 · 道格拉斯公开承认，Claude Opus 5.6 过于谨慎，甚至拖慢了公司内部的工作进度。 今天（26 日）凌晨，负责 Anthropic 强化学习规模化研究的道格拉斯在 X 平台发文称：“5.6 的表现很不均衡，它是市面上最聪明的模型，却又对规则、法律和安全限制过于偏执。这种执念是我们内部提升工作效率的最大障碍。” 道格拉斯转发并评论了斯坦福大学博士生 Fang Wu 的帖子。据IT之家此前报道，他曾发帖警告，在开发蛋白质推理模型 Proteo-R2 期间，Opus“似乎出于生物安全考虑”悄悄删掉了用于蛋白质突变任务的监"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-25 14:45 UTC"
+    "updated": "2026-12-26 02:19 UTC"
   },
   "energy_intl": {
     "items": [
@@ -164,7 +164,7 @@
         "link": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill/",
         "pubDate": "Thu, 24 Dec 2026 02:27:25 +0000",
         "description": "US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serious crunch. Tech billionaires and trillionaires may be flying high, but average people have been sweating just trying to get by, and that inc",
-        "title_cn": "美国太阳能行业对《农业法案》的通过表示欢欣鼓舞"
+        "title_cn": "美国太阳能行业对《农业法案》的通过表示欣喜"
       },
       {
         "title": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
@@ -175,7 +175,7 @@
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-25 14:45 UTC"
+    "updated": "2026-12-26 02:19 UTC"
   },
   "energy": {
     "items": [
@@ -244,7 +244,7 @@
       {
         "title": "什么是绿氢，我们为何需要它？专家详解其益处| World Economic Forum - World Economic Forum",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0J0T1hqWWFTTGZaTGxZVlU4elFUOUtXOHA5OFBZdFY0UlZuY2ttRkFlX1hfV2Q1YzVqckM3eDBNaXVvLTNfN3NKemkxYi1QYmIwa2hVY2dfQ09VcmU1VTRmckZ4alBhVkFwZ2JrMlpsZzI5QXYzRG5uSkxhbVBScF9NVzl4RzRMb2VQSzRnLTctcFljZ2VKN1NhUng?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 10:19:41 GMT",
+        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
         "description": "什么是绿氢，我们为何需要它？专家详解其益处| World Economic Forum &nbsp;&nbsp; World Economic Forum"
       },
       {
@@ -278,20 +278,20 @@
         "description": "氢能如何从“示范”走向“市场” &nbsp;&nbsp; 人民日报"
       },
       {
-        "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTks5M3JmaXVBX0dRRVMyYlZ1ZGZXZzY2VmViMkRXdG5TemNTSmF4YkFEXzhjc2NhNUJnVHczN3JoYUZBZkFJY05JalVSSkdvRXc?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 06:26:38 GMT",
-        "description": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 &nbsp;&nbsp; 世纪新能源网"
-      },
-      {
         "title": "氢能产业正走向“精选赛道” - 中国石化新闻网",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclFfdWhnN1A4UFZMOHBIM08zTlF4YzJOUFJPbkItWnBVQTg1ektOY19VVlhPY0FDdGM1N0VjY0d2NU1tUFRDTDR2Q29xNk5sOGhFa1lpMGlCaXJjM1VacmVUTEpRclBZcTdjUWlzeDlrMHpOOVhfWnZVVWNUa280bQ?oc=5",
         "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
         "description": "氢能产业正走向“精选赛道” &nbsp;&nbsp; 中国石化新闻网"
+      },
+      {
+        "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTks5M3JmaXVBX0dRRVMyYlZ1ZGZXZzY2VmViMkRXdG5TemNTSmF4YkFEXzhjc2NhNUJnVHczN3JoYUZBZkFJY05JalVSSkdvRXc?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 06:26:38 GMT",
+        "description": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 &nbsp;&nbsp; 世纪新能源网"
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-25 14:45 UTC"
+    "updated": "2026-12-26 02:19 UTC"
   },
   "hydrogen": {
     "items": [
@@ -300,14 +300,14 @@
         "link": "https://fuelcellsworks.com/2026/12/21/h2/korean-researchers-develop-titanium-nitride-coating-that-speeds-up-hydrogen-absorption-from-impure-gas-by-nearly-100-fold",
         "pubDate": "Thu, 24 Dec 2026 17:37:37 GMT",
         "description": "",
-        "title_cn": "韩国研究人员开发出一种氮化钛涂层，可将从杂质气体中吸收氢气的速度提高近100倍"
+        "title_cn": "韩国研究人员开发出一种氮化钛涂层，可将从不纯气体中吸收氢气的速度提高近100倍"
       },
       {
         "title": "5 Million Euro Funding for Hydrogen-Powered Special Vehicles in Schleswig-Holstein",
         "link": "https://fuelcellsworks.com/2026/12/22/green-investment/5-million-euro-funding-for-hydrogen-powered-special-vehicles-in-schleswig-holstein",
         "pubDate": "Thu, 24 Dec 2026 17:31:07 GMT",
         "description": "",
-        "title_cn": "石勒苏益格-荷尔斯泰因州为氢动力专用车辆提供500万欧元资助"
+        "title_cn": "石勒苏益格-荷尔施泰因州为氢动力特种车辆提供500万欧元资助"
       },
       {
         "title": "Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility",
@@ -328,14 +328,14 @@
         "link": "https://fuelcellsworks.com/2026/12/03/h2/ruhr-university-bochum-develops-autonomous-system-to-speed-hydrogen-catalyst-discovery",
         "pubDate": "Thu, 24 Dec 2026 16:10:41 GMT",
         "description": "",
-        "title_cn": "鲁尔大学波鸿分校开发自主系统，以加快氢催化剂的发现"
+        "title_cn": "波鸿鲁尔大学开发自主系统，以加快氢催化剂的发现"
       },
       {
         "title": "Stadler’s First Hydrogen Trains for Italy’s Calabria Enter Testing Ahead of Regional Deployment",
         "link": "https://fuelcellsworks.com/2026/12/24/fuel-cells/stadler-s-first-hydrogen-trains-for-italy-s-calabria-enter-testing-ahead-of-regional-deployment",
         "pubDate": "Thu, 24 Dec 2026 16:02:03 GMT",
         "description": "",
-        "title_cn": "Stadler为意大利卡拉布里亚大区打造的首批氢动力列车在区域部署前进入测试阶段"
+        "title_cn": "Stadler为意大利卡拉布里亚州打造的首批氢动力列车在区域部署前进入测试阶段"
       },
       {
         "title": "Turning Waste Materials Into Hydrogen: Fraunhofer IST and Fraunhofer UMSICHT Continues to Develop Membrane Technologies",
@@ -353,7 +353,7 @@
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-25 14:45 UTC"
+    "updated": "2026-12-26 02:19 UTC"
   },
   "papers": {
     "items": [
@@ -411,7 +411,7 @@
         "link": "https://arxiv.org/abs/2612.41353v1",
         "pubDate": "2026-12-24T18:06:20Z",
         "description": "Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty",
-        "title_cn": "关于GIT商上的数值平坦层"
+        "title_cn": "关于几何不变性理论商上的数值平坦层"
       },
       {
         "title": "Parseval-Rayleigh theory and Lefschetz properties of F-pure rings",
@@ -425,14 +425,20 @@
         "link": "https://arxiv.org/abs/2612.41333v1",
         "pubDate": "2026-12-24T17:56:57Z",
         "description": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beats to music is likely to be subtle, an im",
-        "title_cn": "重新思考焦虑的多模态评估：一项关于将双耳节拍嵌入古典音乐的试点研究"
+        "title_cn": "重新思考焦虑的多模态评估：一项关于嵌入古典音乐的双耳节拍的试点研究"
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-25 14:45 UTC"
+    "updated": "2026-12-26 02:19 UTC"
   },
   "policy_nea": {
     "items": [
+      {
+        "title": "国家能源局科技司x中国氢能联盟:《氢能和绿色燃料试点典型案例2026｜投资分析》 - 发现报告",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zVjg0cDhkNmc4clhnSVh3NGt5VEZobU1rWVJ6cVN6eWt4bFhiMXpLa3hRa21aeWRHY1puMjlYbWxfOWt2MHBhODNxQTVveUh2?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 15:05:52 GMT",
+        "description": "国家能源局科技司x中国氢能联盟:《氢能和绿色燃料试点典型案例2026｜投资分析》 &nbsp;&nbsp; 发现报告"
+      },
       {
         "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTks5M3JmaXVBX0dRRVMyYlZ1ZGZXZzY2VmViMkRXdG5TemNTSmF4YkFEXzhjc2NhNUJnVHczN3JoYUZBZkFJY05JalVSSkdvRXc?oc=5",
@@ -474,30 +480,24 @@
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYU9QSzBYZ0k4bDlrRWhEb3BxVTRkRWJYZHNsYnR2LXZfWmkzb3Rfci1HTURqOHctelo5d0lENlQ0ZzFuVENoZm5VVkp0Q3YwcVBKRTB6QUR5TWdIRHhiRW9yc1pWOXJ1cEd1RFlIbEswaG9oZGxQTTZEZE44UE4zb0pR?oc=5",
         "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
         "description": "全球氢能产业平稳增长 中国绿氢产能占比过半 &nbsp;&nbsp; 人民日报"
-      },
-      {
-        "title": "跃升的中国氢能速度——2026中国氢能产业发展与“十五五”战略转型深度综述 - 中国日报网",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90U1BVeU1OcmZqTlpJTmJfUGNWWTdHR2FBc3h2V19CcENEeDZleFRDNHpoQjdJS1JaUGFPNG5MS1lxSXVha3NUVUVHZkNzcnhPRXZCeWJfUUt4cVFlVVpmN3J1SExqUnhLR1FWMUgzV1FLRnhXRlhHUGt3OGE?oc=5",
-        "pubDate": "Fri, 08 May 2026 07:00:00 GMT",
-        "description": "跃升的中国氢能速度——2026中国氢能产业发展与“十五五”战略转型深度综述 &nbsp;&nbsp; 中国日报网"
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-25 14:45 UTC"
+    "updated": "2026-12-26 02:19 UTC"
   },
   "policy_ndrc": {
     "items": [
-      {
-        "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
-        "description": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 &nbsp;&nbsp; 财联社"
-      },
       {
         "title": "绿电直连进入“一对多”共享时代 - 人民日报",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEUzMWJvSmpCM1ppQ0gzRWRkbU12cDRoQVpqZU5KalFla1FDV0Y1U2d0LUI3ekdCRHozQWZEbEdTU2VMY3pBcTVoWmVpdmNiZVZzYi1oNFNwVS1sZW9xVXJkcnFaZVZ4ektyYWJwa2dGM2t3MXFaZ2RyakRwbmJ4WV93?oc=5",
         "pubDate": "Mon, 25 May 2026 07:00:00 GMT",
         "description": "绿电直连进入“一对多”共享时代 &nbsp;&nbsp; 人民日报"
+      },
+      {
+        "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+        "description": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 &nbsp;&nbsp; 财联社"
       },
       {
         "title": "绿电一步直达工厂车间零碳园区、算力设施用电将更便宜- 湖北日报新闻客户端 - 湖北日报传媒集团",
@@ -524,19 +524,19 @@
         "description": "湖北多用户绿电直连方案印发直连！ &nbsp;&nbsp; 国际新能源网"
       },
       {
-        "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5",
-        "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
-        "description": "发改委688号文！有序推动多用户绿电直连发展！ &nbsp;&nbsp; 新浪财经"
+        "title": "“绿电直连”升级版政策出台 推动绿电就近消纳 - 财新网",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMlBNM202bzhnVTNOY1dhUHB5NEtVOUtBYmNLT1Q1cWZ5Y3p6MHF1WFRXXzhUQ1drUVlza1ZZRUw4N2c0Mm5JRHktdEVfNWpqYVo1VEpaYWdBUG40?oc=5",
+        "pubDate": "Thu, 21 May 2026 07:00:00 GMT",
+        "description": "“绿电直连”升级版政策出台 推动绿电就近消纳 &nbsp;&nbsp; 财新网"
       },
       {
-        "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5",
-        "pubDate": "Tue, 10 Feb 2026 08:00:00 GMT",
-        "description": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” &nbsp;&nbsp; 新京报"
+        "title": "重磅！国家级绿电直连政策发布 - https://www.gdshe.org/",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54QW5pMEFqekZVQ3pLYkVqX0JhaGJuSVYxRWZKMnlvczgtVXVMQV9VaS1BY2NCdlRvNFZmLUpPcDA3bTdPT2sxbzRScE9MRkVrNUE?oc=5",
+        "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
+        "description": "重磅！国家级绿电直连政策发布 &nbsp;&nbsp; https://www.gdshe.org/"
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-25 14:45 UTC"
+    "updated": "2026-12-26 02:19 UTC"
   }
 }
