@@ -64,59 +64,73 @@
   "tech_cn": {
     "items": [
       {
-        "title": "消息称三星电机拟斥资 8000 亿韩元在釜山建设新 MLCC 产线，目标 2028 年量产",
-        "link": "https://www.ithome.com/1/048/305.htm",
-        "pubDate": "Mon, 28 Dec 2026 01:45:28 GMT",
-        "description": "IT之家 12 月 28 日消息，《韩国经济日报》当地时间 25 日报道称， 三星电机 (SEM) 拟在其韩国釜山生产基地的闲置厂房中建设一条新的 MLCC（多层陶瓷电容器）生产线 ，应对 AI、自动驾驶领域激增的高容量 MLCC 需求。 该项目预计 2027Q1 动工建设、2028 年启动量产。其 8,000 亿韩元 （IT之家注：现汇率约合 40.09 亿元人民币） 的总投资额 不仅高于三星电机 2018 年在中国天津从头建设车用 MLCC 工厂的 5,733 亿韩元，也高于负责 MLCC 的零部件事业部去年 7,219 亿韩元的总投资支出。 生成式人工智能产业的持续增长催生大量 AI 服"
+        "title": "字节跳动通报 2026 年三季度内部违规案例：86 名员工触犯红线被辞退，有人因传播谣言被通报",
+        "link": "https://www.ithome.com/1/048/606.htm",
+        "pubDate": "Mon, 28 Dec 2026 09:09:26 GMT",
+        "description": "IT之家 12 月 28 日消息，字节跳动企业纪律与职业道德委员会发布中国大陆地区 2026 年第 4 号通报，披露第三季度内部违规案例及处理结果。 2026 年三季度， 字节跳动 有 86 名员工因触犯公司红线被辞退 ，其中 32 人被实名通报。在被实名通报的员工中，公司将涉嫌刑事犯罪的 11 人移交司法机关处理，并对严重损害公司利益的 9 人提起民事诉讼。 多名员工因违规查询、备份或外发保密信息被辞退。其中一起泄密案例涉及公司内部全员会议：一名员工在社交媒体上泄露会议内容，并发布不实信息贬损公司。公司已将其辞退。 此外， 也有前员工因在社交媒体上传播离职率相关的谣言，而被公司通报 。通报显"
       },
       {
-        "title": "宜家日本约 288 万会员遭信息可能泄露：第三方服务商遭非法访问",
-        "link": "https://www.ithome.com/1/048/304.htm",
-        "pubDate": "Mon, 28 Dec 2026 01:31:53 GMT",
-        "description": "IT之家 12 月 28 日消息，宜家日本于 12 月 25 日表示，由于负责管理商品评价的第三方服务商遭到非法访问， 日本国内约 288 万名消费者的个人信息可能泄露 。 ▲ 图源：宜家 IT之家注意到，此次事件涉及宜家“IKEA Family”的部分会员，2024 年 8 月 31 日被宜家使用电邮邀请评价商品的消费者受到波及，具体泄露信息可能包括昵称、电邮地址、以及受邀评价商品的订单信息，不涉及住址、电话号码、出生日期、登录密码、信用卡信息。 宜家日本正与该第三方服务商合作，力求掌握事件全貌，并调查此次事件的具体影响范围，消费者应警惕冒充宜家发布的可疑电邮或短信。"
+        "title": "工信部：前 11 个月 5G 用户达 13.3 亿户，千兆宽带用户突破 2.7 亿",
+        "link": "https://www.ithome.com/1/048/595.htm",
+        "pubDate": "Mon, 28 Dec 2026 09:00:21 GMT",
+        "description": "IT之家 12 月 28 日消息，工信部今日发布《2026 年前 11 个月通信业经济运行情况》，前 11 个月，通信业整体运行平稳。电信业务总量平稳增长，新型基础设施建设有序推进，5G、千兆、物联网等用户规模持续扩大，移动互联网接入流量较快增长。IT之家整理如下： 一、总体运行情况 前 11 个月，电信业务收入累计完成 1.57 万亿元，同比下降 2.8%。按照上年不变价计算的电信业务总量同比增长 7.1%。 图 1 电信业务收入和电信业务总量累计增速 二、电信用户发展情况 千兆用户规模稳步扩大。 截至 11 月末，三家基础电信企业的固定互联网宽带接入用户达到 7.11 亿户，比上年末净增 "
       },
       {
-        "title": "仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本",
-        "link": "https://www.ithome.com/1/048/303.htm",
-        "pubDate": "Mon, 28 Dec 2026 01:28:09 GMT",
-        "description": "IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS 27.1 完整脚本。该项目已针对 Surface Duo 双屏进行适配，目前能够在两块屏幕上正常显示内容、响应触控操作。 在硬件适配方面，该项目已经实现基础图形渲染，通过 Turnip 驱动调用 Surface Duo 2 搭载的高通骁龙 888 Plus 芯片中的 Adreno 660 GPU，并借助 Metal 提供图形支持。不过目前部分图形特效仍存在渲染错误情况，整体运行速度也比较缓慢。 none25smu 表示，目前电池、Wi-Fi 和蓝牙相关驱动已经能够启动，但尚"
+        "title": "影石创新拟投 1.05 亿元，研发首款可换镜头微单相机和新一代手持云台相机",
+        "link": "https://www.ithome.com/1/048/599.htm",
+        "pubDate": "Mon, 28 Dec 2026 09:03:11 GMT",
+        "description": "IT之家 12 月 28 日消息，影石创新今日公告称，公司拟使用超募资金 10,546.79 万元（约 1.05 亿元）投资新建“新一代影像硬件平台研发项目”。 据公告信息，该项目围绕 可换镜头微单相机及新一代消费级手持云台相机 两个方向开展研发，预计 2028 年 7 月达到预定可使用状态。该事项已经公司第三届董事会第七次会议审议通过，尚需提交股东会审议。 公告称，微单相机项目为公司首款可换镜头微单相机研发项目，标志着公司产品线由动态影像向静态高品质影像创作领域延伸，补全公司在专业影像领域的产品布局。新一代云台相机项目为云台相机产品线矩阵的重要补充产品，面向更广泛的影像创作群体，承接具有 L"
       },
       {
-        "title": "大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金",
-        "link": "https://www.ithome.com/1/048/302.htm",
-        "pubDate": "Mon, 28 Dec 2026 01:27:14 GMT",
-        "description": "IT之家 12 月 28 日消息，据新浪科技今日报道，深圳市劳动人事争议仲裁委员会近日就大疆与三名前员工的竞业限制纠纷作出裁决。 裁决文书显示，三名涉案前员工均为年薪高于普通员工，深度掌握核心技术机密与关键工程资源的高职级管理骨干。 三人在领取竞业限制补偿金期间，入职与大疆存在实质竞争关系的企业，违反竞业限制约定 。仲裁委裁决三人返还已领取的竞业限制补偿金，并支付相应违约金。 图源：Pexels 此前有消息称，大疆在相关纠纷中提交的视频涉及私人空间和个人隐私。仲裁过程中，涉案前员工也对视频取证提出异议。根据裁决书， 申请人提交的视频资料拍摄于办公大楼公共空间或附近区域 ，拍摄对象为相关人员在公"
+        "title": "CHERRY 推出《宝可梦》联名“百变怪工厂”主题键鼠套装、桌垫",
+        "link": "https://www.ithome.com/1/048/594.htm",
+        "pubDate": "Mon, 28 Dec 2026 09:00:13 GMT",
+        "description": "IT之家 12 月 28 日消息，CHERRY（樱桃）今日宣布推出《宝可梦》联名“百变怪工厂”主题外设，包括 DW2380 键鼠套装、桌垫级鼠标垫。其 以活跃于流水线上的百变怪为设计灵感 ，展现了这一宝可梦的各异神态。 DW2380 键鼠套装采用轻音按键技术，共用 2.4GHz 接收器。其中键盘采用 96% (98) 配列，支持 6 键无冲，自带 7.9° 倾角，键帽中心微凹；鼠标面向中小手用户，配备原相 1,200 cpi 传感器。两者均以干电池供电。 主题桌垫尺寸达 900×400 (mm)，图案以热转印工艺印刷，上下分别为高密度织物、4mm 相较，经正面锁线与背面锁底处理，底部拥有八字形"
       },
       {
-        "title": "雷神 H50 格斗手台发售：行业首款 8K 磁轴街机控制器，到手价 499 元",
-        "link": "https://www.ithome.com/1/048/301.htm",
-        "pubDate": "Mon, 28 Dec 2026 01:25:18 GMT",
-        "description": "IT之家 12 月 28 日消息，雷神 (THUNDEROBOT) 的 业界首款 8K 磁轴街机控制器 H50 即将于今日 10:00 发售。这款格斗手台支持单模有线连接，优惠到手价 499 元。 京东 雷神 H50 街机控制器 499 元 直达链接 H50 采用无摇杆设计 ，设有 12+5 个按键；以哑光灰色面板搭配透明绿色键帽，辅以利爪暗纹装饰；顶部集成自定义屏幕，侧面集成合金旋钮。 该控制器 PCB 支持轴体热插拔 ；原装搭载高特矮磁轴，总行程 2.5±0.3mm，触发行程 0.1~2.5mm 可调，1.4mm 行程对应 45±10gf 压力，使用寿命约 1 亿次。 其支持 8kHz 轮"
+        "title": "“羊了个羊”关联方北京简游科技成被执行人",
+        "link": "https://www.ithome.com/1/048/586.htm",
+        "pubDate": "Mon, 28 Dec 2026 08:56:30 GMT",
+        "description": "IT之家 12 月 28 日消息，工商信息资料显示， “羊了个羊”关联方 —— 北京简游科技有限公司新增一则被执行人信息 ，执行法院为北京市海淀区人民法院。 资料显示，北京简游科技有限公司成立于 2021 年 1 月，法定代表人为张佳旭，注册资本约 131.6 万元人民币，由张佳旭、厦门雷霆网络科技股份有限公司、天津简乐企业管理咨询合伙企业（有限合伙）共同持股。 综合IT之家此前报道，微信小游戏《羊了个羊》在 2022 年爆火， 《羊了个羊》创始人张佳旭当时透露 ，《羊了个羊》营收已破亿，团队由原来 10 人扩充到 20 人，并且该游戏初始成本仅 50 万元。 工信部 2023 年 5 月发布"
       },
       {
-        "title": "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述",
-        "link": "https://www.ithome.com/1/048/299.htm",
-        "pubDate": "Mon, 28 Dec 2026 01:18:59 GMT",
-        "description": "IT之家 12 月 28 日消息，参考台媒 UNIKO's Hardware 的发现和 Wayback Machine 的记录，华硕 (ASUS) 已于协调世界时 12 月 15 日 08:00:02 到 12 月 16 日 02:31:50 期间修改了玩家国度 (ROG) 的 CES 2027 预热新闻稿， 调整了部分表述 。 原始： This year's lineup will feature next-generation graphics cards and power solutions…… 今（此处指 2027）年的展品阵容将包括新一代的显卡和电源解决方案…… 当前： This "
+        "title": "Nature 官网都挂了：施普林格 · 自然遭网络攻击，旗下多个平台停摆",
+        "link": "https://www.ithome.com/1/048/574.htm",
+        "pubDate": "Mon, 28 Dec 2026 08:49:52 GMT",
+        "description": "IT之家 12 月 28 日消息，全球顶尖学术出版集团施普林格 · 自然（Springer Nature）于德国时间 12 月 27 日 21 时 20 分（北京时间 12 月 28 日 04 时 20 分）发布官方公告确认， 公司已于 12 月 24 日发现网络安全事件迹象，为保护数据安全已主动关停多个系统与平台，预计将于本周起分阶段恢复访问。 公告指出，自事件发现以来，施普林格 · 自然网络安全团队已在外部专家协助下展开紧急调查。 目前集团旗下网站及出版系统仍处于暂停状态， 但公司明确表示 “目前没有证据表明研究记录受到影响” 。此前在 12 月 25 日，该公司也曾在领英声明中表示暂无证"
       },
       {
-        "title": "首个年销量破 100 万新势力：零跑汽车官宣提前达成百万年销目标，单价 10 万以上产品占比超 7 成",
-        "link": "https://www.ithome.com/1/048/298.htm",
-        "pubDate": "Mon, 28 Dec 2026 01:11:54 GMT",
-        "description": "IT之家 12 月 28 日消息，零跑汽车今日发布长文，宣布今年总交付量达到 100 万辆。数据显示，其中单价 10 万以上产品占比超 7 成。 这是零跑年销量首次突破 100 万辆 ，零跑也是目前首个年销量超过 100 万辆的新势力车企。 据IT之家此前报道，本月初，零跑汽车公布 11 月全球交付成绩：达 111823 台，同比增长 59%，实现连续 5 个月月销超 10 万台；稳居新势力领先位置，并位居中国新能源品牌前三、全球新能源品牌前四。 另外，11 月 19 日，零跑迎来第 200 万台整车下线（暨第 5 万台零跑 D19 下线），成为首家达成 200 万台下线的中国新势力品牌。11"
+        "title": "我国自研“无人飞卡”HH-200 完成 500 公里典型航程载物验证飞行",
+        "link": "https://www.ithome.com/1/048/569.htm",
+        "pubDate": "Mon, 28 Dec 2026 08:48:41 GMT",
+        "description": "IT之家 12 月 28 日消息，据央视新闻报道，今天， “无人飞卡”HH-200 航空商用无人运输系统 500 公里典型航程载物验证飞行 在内蒙古鄂托克旗机场和陕西榆林靖边机场间开展，实现了国内货运无人运输系统首次低空载物全流程实践和全要素直接运行成本验证，为低空无人载物运输全流程完善和产品优化积累了实践经验和真实数据。 据介绍，本次载物验证飞行的验证航程 507.2 公里，经济巡航速度 245 公里每小时，飞行海拔 3000 米，载重 1.5 吨。 据IT之家此前报道，4 月 15 日，我国自主研发的 HH-200 航空商用无人运输系统在陕西蒲城完成首次飞行试验 ，标志着我国商用无人运输技"
       },
       {
-        "title": "vivo“耐用科技旗舰”新机官宣定名 Y700 Pro Max：自带手电筒，1 月 5 日见",
-        "link": "https://www.ithome.com/1/048/297.htm",
-        "pubDate": "Mon, 28 Dec 2026 01:09:21 GMT",
-        "description": "IT之家 12 月 28 日消息，vivo 今日官宣，“耐用科技旗舰”新机将定名 vivo Y700 Pro Max ，1 月 5 日见。 vivo Y700 Pro Max 采用天圆地方经典设计，搭载“ 超耐摔微晶玻璃 ”和“ 超可靠航空铝金属中框 ”，拥有 5 大耐用科技。 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息，一款 万级大电池 新机主打抗摔耐用，屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框，暂定 1 月发布，“可以预订同档最强外围配置”。 从官方预热信息来看，vivo Y700 Pro Max 主打防尘防水、续航、抗摔、通信等，背部除了环状闪光灯，还有一个用于手"
+        "title": "消息称追觅 IFC 6000 万美元贷款项目仍为“待签署”：已过董事会批准，尚未正式签约放款",
+        "link": "https://www.ithome.com/1/048/566.htm",
+        "pubDate": "Mon, 28 Dec 2026 08:48:07 GMT",
+        "description": "IT之家 12 月 28 日消息，据 21 世纪经济报道今日报道，接近 IFC 方面人士确认，国际金融公司（IFC）向追觅科技提供贷款的项目目前处于“待签署”状态，正式签署时间尚未确定。 IFC 项目信息与数据门户网站显示，项目编号 50408（追觅科技苏州有限公司）状态为 Pending Signing， 最后更新日期为 12 月 24 日 。IFC 官网显示，“待签署”代表项目已获董事会批准，但与客户尚未签署适用的法律协议，目前尚无实际放款。 IFC 披露文件显示， 该项目拟提供最高 6,000 万美元 （IT之家注：现汇率约合 4.01 亿元人民币） A 类贷款 ，支持追觅在越南、马来西"
       }
     ],
     "source": "IT之家",
-    "updated": "2026-12-28 02:07 UTC"
+    "updated": "2026-12-28 09:45 UTC"
   },
   "energy_intl": {
     "items": [
+      {
+        "title": "The Shift To Electric Transportation Is Opening New Career Paths Around The World",
+        "link": "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world/",
+        "pubDate": "Mon, 28 Dec 2026 04:02:38 +0000",
+        "description": "From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing, and worker training. A low-carbon future isn’t just an ideal: It’s a necessity. Companies and industries must reduce emissions to ensure p",
+        "title_cn": "向电动交通的转变正在为世界各地开辟新的职业道路"
+      },
+      {
+        "title": "More Reasons to Buy (& Not Buy) Rivian Stock",
+        "link": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock/",
+        "pubDate": "Mon, 28 Dec 2026 03:58:12 +0000",
+        "description": "This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian&#8217;s new Point to Point software package, and whether Rivian is approaching autonomy better than Tesla (a pretty new but hot debate), I asked whether now is ... [conti",
+        "title_cn": "购买（和不购买）Rivian 股票的更多理由"
+      },
       {
         "title": "Solaris to Deliver 20 Electric Buses to Gdynia",
         "link": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/",
@@ -143,7 +157,7 @@
         "link": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
         "pubDate": "Sun, 27 Dec 2026 04:11:45 +0000",
         "description": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of Electric Vehicles Global, who you may remember from the Fully Charged Show/Everything Electric. In ...",
-        "title_cn": "小鹏汽车的“小P”提供商务舱级别的Robotaxi服务"
+        "title_cn": "小鹏“有翼”提供商务舱级别的Robotaxi服务"
       },
       {
         "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
@@ -158,24 +172,10 @@
         "pubDate": "Sun, 27 Dec 2026 03:24:14 +0000",
         "description": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI&#8217;s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to Starbase in Texas, and out to the Arizona desert, with solar-powered data ... ",
         "title_cn": "SpaceX 正在以比任何人都快的速度建设数据中心——它们是在帮助还是在损害气候？"
-      },
-      {
-        "title": "12 Months Of Climate Stories For You To Savor",
-        "link": "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor/",
-        "pubDate": "Sat, 26 Dec 2026 22:39:09 +0000",
-        "description": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress became much more evident as the year progressed. Here are a dozen climate stories that may ... [continue",
-        "title_cn": "为您奉上12个月的气候故事，供您细细品味"
-      },
-      {
-        "title": "Don’t Count The US Wind Industry Out Yet",
-        "link": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
-        "pubDate": "Sat, 26 Dec 2026 19:20:01 +0000",
-        "description": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don&#8217;t Count The US Wind Industry Out Yet appeared first on CleanTechnica .",
-        "title_cn": "不要过早看衰美国风电产业"
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2026-12-28 02:07 UTC"
+    "updated": "2026-12-28 09:45 UTC"
   },
   "energy": {
     "items": [
@@ -242,6 +242,12 @@
   "energy_cn": {
     "items": [
       {
+        "title": "浙江：加快航运领域绿色甲醇推广应用，探索氢氨醇一体化 - 世纪新能源网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsamdQWkpERkYzOVFhcUp6ZXpQaXFCMTN1d25pcGZNak9oM0lkS3c4N0JBT3AtcGlQZUctSHpoR2dmeW9UV0VZZzUyMVFGYTk5U2N4Qw?oc=5",
+        "pubDate": "Mon, 28 Dec 2026 07:04:18 GMT",
+        "description": "浙江：加快航运领域绿色甲醇推广应用，探索氢氨醇一体化 &nbsp;&nbsp; 世纪新能源网"
+      },
+      {
         "title": "四川南充市：到2030年，电力储能装机规模达到30万千瓦 - 国际新能源网",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sN2Q1eUNpZmFEUTZBZ2Y2ZUstVU9VVlU3bVFjTHpzSDBXb1h4aUxTRXZfNllOTkx1b080eU00QUN0RHhUNXFnRWhRTFV0TERYc25WTWdSRmJqeTQzazBURVdYODlGTWsy?oc=5",
         "pubDate": "Thu, 24 Dec 2026 03:51:43 GMT",
@@ -252,12 +258,6 @@
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Dck5iVnJCQ1dzWGQ1QV9YbEpBMHpQbmJSOTJqb3FNNmRVMGcwY1pyY0F3alhSaUpXeXVUSWNKM1h1WWlpZFZLWjNuNVBFSEdvOU1TWGc4UmpDaVM5ekI5cF9hMWlLSWNIRjZFWE5tS3NNQ3B0d3c?oc=5",
         "pubDate": "Wed, 23 Dec 2026 07:23:23 GMT",
         "description": "【国家电网报】同向发力，助推能源强国建设——访华北电力大学党委常委、副校长房方 &nbsp;&nbsp; 华北电力大学"
-      },
-      {
-        "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTks5M3JmaXVBX0dRRVMyYlZ1ZGZXZzY2VmViMkRXdG5TemNTSmF4YkFEXzhjc2NhNUJnVHczN3JoYUZBZkFJY05JalVSSkdvRXc?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 06:26:38 GMT",
-        "description": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 &nbsp;&nbsp; 世纪新能源网"
       },
       {
         "title": "什么是绿氢，我们为何需要它？专家详解其益处| World Economic Forum - World Economic Forum",
@@ -284,14 +284,14 @@
         "description": "氢能产业正走向“精选赛道” &nbsp;&nbsp; 中国石化新闻网"
       },
       {
-        "title": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ - 碳索氢能网",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNjQ3RWI5dUFiYmh2TUxQVlZET1pzQWk3S3ZSbnRVeFVrSE1GZUVpU2ZaZnVTZkgyUlRoc0pPQWpUTVlmTld6NHNxcUtEbF9JRXJvYVhDQkZnZ2IwcDdB?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 01:12:20 GMT",
-        "description": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ &nbsp;&nbsp; 碳索氢能网"
+        "title": "总投170亿！160套碱槽！中国能建50万吨风光储氢氨一体化项目招标 - 世纪新能源网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GZFdrbEZiWThKdUxUYlAwM0psc3VrMEpOaWlhR2lhZ2UxczA0bUR4ZHhMd0VVdHpPV3I1MGRoc0xrOTdtbjc4MkpIRXFlUW5WMWZGOQ?oc=5",
+        "pubDate": "Mon, 28 Dec 2026 02:22:49 GMT",
+        "description": "总投170亿！160套碱槽！中国能建50万吨风光储氢氨一体化项目招标 &nbsp;&nbsp; 世纪新能源网"
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2026-12-27 18:51 UTC"
+    "updated": "2026-12-28 09:45 UTC"
   },
   "hydrogen": {
     "items": [
@@ -307,7 +307,7 @@
         "link": "https://fuelcellsworks.com/2026/12/22/green-investment/5-million-euro-funding-for-hydrogen-powered-special-vehicles-in-schleswig-holstein",
         "pubDate": "Thu, 24 Dec 2026 17:31:07 GMT",
         "description": "",
-        "title_cn": "石勒苏益格-荷尔斯泰因州为氢动力专用车辆提供500万欧元资助"
+        "title_cn": "石勒苏益格-荷尔斯泰因州为氢动力特种车辆提供500万欧元资助"
       },
       {
         "title": "Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility",
@@ -335,14 +335,14 @@
         "link": "https://fuelcellsworks.com/2026/12/24/fuel-cells/stadler-s-first-hydrogen-trains-for-italy-s-calabria-enter-testing-ahead-of-regional-deployment",
         "pubDate": "Thu, 24 Dec 2026 16:02:03 GMT",
         "description": "",
-        "title_cn": "Stadler为意大利卡拉布里亚大区打造的首批氢动力列车在区域部署前进入测试阶段"
+        "title_cn": "Stadler为意大利卡拉布里亚制造的首批氢动力列车在区域部署前进入测试阶段"
       },
       {
         "title": "Turning Waste Materials Into Hydrogen: Fraunhofer IST and Fraunhofer UMSICHT Continues to Develop Membrane Technologies",
         "link": "https://fuelcellsworks.com/2026/12/16/h2/turning-waste-materials-into-hydrogen-fraunhofer-ist-and-fraunhofer-umsicht-continues-to-develop-membrane-technologies",
         "pubDate": "Thu, 24 Dec 2026 15:56:34 GMT",
         "description": "",
-        "title_cn": "将废弃物转化为氢气：弗劳恩霍夫IST研究所和弗劳恩霍夫UMSICHT研究所继续开发膜技术"
+        "title_cn": "将废弃物转化为氢气：弗劳恩霍夫IST和弗劳恩霍夫UMSICHT继续开发膜技术"
       },
       {
         "title": "Spain Opens New Consultation on 130MW Jaulón Green Hydrogen Project",
@@ -353,7 +353,7 @@
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2026-12-28 02:07 UTC"
+    "updated": "2026-12-28 09:45 UTC"
   },
   "papers": {
     "items": [
@@ -425,11 +425,11 @@
         "link": "https://arxiv.org/abs/2612.41333v1",
         "pubDate": "2026-12-24T17:56:57Z",
         "description": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beats to music is likely to be subtle, an im",
-        "title_cn": "重新思考焦虑的多模态评估：一项关于嵌入古典音乐的双耳节拍的试点研究"
+        "title_cn": "重新思考焦虑的多模态评估：一项关于将双耳节拍嵌入古典音乐的试点研究"
       }
     ],
     "source": "arXiv",
-    "updated": "2026-12-28 02:07 UTC"
+    "updated": "2026-12-28 09:45 UTC"
   },
   "policy_nea": {
     "items": [
@@ -483,7 +483,7 @@
       }
     ],
     "source": "国家能源局",
-    "updated": "2026-12-28 02:07 UTC"
+    "updated": "2026-12-28 09:45 UTC"
   },
   "policy_ndrc": {
     "items": [
@@ -524,19 +524,19 @@
         "description": "湖北多用户绿电直连方案印发直连！ &nbsp;&nbsp; 国际新能源网"
       },
       {
-        "title": "“绿电直连”升级版政策出台 推动绿电就近消纳 - 财新网",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMlBNM202bzhnVTNOY1dhUHB5NEtVOUtBYmNLT1Q1cWZ5Y3p6MHF1WFRXXzhUQ1drUVlza1ZZRUw4N2c0Mm5JRHktdEVfNWpqYVo1VEpaYWdBUG40?oc=5",
-        "pubDate": "Thu, 21 May 2026 07:00:00 GMT",
-        "description": "“绿电直连”升级版政策出台 推动绿电就近消纳 &nbsp;&nbsp; 财新网"
-      },
-      {
         "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5",
         "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
         "description": "发改委688号文！有序推动多用户绿电直连发展！ &nbsp;&nbsp; 新浪财经"
+      },
+      {
+        "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5",
+        "pubDate": "Tue, 10 Feb 2026 08:00:00 GMT",
+        "description": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” &nbsp;&nbsp; 新京报"
       }
     ],
     "source": "发改委政策",
-    "updated": "2026-12-28 02:07 UTC"
+    "updated": "2026-12-28 09:45 UTC"
   }
 }
