@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>湖畔自习室</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#253e35;font:15px/1.6 "Microsoft YaHei UI",sans-serif;background:#344731 linear-gradient(150deg,#294e46,#789988) center/cover fixed;min-height:100vh;display:flex;align-items:center}
+main{margin:4vh 6vw;padding:clamp(20px,3.2vw,48px);width:min(450px,88vw);border-radius:24px;background:#faf7edfa;box-shadow:0 22px 60px #17272040;text-align:center}
+header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+header{border-bottom:1px solid #36524425;padding-bottom:16px;margin-bottom:24px}
+h1{font:600 21px 'SimSun',serif;letter-spacing:.15em;margin:0}
+small,footer,summary,#msg{color:#52695c;font-size:13px}
+input,textarea,button{font:inherit;color:inherit}
+#goal,textarea{background:#eeefe5;border:1px solid transparent;border-radius:10px;width:100%;padding:11px 12px;resize:vertical}
+#goal{text-align:center;font-size:16px}
+button{border:0;background:transparent;cursor:pointer;border-radius:30px;padding:8px 14px}
+button:hover,button[aria-pressed=true]{background:#dce7da}
+:focus-visible{outline:2px solid #477960;outline-offset:2px}
+nav{justify-content:center;margin-top:12px;font-size:14px}
+output{display:block;font:500 clamp(54px,7vw,84px)/1.25 system-ui;letter-spacing:-.045em;font-variant-numeric:tabular-nums;margin:16px auto 10px}
+.track{height:4px;border-radius:6px;background:#dee3d7;overflow:hidden;margin:0 auto 22px}
+#fill{height:100%;background:#51775f;width:0}
+#go{background:#335844;color:white;min-width:46%;padding:11px 20px}
+#go:hover{background:#254435}
+.row{justify-content:center}
+#msg{margin:15px 0 18px;min-height:21px}
+details{text-align:left;border-top:1px solid #36524425;padding:13px 0}
+summary,label{cursor:pointer}
+textarea{margin-top:10px;font-size:14px}
+footer button{padding:4px}
+input[type=checkbox]{accent-color:#365542;vertical-align:middle}
+#warning{color:#8c471d}
+@media(max-width:480px){button{padding:7px 9px}main{margin:auto;width:95vw}header{margin-bottom:15px}}
+
+#nextBox{text-align:left;border-left:3px solid #85a58a;padding:0 0 0 11px;margin:0 0 16px}
+#nextBox label{display:block;font-size:13px;color:#49644f;margin-bottom:3px}
+#next{width:100%;background:transparent;border:0;border-bottom:1px solid #bdccbe;padding:5px 0;font-size:14px}
+#step{font-size:13px;color:#46614e;padding:6px}
+#mini{font-size:13px}
+@media(max-height:740px){main{padding-block:20px;margin-block:10px}header{margin-bottom:12px;padding-bottom:10px}output{font-size:56px;margin:8px auto}#msg{margin:9px 0}.track{margin-bottom:10px}}
+
+@media(max-width:760px){
+ body{justify-content:center}
+ main{margin:14px auto;padding:22px;width:min(430px,94vw)}
+ header{margin-bottom:16px}
+}
+@media(max-width:400px){
+ main{padding:16px}
+ header h1{font-size:18px}
+ nav button{padding:7px 6px}
+ .row button{padding-inline:8px}
+ #go{min-width:38%}
+ footer{font-size:12px}
+ output{font-size:52px}
+}
+@media(forced-colors:active){button{border:1px solid ButtonText}}
+</style>
+<main>
+<header><h1>湖畔自习室</h1><small id="today"></small></header>
+<input id="goal" maxlength="90" aria-label="本轮学习目标" placeholder="这一轮要完成什么？" autocomplete="off">
+<nav><button data-min="25">25 分钟</button><button data-min="45">45 分钟</button><button data-min="5">休息 5 分钟</button></nav>
+<output aria-live="off" role="timer" id="clock">25:00</output>
+<div class="track"><div id="fill"></div></div>
+<div class="row"><button id="go">开始专注</button><button id="reset">重置</button><button id="mini" hidden>小窗</button></div>
+<p id="msg" role="status"></p>
+<div id="nextBox" hidden><label for="next">下次从哪里继续？</label><input id="next" maxlength="120" autocomplete="off" placeholder="例如，接着核对第 3 组模拟数据"></div>
+<details><summary>稍后再想 · 随手记</summary>
+<textarea rows="3" id="memo" maxlength="3000" placeholder="先记下来，休息时再处理。" aria-label="稍后再想"></textarea>
+<small>目标、下一步和随手记仅保存在此浏览器，清空文字即可移除。</small></details>
+<footer><label><input type="checkbox" id="sound">结束提示音</label><button id="quiet">隐藏倒计时</button><button id="full">全屏</button></footer>
+<small id="warning"></small>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), key='lake.study.2', modes=[...document.querySelectorAll('[data-min]')];
+const day=t=>new Date(t).toLocaleDateString('sv-SE');
+let s={minutes:25,left:1500000,end:0,goal:'',next:'',memo:'',sound:false,quiet:false,count:0,date:'',last:25},audio;
+function warn(){ $('warning').textContent='浏览器未允许保存，请保持页面打开。' }
+function read(){try{const data=JSON.parse(localStorage.getItem(key));if(data)Object.assign(s,data)}catch{warn()}}
+function save(){try{localStorage.setItem(key,JSON.stringify(s))}catch{warn()}}
+function sync(){read();for(const id of ['goal','memo','next'])if($(id).value!==s[id])$(id).value=s[id];$('sound').checked=s.sound;render()}
+function enableAudio(){try{audio??=new AudioContext();audio.resume().catch(()=>{})}catch{}}
+function chime(){
+ if(!audio||audio.state!=='running')return;
+ let a=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime;
+ a.frequency.value=620;a.connect(g);g.connect(audio.destination);
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.09,t+.025);g.gain.exponentialRampToValueAtTime(.0001,t+.85);a.start(t);a.stop(t+.9)
+}
+function text(id,v){if($(id).textContent!==v)$(id).textContent=v}
+let mini=null;
+function updateMini(shown,rest){
+ if(!mini||mini.closed)return;
+ const d=mini.document;
+ const put=(id,val)=>{const e=d.getElementById(id);if(e&&e.textContent!==val)e.textContent=val};
+ put('topic',rest?'休息一下，看看远处':s.goal.trim()||'湖畔自习室');
+ put('time',shown);put('action',$('go').textContent)
+}
+$('mini').hidden=typeof window.documentPictureInPicture?.requestWindow!=='function';
+$('mini').onclick=async()=>{
+ if(mini&&!mini.closed){mini.close();return}
+ try{
+   const w=await window.documentPictureInPicture.requestWindow({width:340,height:150});
+   mini=w;
+   w.document.body.innerHTML=`<style>body{margin:0;background:#f8f6eb;color:#294334;font:14px "Microsoft YaHei",sans-serif;padding:14px 19px}p{margin:0 0 8px;overflow-wrap:anywhere;line-height:1.55;max-height:3.1em;overflow:auto}section{display:flex;align-items:center;justify-content:space-between;gap:6px}strong{font:500 clamp(21px,11vw,39px) system-ui;font-variant-numeric:tabular-nums}button{background:#355943;color:white;border:0;padding:9px 14px;border-radius:22px;font:inherit;cursor:pointer}
+@media(max-width:760px){
+ body{justify-content:center}
+ main{margin:14px auto;padding:22px;width:min(430px,94vw)}
+ header{margin-bottom:16px}
+}
+@media(max-width:400px){
+ main{padding:16px}
+ header h1{font-size:18px}
+ nav button{padding:7px 6px}
+ .row button{padding-inline:8px}
+ #go{min-width:38%}
+ footer{font-size:12px}
+ output{font-size:52px}
+}
+@media(forced-colors:active){button{border:1px solid ButtonText}}
+</style><p id="topic"></p><section><strong id="time"></strong><button id="action"></button></section>`;
+   w.document.getElementById('action').onclick=()=>$('go').click();
+   w.addEventListener('pagehide',()=>{if(mini===w){mini=null;text('mini','小窗')}});
+   text('mini','收起');render()
+ }catch{ text('warning','当前无法打开小窗，可将自习室移到副屏。') }
+};
+let wake;
+function schedule(now,left){
+ clearTimeout(wake);
+ const midnight=new Date(now);midnight.setHours(24,0,0,20);
+ let delay=midnight.getTime()-now;
+ if(s.end){
+   const tick=s.quiet?left:((left-1)%1000)+1;
+   delay=Math.min(delay,tick+12);
+ }
+ wake=setTimeout(render,Math.max(20,delay));
+}
+function render(){
+ const now=Date.now();
+ if(s.end && now>=s.end){
+   const expected=s.end;read();
+   if(s.end!==expected)return render();
+   if(s.minutes!==5){let d=day(s.end);s.count=(s.date===d?s.count:0)+s.minutes;s.date=d}
+   s.left=0;s.end=0;save();if(s.sound&&now-expected<10000)chime()
+ }
+ const rest=s.minutes===5,total=s.minutes*60000,left=s.end?s.end-now:s.left,done=left===0,paused=!s.end&&!done&&left<total;
+ const secs=Math.ceil(left/1000),time=[Math.floor(secs/60),secs%60].map(x=>String(x).padStart(2,'0')).join(':');
+ const shown=done?'已完成':s.quiet&&s.end?(rest?'休息中':'专注中'):time;
+ text('clock',shown);if(document.title!==shown+' · 湖畔自习室')document.title=shown+' · 湖畔自习室';
+ text('today','今日专注 '+(day(now)===s.date?s.count:0)+' 分钟');
+ if(!s.quiet||!s.end)$('fill').style.width=(100*(1-left/total))+'%';
+ text('go',done?(rest?'继续学习':'休息 5 分钟'):s.end?'暂停':paused?'继续':rest?'开始休息':'开始专注');
+ text('msg',done?(rest?'休息结束，回到刚才的目标。':'完成一轮。合上资料，试着回忆三个要点。'):paused?'已暂停，进度已保留。':s.end?(rest?'起身活动一下，看看远处。':'有别的想法，先记在下方。'):'按 Win + N 可另行开启系统专注，暂时免打扰。');
+ $('nextBox').hidden=!(paused||done||rest||s.next.trim()&&!s.end||document.activeElement===$('next'));
+ $('fill').parentElement.style.visibility=s.quiet&&s.end?'hidden':'visible';
+ updateMini(shown,rest);
+ text('quiet',s.quiet?'显示倒计时':'隐藏倒计时');
+ schedule(now,left);
+ for(const b of modes)b.setAttribute('aria-pressed',String(+b.dataset.min===s.minutes))
+}
+function reset(m){s.minutes=m;if(m!==5)s.last=m;s.end=0;s.left=m*60000}
+function choose(m){
+ render();if((s.end||s.left>0&&s.left<s.minutes*60000)&&!confirm('将清除本轮计时，目标和随手记会保留。继续吗？'))return;
+ reset(m);save();render()
+}
+for(const b of modes)b.onclick=()=>{if(+b.dataset.min!==s.minutes||(!s.left&&!s.end))choose(+b.dataset.min)};
+$('reset').onclick=()=>choose(s.minutes);
+$('go').onclick=()=>{
+ if(s.sound)enableAudio();
+ if(s.end){const left=s.end-Date.now();if(left<=0){render();return}s.left=left;s.end=0}
+ else{if(!s.left)reset(s.minutes===5?s.last:5);s.end=Date.now()+s.left}
+ save();render()
+};
+for(const id of ['goal','memo','next'])$(id).oninput=()=>{s[id]=$(id).value;save();if(id==='goal'&&mini&&!mini.closed)render()};
+$('goal').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&!s.end&&s.left){$('go').click();$('goal').blur()}};
+$('sound').onchange=()=>{s.sound=$('sound').checked;if(s.sound)enableAudio();save()};
+$('quiet').onclick=()=>{s.quiet=!s.quiet;save();render()};
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+document.onfullscreenchange=()=>text('full',document.fullscreenElement?'退出全屏':'全屏');
+window.addEventListener('storage',e=>{if(e.key===key)sync()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});
+$('next').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)$('next').blur()};
+window.addEventListener('pageshow',sync);
+window.addEventListener('focus',sync);
+sync();
+</script></html>

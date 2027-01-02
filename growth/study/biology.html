@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>从精子到下一代 · 生殖科学自学课</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:960px;padding:24px;background:#f6f5ef;color:#173638;font:17px/1.85 "Microsoft YaHei",sans-serif}header{background:#103f41;color:white;padding:32px;border-radius:18px}small,header b{color:#a9e6d6}h1,h2{line-height:1.35}h1{font-size:clamp(28px,5vw,46px);margin:16px 0}nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}button,input{font:inherit;color:inherit;padding:6px 13px;border-radius:8px;border:1px solid #92b4ad;background:white}button{cursor:pointer}button:hover,.sel{background:#136862;color:white}article,details{padding:24px;background:white;border-radius:14px;margin:16px 0}article b,a{color:#08665d}aside{padding:16px;background:#e7f4ef;border-left:4px solid #158578}summary{cursor:pointer;font-weight:bold}input{width:110px}label{display:inline-block;margin:5px}#quiz button{display:block;text-align:left;margin:8px 0;width:100%}progress{accent-color:#58c9aa;width:100%}td{border-bottom:1px solid #ddd;padding:6px}table{width:100%;border-collapse:collapse}footer{font-size:14px} @media(max-width:560px){body{padding:10px;font-size:16px}article,header,details{padding:16px}}
+</style>
+<header><small>生殖科学　/　零基础自学　·　4 周 12 课</small><h1>从精子到下一代</h1>精子如何产生和受精？一张精液报告能告诉我们多少关于孩子的事？<p><b id="status"></b><progress max="12" id="bar"></progress></p></header>
+<p>每周 3 课，每课约 20 分钟。先读讲解，再合上页面口头复述，完成练习，最后查阅原文。答对后记录进度，浏览器允许时保存在本机。请勿输入个人身份信息。</p>
+<nav id="nav"></nav><article id="lesson"></article>
+<details><summary>随堂实验室　/　精液报告计算器</summary>
+<p>用虚构数据试一试。只改变体积，观察两个总数有哪些变化。计算在本页完成，不保存输入。</p>
+<label>体积 mL <input type="number" min="0" step="any" value="3" id="v"></label>
+<label>浓度 百万/mL <input type="number" min="0" step="any" value="14" id="c"></label>
+<label>前向运动 % <input type="number" min="0" max="100" step="any" value="35" id="p"></label>
+<aside id="res"></aside><p>前向运动精子总数只计算向前游动的部分。它与包含非前向运动的总活动精子数不同。这里不估算怀孕率。</p></details>
+<details><summary>参考卡　/　精液常规七项指标</summary><table>
+<tr><th>指标</th><th>参考下限</th></tr>
+<tr><td>精液量</td><td>1.4 mL</td></tr><tr><td>精子浓度</td><td>1600 万/mL</td></tr><tr><td>每次射精总数</td><td>3900 万</td></tr><tr><td>总运动率</td><td>42%</td></tr><tr><td>前向运动率</td><td>30%</td></tr><tr><td>存活率</td><td>54%</td></tr><tr><td>正常形态率（严格标准）</td><td>4%</td></tr></table>
+<p>依据 WHO 第六版及欧洲泌尿外科学会指南。每项下限来自伴侣在 12 个月内自然受孕的男性参考人群的第 5 百分位。各项分别统计，不能把浓度下限乘体积下限来推算总数下限。</p></details>
+<details><summary>结课作业　/　给准备生育的朋友写一封回信</summary>
+<p>朋友说：“我上个月高烧，这次正常形态率只有 3%，正在健身，想打睾酮再吃抗氧化剂。我们试了 7 个月，伴侣 36 岁。我担心孩子以后学习困难。”</p>
+<p>用 200 字回复。写出一项需要核实的信息、一个不能下的结论、两项行动和理由。</p>
+<details><summary>对照答案，每点 2 分</summary>① 核实采样是否完整、禁欲时间及近期疾病。② 3% 低于参考下限，不能由此推断孩子认知或畸形风险。③ 不自行使用睾酮，它会抑制生精。④ 补充剂对活产的获益不确定。⑤ 伴侣已满 35 岁且规律未避孕超过半年，双方现在就可以一起评估，带上报告并讨论复查，无需先等三个月。</details></details>
+<footer>健康教育用途。身体状况、用药和复查安排请与医生讨论。各课的参考资料需联网打开，正文与练习可离线使用。</footer>
+<script>
+const refs=[
+['生精过程与激素调节','https://www.ncbi.nlm.nih.gov/sites/books/NBK29/?report=printable'],
+['受精机制综述','https://pmc.ncbi.nlm.nih.gov/articles/PMC2846064/'],
+['WHO 精液实验室手册','https://www.who.int/publications/i/item/9789240030787/'],
+['EAU 男性不育指南','https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-infertility'],
+['MedlinePlus 精液检查','https://www.medlineplus.gov/lab-tests/semen-analysis/'],
+['ASRM 自然受孕建议','https://integration.asrm.org/practice-guidance/practice-committee-documents/optimizing-natural-fertility-a-committee-opinion-2021/'],
+['遗传、环境与智力','https://medlineplus.gov/genetics/understanding/traits/intelligence/'],
+['五国儿童随访研究','https://pubmed.ncbi.nlm.nih.gov/16459349/'],
+['ASRM 父母年龄与生育','https://www.asrm.org/practice-guidance/ethics-opinions/assisted-reproduction-with-advancing-paternal-and-maternal-age-an-ethics-committee-opinion-2025/'],
+['父亲暴露与子代表观遗传系统综述','https://pubmed.ncbi.nlm.nih.gov/41369261/'],
+['ASRM 不孕评估时机','https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026']];
+const lessons=[
+['精子从哪里来','睾丸内有许多弯曲的生精小管。青春期后，精原细胞一部分自我更新，一部分开始分化，形成精母细胞。经过两次减数分裂，一个初级精母细胞通常产生四个精子细胞。每个通常带有 23 条染色体。','精子细胞还得重新塑形，细胞核压缩，头部形成顶体，尾部逐渐长出。睾丸内的过程约需 74 天，之后还要经过附睾成熟。不同批次同时发育，所以每天都有新精子产生。','画出从精原细胞到附睾的路径，标明染色体数何时减半。','昨天射精后，今天的精子从哪里来？','昨天才从头生成|先前已在不同批次发育和储存',1,'生精持续进行，一次射精不会让所有批次归零。',[0]],
+['谁在调节精子生产','下丘脑脉冲式释放 GnRH，促使垂体分泌 LH 和 FSH。LH 刺激睾丸间质细胞制造睾酮，FSH 和睾丸内的高浓度睾酮共同作用于支持细胞，维持生精环境。','外源睾酮会通过负反馈降低 LH 和 FSH。即使血液里的睾酮升高，睾丸内部的睾酮也可能下降，生精可明显减少甚至停止。性欲、勃起和生育力要分别评估。','画出反馈箭头，解释健身用合成代谢类固醇为何可能影响生育。','血睾酮升高，精子一定变多吗？','不一定，要看激素来源与反馈|一定会',0,'计划生育时，应让医生了解所有激素用药，不自行开始或停用处方药。',[0,3]],
+['精子怎样完成受精','附睾帮助精子逐步获得运动能力。射精时，精子经输精管排出，与精囊、前列腺等的分泌物混合成精液。头部携带核 DNA，顶体参与穿过卵子外层，中段富含线粒体，鞭毛摆动推动前进。','自然受孕时，精子经过宫颈、子宫进入输卵管，途中发生称为“获能”的膜和信号变化。顶体反应、穿越透明带、精卵膜融合是不同步骤。融合后卵子内出现钙信号，卵子被激活，并启动限制多精受精的机制。','用自己的话区分附睾成熟、获能和受精。','游得最快的精子一定能受精吗？','一定|还取决于时机、获能和精卵相互作用',1,'运动只是其中一个条件，生殖道的运输和卵子的状态也参与其中。',[0,1]],
+['怎样读懂精液报告','先展开下方参考卡。体积描述液体多少，浓度描述每毫升有多少精子，总数等于体积乘浓度。总运动率包括向前游和仅原地活动的精子。活着的精子也可能不动。','严格形态标准关注头、中段和尾部的外观。正常形态率 4% 表示每 100 个中约 4 个满足全部外观标准。它无法告诉你其余精子的 DNA 是否异常，也不能用来计算出生缺陷概率。','打开计算器，用 3 mL、浓度 14 百万/mL、前向运动率 35% 验算。','这份样本的总数是多少？','4200 万|1470 万',0,'总数为 4200 万，前向运动的约 1470 万。浓度低于参考下限，总数却高于参考下限。',[2,3,4]],
+['为什么两次结果不同','参考下限描述人群分布。即使在已经使伴侣受孕的参考人群中，也约有 5% 的男性在某一项低于这一数值。不能倒推出某个人只有 5% 的受孕机会。','禁欲时间、漏收部分样本、送检延迟、近期发热都可能影响结果。检查通常要求禁欲 2～7 天，具体遵循实验室要求。第一次异常一般需要复查，医生会结合异常程度和近期病史安排时间。','假设第一次漏收了开头一部分，第二次完整收集。列出比较这两次结果的局限。','第一次结果异常就能诊断永久不育吗？','可以|需要结合复查、病史和双方情况',1,'明显异常或无精子应及时就医，不必自行等待一个完整生精周期。',[2,3,4]],
+['DNA 碎片、突变与染色体','DNA 碎片指 DNA 链出现断裂。序列变异指遗传文字发生变化。染色体数目异常则涉及整条染色体的增减。这三个问题需要不同的检测，常规显微镜形态不能替代它们。','较高的精子 DNA 碎片水平与某些不良生殖结局相关，包括妊娠丢失。不同检测方法的数值不宜直接比较。反复妊娠丢失、不明原因不育或辅助生殖反复失败时，可和专科医生讨论是否检查。','为三个概念各写一句定义，想想它们能否从一张精液常规报告上读出。','碎片率 20% 能换算成孩子患病概率 20% 吗？','不能|可以',0,'样本检测值和孩子的临床结局属于不同层面。',[3]],
+['哪些因素值得优先处理','先排查可能有明确原因的情况，例如隐睾史、精索静脉曲张、生殖道感染、输精管道梗阻、内分泌异常、遗传因素、化疗放疗史。精液中没有精子可能源于生产障碍，也可能源于运输障碍。','吸烟、肥胖、缺少运动和大量饮酒与较差的精液指标有关。长期高温及职业接触某些有害物质也值得询问。优先戒烟、避免大量饮酒、规律运动、合理管理体重，工作中做好防护。','列出自己可改变的一项习惯，以及需要和医生核对的一项用药或病史。','某人精子少，能直接归因于熬夜吗？','可以|不能，需要考虑其他病因',1,'生活习惯只解释部分差异，不能凭一项习惯判断病因。',[3]],
+['禁欲、频率和补充剂','检查前统一禁欲时间是为了便于比较。自然备孕时，易孕期通常指排卵日前 5 天和排卵日。双方愿意的情况下，这段时间每 1～2 天同房一次是常见建议，无需刻意攒精。','单次射精数量可能随间隔变化，频繁射精一般不会耗尽长期生精能力。补充剂研究要看最终有没有提高活产率。抗氧化剂改善某个化验值，也无法单凭这一点证明会增加活产。','给“服用后精子活力提升 30%”的广告写三个问题，例如有没有对照组、基线是多少、是否报告活产。','实验室要求禁欲几天，是否说明备孕也应照做？','不说明，两者目的不同|说明禁欲越久越好',0,'自然受孕还要考虑是否覆盖易孕期。',[3,5]],
+['父亲年龄与遗传风险','精子和卵子通常各提供 23 条染色体。减数分裂中的重组和染色体分配使不同精子的遗传组合不同。父亲年龄增加时，精子传递给子代的新发序列变异平均增多，其中很多对健康没有明显影响。','部分研究发现父亲年龄较高与子代某些神经发育状况的发生概率升高有关。年龄效应通常逐渐变化，不能只凭父亲年龄预测某个孩子。解读时要看基础概率、父母双方年龄和家族史。','虚构例子，某结局从千分之二升到千分之三。分别计算相对增加和绝对增加。','这个虚构例子的绝对增幅？','50 个百分点|0.1 个百分点',1,'相对增加 50%，绝对增加千分之一。这里的数字只用于练习，并非某疾病的真实风险。',[8,3]],
+['精子质量能预测大脑发育吗','先定义问题。受精、妊娠、活产、儿童语言能力、认知测验和神经发育诊断是不同结局。认知与许多基因、孕期环境、健康、营养、照护和教育等有关。常规精液指标没有经过验证的公式可以预测孩子的智商。','一项欧洲五国研究比较了 492 名通过卵胞质内单精子注射和 265 名通过常规体外受精出生的单胎儿童。5 岁时，研究未发现父亲精子浓度与较差认知发育有关的证据。研究限定了受孕方式、胎龄和随访年龄，未覆盖全部人群或所有发育结局。','打开研究摘要，圈出研究对象、测量的父亲指标、孩子年龄和研究结局。','这项研究最支持哪句话？','在这个样本中未发现相应关联|所有精子遗传异常都与孩子无关',0,'浓度是一个样本统计量，特定致病变异需要另行评估。',[6,7]],
+['父亲的经历会写进精子吗','表观遗传研究关注 DNA 序列之外的调控，例如 DNA 甲基化。科学家也在研究精子携带的小 RNA。受精后会发生广泛的表观遗传重编程，精子中的差异未必会保留到孩子的脑组织。','看到“父亲压力会遗传”的报道时，逐步追问。研究对象是小鼠还是人？测的是精子、脐血还是儿童行为？有没有考虑共同遗传背景、家庭环境和孕期暴露？每一步都需要单独的证据。','把“父亲运动→精子分子变化→胚胎发育变化→孩子学习能力提升”拆成三条待验证的因果关系。','只发现精子分子变化，能证明孩子更聪明吗？','可以|没有测量后续结局，证据不足',1,'机制提供了可研究的假说，跨物种和跨组织推论还需要人群验证。',[9,6]],
+['制定备孕与就医计划','如果只是学习，无需为课程安排检测。有生育计划时可整理病史、发热时间、药物和职业暴露。若有已知遗传病家族史、严重少精或无精，可咨询生殖男科是否需要遗传咨询。','规律未避孕性生活仍未孕，女方未满 35 岁通常满 12 个月评估，35 岁及以上通常满 6 个月评估，超过 40 岁可更早。已知生育风险、月经明显异常、反复妊娠丢失或明显精液异常时尽早就诊。双方同步评估。','完成下方结课作业。两周后不看笔记，重新解释精液指标与子代发育的关系。','伴侣 36 岁，已规律试孕 7 个月，下一步？','双方一起评估|先自行补充营养品一年',0,'评估可以与改善生活方式同时进行。',[10,3]]
+];
+const el=id=>document.getElementById(id);let done=[];
+try{done=JSON.parse(localStorage.getItem('spermStudy12v1')||'[]')}catch{}
+function show(i){
+const [title,a,b,c,q,opts,key,why,links]=lessons[i];
+el('nav').innerHTML=lessons.map((l,j)=>'<button title="'+l[0]+'" class="'+(i===j?'sel':'')+'" onclick="show('+j+')">'+(done.includes(j)?'✓ ':'')+(j+1)+'</button>').join('');
+el('bar').value=done.length;el('status').textContent='已答对 '+done.length+' / 12 课';
+el('lesson').innerHTML='<b>第 '+(1+Math.floor(i/3))+' 周　·　第 '+(i+1)+' 课</b><h2>'+title+'</h2><p>'+a+'</p><p>'+b+'</p><aside><b>动手练习　</b>'+c+'</aside><h3>'+q+'</h3><div id="quiz"></div><p aria-live="polite" id="feedback"></p><p>延伸阅读　'+links.map(k=>'<a target="_blank" rel="noopener" href="'+refs[k][1]+'">'+refs[k][0]+'</a>').join('　')+'</p><button id="next">'+(i===11?'回到第一课':'下一课 →')+'</button>';
+opts.split('|').forEach((o,j)=>{let btn=document.createElement('button');btn.textContent=o;btn.onclick=()=>{if(j===key&&!done.includes(i)){done.push(i);try{localStorage.setItem('spermStudy12v1',JSON.stringify(done))}catch{}show(i)}el('feedback').textContent=(key===j?'答对了。':'再想想。')+why};el('quiz').append(btn)});
+el('next').onclick=()=>{show((i+1)%12);el('nav').scrollIntoView()}}
+function calc(){let inputs=['v','c','p'].map(el);let [v,c,p]=inputs.map(x=>x.valueAsNumber);el('res').textContent=inputs.every(x=>x.validity.valid&&Number.isFinite(x.valueAsNumber))?'总数约 '+ +(v*c*100).toFixed(2)+' 万，前向运动精子约 '+ +(v*c*p).toFixed(2)+' 万。':'请填写非负数，百分比不超过 100。'}
+document.querySelectorAll('input').forEach(x=>x.oninput=calc);calc();show(0)
+</script></html>
+
