@@ -13,7 +13,7 @@
         "link": "https://www.nature.com/articles/s41586-026-11569-2",
         "pubDate": "2026-12-23",
         "description": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
-        "title_cn": "通过碱性苯酚盐稳定有机光伏器件的低逸出功"
+        "title_cn": "通过碱性酚氧化物稳定有机光伏器件的低功函数"
       },
       {
         "title": "Defective human somitogenesis in the absence of HOX genes",
@@ -27,7 +27,7 @@
         "link": "https://www.nature.com/articles/d41586-026-03609-8",
         "pubDate": "2026-12-23",
         "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 ",
-        "title_cn": "中国南方发现的古老牙齿来自一个未知的古人类谱系"
+        "title_cn": "中国南方出土的古老牙齿来自一个未知的古人类谱系"
       },
       {
         "title": "Robotic telesurgery brings surgical expertise across continents",
@@ -48,7 +48,7 @@
         "link": "https://www.nature.com/articles/d41586-026-04180-y",
         "pubDate": "2026-12-23",
         "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
-        "title_cn": "气候变化导致夜间形成更多云层，加剧全球变暖"
+        "title_cn": "气候变化导致夜间形成更多云层，从而加剧全球变暖"
       },
       {
         "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
@@ -59,64 +59,78 @@
       }
     ],
     "source": "Nature",
-    "updated": "2027-01-01 15:47 UTC"
+    "updated": "2027-01-02 02:41 UTC"
   },
   "tech_cn": {
     "items": [
       {
-        "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
-        "link": "https://www.ithome.com/1/050/843.htm",
-        "pubDate": "Fri, 01 Jan 2027 15:34:59 GMT",
-        "description": "IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。 据其微博内容，他认为 L3 标准让智驾能力的评价 不再只依赖企业自己的讲述 、一段视频或某个特定场景下的展示，而是回到统一、严格、可验证的安全标尺之下。 曾清林称，他此前已把 L3 相关标准打印出来研读多遍，感受是该标准对自动驾驶技术水平和企业体系能力提出很高要求，考核的不再是某一项功能，而是研发、验证、运行与安全保障的一整套能力。 他提到，目前行业智驾水平良莠不"
+        "title": "比亚迪乘用车 2026 年销量明细曝光：王朝元系列近 80 万辆，方程豹钛 7 超 29 万辆",
+        "link": "https://www.ithome.com/1/050/879.htm",
+        "pubDate": "Sat, 02 Jan 2027 02:29:03 GMT",
+        "description": "IT之家 1 月 2 日消息，博主 @小迪快报 今日曝光了比亚迪乘用车 2026 年 12 月暨 2026 全年的销量明细，2026 年 12 月乘用车总销 477,129 辆，2026 全年乘用车累销 4,531,885 辆。 IT之家附具体车型销量如下： 王朝 12 月总销 187,840 辆 ，全年累计 1,827,936 辆 夏 ：12 月 1,136 辆，全年累计 15,456 辆 秦 ：12 月 18,752 辆，全年累计 272,778 辆 汉 ：12 月 5,007 辆，全年累计 61,808 辆 唐 ：12 月 23,242 辆，全年累计 147,768 辆 宋 ：12 月 "
       },
       {
-        "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
-        "link": "https://www.ithome.com/1/050/841.htm",
-        "pubDate": "Fri, 01 Jan 2027 15:16:02 GMT",
-        "description": "IT之家 1 月 1 日消息，自从苹果 2020 年开始逐渐用 Apple Silicon 替代英特尔 CPU 后，苹果就为 macOS 移除了其原生外接显卡的能力（最新 macOS 27 不再支持任何英特尔机型）。现在，有开发者借助第三方显卡驱动，成功让搭载 Apple Silicon 芯片的 Mac 实现外接显卡（eGPU）支持。 当地时间 2026 年 12 月 31 日，美国开发者 Jeff Geerling 在个人博客发布了其 Windfall 项目，并展示了外置显卡在 Mac 上的实际运行效果。 与此前只能用于部分 AI 计算任务的方案不同，该项目还支持通过外置显卡渲染 macOS"
+        "title": "九州风神 CG570 4F 海景房机箱上架：预装 4 把 ARGB 风扇、兼容 360mm 水冷，459 元",
+        "link": "https://www.ithome.com/1/050/878.htm",
+        "pubDate": "Sat, 02 Jan 2027 02:17:20 GMT",
+        "description": "IT之家 1 月 2 日消息，九州风神现已在京东上架 CG570 4F 中塔海景房机箱，该产品采用电源侧置设计，使用立体风道，预装 4 把 ARGB 风扇， 定价为 459 元 。 京东 九州风神 CG570 4F 星空全景风道机箱 459 元 直达链接 该机箱尺寸为 430×235×409mm，采用前侧与左侧双面无立柱钢化玻璃结构，侧板支持免工具快拆，便于展示内部硬件并进行装机维护。前面板配备点阵风格的星光闪烁灯板与品牌标识，内置 Addressable RGB LED 照明系统，既可通过主板软件同步调控，也能利用机身底部的实体灯光控制键切换灯效。I/O 面板设置于机箱底部边缘，集成了 2 "
       },
       {
-        "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
-        "link": "https://www.ithome.com/1/050/840.htm",
-        "pubDate": "Fri, 01 Jan 2027 15:15:51 GMT",
-        "description": "IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。 据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。他估算，能够处理入侵事件的专家每周工作达 80 小时。 据 2026 年 12 月发布的 ISC2 劳动力研究，对全球 1.7 万余名网络安全从业者的调查显示， 近三分之二（63%） 称所在组织缺少预防和排查安全问题所需的人手，77% 处于中度到高度工作"
+        "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+        "link": "https://www.ithome.com/1/050/877.htm",
+        "pubDate": "Sat, 02 Jan 2027 02:13:38 GMT",
+        "description": "IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。 此外，这款产品采用 纯平背板，镜头无突起 ，官方宣称“不只拍照，更是 AI 视觉入口”。 据介绍，魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。 博主 @数码闲聊站 此前（2026 年 12 月 30 日）爆料称，该机采用聚碳酸酯机身，重量 99g，屏幕为 4 英寸 1200*1080p 120Hz OLED，工程版是紫光"
       },
       {
-        "title": "米其林承认遭遇网络安全事件：已着手隔离受影响系统，争取尽快恢复正常运营",
-        "link": "https://www.ithome.com/1/050/839.htm",
-        "pubDate": "Fri, 01 Jan 2027 14:52:17 GMT",
-        "description": "IT之家 1 月 1 日消息，法国轮胎制造商米其林集团于当地时间 1 月 1 日发布公告，宣布公司目前正遭遇网络安全事件，部分信息系统已受到影响。 米其林表示，在检测到该事件后，集团立即调动相关团队，隔离受影响的系统并采取必要的防护措施。 米其林警告，这些防护措施可能导致部分运行环境和应用程序出现中断，进而影响公司提供的服务。目前，相关团队正全力减少事件对客户造成的影响，并争取尽快逐步恢复正常运营。 米其林强调，保障信息系统安全、保护数据，以及为客户、合作伙伴和员工提供支持，是公司的首要任务。 截至IT之家发稿，米其林暂未披露网络安全事件的具体原因，也未说明是否涉及数据泄露及预计恢复时间。"
+        "title": "酷态科 CP25 电能块（单 C 线）发售：55W 功率，2C+1A 设计，20000mAh 售 179 元",
+        "link": "https://www.ithome.com/1/050/876.htm",
+        "pubDate": "Sat, 02 Jan 2027 02:05:41 GMT",
+        "description": "IT之家 1 月 2 日消息，酷态科旗下 CP25 电能块（单 C 线）岩灰配色现已在京东发售，该产品内置 20000mAh 电芯，提供 55W 功率，采用 2C+1A 设计，定价为 179 元，月白配色后续发售。 京东 酷态科 CP25 电能块（单 C 线） 179 元 直达链接 该产品延续酷态科家族式外观，整体造型圆润，尺寸为 125x72x31.9mm，重量 369g，正面配备数显屏，顶部配备了一根 13 厘米长度 USB-C 55W 自带线、USB-C 55W 接口、USB-A 33W 接口。 IT之家附产品参数："
       },
       {
-        "title": "2027 年我国首台开工核电机组：三门核电 6 号机组浇筑核岛第一罐混凝土，采用华龙一号",
-        "link": "https://www.ithome.com/1/050/838.htm",
-        "pubDate": "Fri, 01 Jan 2027 14:48:33 GMT",
-        "description": "IT之家 1 月 1 日消息，中核集团今日宣布，三门核电 6 号机组浇筑核岛第一罐混凝土（FCD），标志着三门核电三期工程建设全面铺开。 该机组由中国核电投资控股，采用我国完全自主知识产权的三代核电“华龙一号”技术。据中核集团介绍， 6 号机组是 2027 年我国首台开工建设的核电机组 。 中核集团称，“华龙一号”是该集团落实国家“双碳”战略的重要成果，已成为当前世界核电市场上具有竞争力的三代核电机型之一。 据中核集团公布的数据，“华龙一号”每台机组年发电量超过 100 亿度 ，可满足中等发达国家 100 万人口的年度生产和生活用电需求。 IT之家查询获悉，三门核电基地规划建设 6 台百万千瓦"
+        "title": "网购“低价折扣票”竟成电诈犯罪工具人，央视披露火车票洗钱大案、涉案金额达 4.5 亿元",
+        "link": "https://www.ithome.com/1/050/874.htm",
+        "pubDate": "Sat, 02 Jan 2027 01:58:05 GMT",
+        "description": "IT之家 1 月 2 日消息，据央视社会与法昨日（1 日）报道，网上二手平台出现不少“低价折扣火车票”，比官方票价便宜几百上千元，不少网友心动下单，以为捡了实惠，实则已经掉进犯罪圈套。 湖南衡阳郭女士的 12306 账号突然无法登录，触发风控、出现异地异常登录，账号里还有陌生人购票记录。 IT之家从报道获悉，警方顺线深挖发现， 二手平台所谓“内部折扣火车票”，实为电诈洗钱新通道 。 购票者交出 12306 账号密码，非法平台接收订单，电信诈骗赃款用来全额支付车票，借助虚拟货币结算、境外加密软件联络，将赃款转化为出行消费完成洗白。 2025 年 9 月 24 日，在公安部铁路公安局统一指挥下，全"
       },
       {
-        "title": "抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中",
-        "link": "https://www.ithome.com/1/050/837.htm",
-        "pubDate": "Fri, 01 Jan 2027 14:46:09 GMT",
-        "description": "IT之家 1 月 1 日消息，距离正式发售还有半个月，如龙工作室新作《异于天堂》（STRANGER THAN HEAVEN）实体版已出现偷跑案例，有玩家称自己已经拿到游戏光盘并开始游玩。 居住在法国北部的玩家 CaptainCookWW 于 2026 年 12 月 31 日在 X 上发帖称，他已经提前拿到了《异于天堂》的 PS5 实体版，并成功玩上了游戏。 在此次偷跑消息传出之前，德国零售店就已被曝提前将这款游戏摆上货架。 据 TheGamer 此前报道，德国网友 ruoraen 发现，当地一家 Müller 零售店的货架上已摆放着内含游戏光盘的完整实体版，顾客可以直接拿取。不过，有网友表示，"
+        "title": "Steam 喜加一：策略游戏《犯罪现场清洁工：序章》下架前免费领",
+        "link": "https://www.ithome.com/1/050/873.htm",
+        "pubDate": "Sat, 02 Jan 2027 01:56:45 GMT",
+        "description": "IT之家 1 月 2 日消息，波兰游戏开发商 President Studio 宣布，旗下游戏《犯罪现场清洁工：序章》（Crime Scene Cleaner：Prologue）即将从 Steam 商店下架，IT之家附游戏商品页（ https://store.steampowered.com/app/2540100/Crime_Scene_Cleaner_Prologue/ ）。 官方解释称，正式版《犯罪现场清洁工》在经过多次更新，不断优化玩法并加入新内容后，序章版本已经无法完整展现游戏目前的实际体验， 因此决定停止向新玩家提供下载，不过目前官方尚未公布序章的具体下架日期 。 官方表示，已经将"
       },
       {
-        "title": "全国统一军人家属证今日启用：电子证件形式制发，线上即可申领",
-        "link": "https://www.ithome.com/1/050/836.htm",
-        "pubDate": "Fri, 01 Jan 2027 14:30:13 GMT",
-        "description": "IT之家 1 月 1 日消息，据央视新闻 1 月 1 日报道，退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》。《通知》确定，自 2027 年 1 月 1 日起， 正式启用军人家属证 。 据官方介绍，军人家属证以 电子证件 形式制发，是证明军人家属身份的有效凭证。符合条件的军人家属可根据需要自愿申领，并持证依法享受国家、军队和社会提供的各类优待保障。 申领范围按《中华人民共和国军人地位和权益保障法》界定。解放军和武警部队现役军官（含警官）、军士（含警士）、义务兵、军队院校生长军官学员、军士学员，以及改革期间现役干部转改文职人员的家"
+        "title": "2012 年开发至今：《上古卷轴 5》Skyblivion 大型游戏模组 3 月 20 日正式发布，用五代引擎重制四代体验",
+        "link": "https://www.ithome.com/1/050/872.htm",
+        "pubDate": "Sat, 02 Jan 2027 01:51:58 GMT",
+        "description": "IT之家 1 月 2 日消息，历经十余年开发的知名《上古卷轴 5》大型模组项目 Skyblivion 终于确定将于 2027 年 3 月 20 日发布，官方同步公布了一段长达 30 分钟的全新介绍视频，详细展示项目进展、重制后的游戏世界以及任务系统等内容。 IT之家获悉，Skyblivion 是一款针对《上古卷轴 5：天际》（The Elder Scrolls V: Skyrim）开发的模组，目标是利用《天际》的游戏引擎和技术框架，完整重制《上古卷轴 4：湮没》（The Elder Scrolls IV: Oblivion）。该项目由 TESRenewal 团队负责，自 2012 年起便持续开"
       },
       {
-        "title": "2026 年汽车销量 / 交付榜出炉：比亚迪 460 万辆再夺冠，零跑狂飙增长 68% 新势力一哥",
-        "link": "https://www.ithome.com/1/050/835.htm",
-        "pubDate": "Fri, 01 Jan 2027 14:28:54 GMT",
-        "description": "IT之家 1 月 1 日消息，2027 年第一天，一大批汽车厂商 / 品牌已经公布了 2026 全年汽车销量 / 交付数据，IT之家为大家汇总榜单如下（截至发稿，官方未公布全年数据的不计入统计）： 从目前数据来看， 比亚迪再次夺冠，成为 2026 年全年国产车企销量冠军 ，2026 年全球总销量达 460 万辆，海外保持高速增长。 零跑汽车成为 2026 年国产造车新势力销冠 ，2026 年全球交付突破 100 万辆，同比增长超 68%。 此外， 上汽乘用车、极氪、极狐汽车 在 2026 年都有亮眼的销量同比增长数据。 IT之家附各品牌官方披露的文字版信息如下： 比亚迪 ：2026 年全年销售"
+        "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
+        "link": "https://www.ithome.com/1/050/871.htm",
+        "pubDate": "Sat, 02 Jan 2027 01:50:44 GMT",
+        "description": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，英国《卫报》整理了一份术语表，收录了势力日益壮大的 AI 寡头们向公众灌输的“行话”，详细解释了 AI 时代流行的 40 个英语词汇的背后含义。 IT之家汇总如下： 智能体（Agent，名词）／具备智能体能力的（Agentic，形容词） 一种只需很少人工干预就能完成各种任务和工作流程的 AI 软件，比如发邮件、做表格、写代码（另见“氛围编程”）。基本上，凡是你嫌无聊、嫌麻烦、不愿亲自干的活儿，AI 智能体往往都能替你干。 普通人最常用的 AI 产品（另见“大语言模型”）也越来越像智能体，除了根据提示生成文字，还能自己做计划，一步步付诸行动"
       }
     ],
     "source": "IT之家",
-    "updated": "2027-01-01 15:47 UTC"
+    "updated": "2027-01-02 02:41 UTC"
   },
   "energy_intl": {
     "items": [
+      {
+        "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+        "link": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+        "pubDate": "Fri, 01 Jan 2027 21:30:18 +0000",
+        "description": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&#38;P Global Energy, Kehua Tech ranks No. 1 in global PCS (&#62;750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in utility-scale energy storage, backed",
+        "title_cn": "科华数据在全球PCS（>750 kW）出货量中位居中国品牌第一，巩固了其在公用事业级储能领域的实力"
+      },
+      {
+        "title": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
+        "link": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl/",
+        "pubDate": "Fri, 01 Jan 2027 17:38:24 +0000",
+        "description": "The US Army is taking another step on its journey into all-electric solar powered un-crewed aircraft, with the Air Force, Navy, and Marine Corps also on board with zero emission flight. The post US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft appeared first on CleanTechnica .",
+        "title_cn": "美国国防部押注于全太阳能动力无人驾驶电动飞机"
+      },
       {
         "title": "China Pushes Local Car Sales with Revival of EV Purchase Rebates",
         "link": "https://cleantechnica.com/2027/01/01/china-pushes-local-car-sales-with-revival-of-ev-purchase-rebates/",
@@ -129,21 +143,21 @@
         "link": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/",
         "pubDate": "Fri, 01 Jan 2027 02:33:52 +0000",
         "description": "BEVs remain in high demand in Europe, with pure electrics reaching a record 34% share last month thanks to 395,000 fully electric passenger cars being registered in Europe. That is a 50%(!) increase year over year (YoY). This meant that pure electrics surpassed plugless hybrids (34% share vs 32% sha",
-        "title_cn": "特斯拉和比亚迪在欧洲市场 34% 的纯电动汽车份额中表现出色——11 月电动汽车销量最新情况"
+        "title_cn": "特斯拉和比亚迪在欧洲市场 34% 的 BEV 份额中表现出色——11 月电动汽车销量更新"
       },
       {
         "title": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
         "link": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
         "pubDate": "Thu, 31 Dec 2026 20:38:01 +0000",
         "description": "Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better self as the new year rings in. We make New Year&#8217;s resolutions to set goals ... [continued] The po",
-        "title_cn": "对于2027年我们将食用的食物，我们应该做出哪些新年计划？"
+        "title_cn": "对于2027年我们将要食用的食物，我们应该做出哪些新年决心？"
       },
       {
         "title": "Trump & Congress Ban Chinese Cars in USA",
         "link": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
         "pubDate": "Thu, 31 Dec 2026 20:32:17 +0000",
         "description": "If you can&#8217;t compete with a major product that&#8217;s very popular around the world, what do you do? If you&#8217;re the USA, you ban the competition. One of the top cleantech stories of the year (see video below) has been the rapid, broad adoption of electric vehicles in various markets ... ",
-        "title_cn": "特朗普和国会禁止中国汽车进入美国"
+        "title_cn": "特朗普与国会禁止中国汽车进入美国市场"
       },
       {
         "title": "Sans AI Type Face Is AI Resistant",
@@ -158,24 +172,10 @@
         "pubDate": "Thu, 31 Dec 2026 18:36:38 +0000",
         "description": "Scott Cooney recently sat down with Chris Harto of Consumer Reports to talk about Americans&#8217; increasing interest in greater fuel efficiency — thanks to high gas prices — but also the fact that much of the population is still very uninformed and inexperienced when it comes to electric vehicles,",
         "title_cn": "高昂的油价正推动美国人转向电动汽车，但市场和政策仍远远落后"
-      },
-      {
-        "title": "China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In",
-        "link": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
-        "pubDate": "Thu, 31 Dec 2026 15:59:45 +0000",
-        "description": "E-methanol from China -- made with green hydrogen, captured carbon, and wind power -- will help relieve EU gas supplies when a new ban on imported Russian LNG begins in 2027. The post China&#8217;s E-Methanol Gain Is Russia&#8217;s LNG Loss As EU Ban Kicks In appeared first on CleanTechnica .",
-        "title_cn": "随着欧盟禁令生效，中国的电子甲醇收益将成为俄罗斯的液化天然气损失"
-      },
-      {
-        "title": "Europe’s Hydrogen Pipeline Plans Need a Customer Check",
-        "link": "https://cleantechnica.com/2026/12/31/europes-hydrogen-pipeline-plans-need-a-customer-check/",
-        "pubDate": "Thu, 31 Dec 2026 15:08:47 +0000",
-        "description": "Europe’s hydrogen pipelines need credible customers. ACER’s evidence tests demand, investment risks and the next EU priority list. The post Europe&#8217;s Hydrogen Pipeline Plans Need a Customer Check appeared first on CleanTechnica .",
-        "title_cn": "欧洲的氢气管道计划需要进行客户核查"
       }
     ],
     "source": "CleanTechnica",
-    "updated": "2027-01-01 15:47 UTC"
+    "updated": "2027-01-02 02:41 UTC"
   },
   "energy": {
     "items": [
@@ -191,7 +191,7 @@
         "link": "https://www.nature.com/articles/s41560-026-02140-4",
         "pubDate": "2026-12-21",
         "description": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with ca",
-        "title_cn": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气处理的钙钛矿-有机串联组件"
+        "title_cn": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气加工的钙钛矿-有机串联组件"
       },
       {
         "title": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
@@ -233,11 +233,11 @@
         "link": "https://www.nature.com/articles/s41560-026-02165-9",
         "pubDate": "2026-12-02",
         "description": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
-        "title_cn": "通过混合堆叠实现层状电介质的织构工程，用于高效率的电容储能"
+        "title_cn": "通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能"
       }
     ],
     "source": "Nature Energy",
-    "updated": "2027-01-01 15:47 UTC"
+    "updated": "2027-01-02 02:41 UTC"
   },
   "energy_cn": {
     "items": [
@@ -291,7 +291,7 @@
       }
     ],
     "source": "Google新闻·能源",
-    "updated": "2027-01-01 15:47 UTC"
+    "updated": "2027-01-02 02:41 UTC"
   },
   "hydrogen": {
     "items": [
@@ -300,7 +300,7 @@
         "link": "https://fuelcellsworks.com/2026/12/28/clean-technology/stories-that-defined-hydrogen-in-2026",
         "pubDate": "Thu, 31 Dec 2026 16:56:24 GMT",
         "description": "",
-        "title_cn": "2026年定义氢能的故事"
+        "title_cn": "2026年氢能行业的重要事件"
       },
       {
         "title": "Clean Planet to Expand and Relocate Its Quantum Hydrogen Energy Development Facility to Shin-Yokohama",
@@ -335,25 +335,25 @@
         "link": "https://fuelcellsworks.com/2026/12/30/h2/german-and-austrian-teachers-compare-bmw-s-hydrogen-fuel-cell-suv-with-man-s-hydrogen-combustion-truck",
         "pubDate": "Thu, 31 Dec 2026 15:48:47 GMT",
         "description": "",
-        "title_cn": "德国和奥地利教师将宝马的氢燃料电池SUV与曼恩的氢内燃机卡车进行比较"
+        "title_cn": "德国和奥地利的教师将宝马的氢燃料电池SUV与曼恩的氢内燃机卡车进行比较"
       },
       {
         "title": "The Core Network Continues to Grow: Construction Begins on Three Hydrogen Pipelines in Lower Saxony",
         "link": "https://fuelcellsworks.com/2026/12/30/h2/the-core-network-continues-to-grow-construction-begins-on-three-hydrogen-pipelines-in-lower-saxony",
         "pubDate": "Thu, 31 Dec 2026 15:41:12 GMT",
         "description": "",
-        "title_cn": "核心网络持续扩张：下萨克森州三条氢气管道开始施工"
+        "title_cn": "核心网络持续扩张：下萨克森州三条氢气管道开工建设"
       },
       {
         "title": "Madrid Approves €350,000 for CIEMAT’s Hydrogen and Fuel Cell Research on Aircraft, Ships and Heavy Vehicles",
         "link": "https://fuelcellsworks.com/2026/12/31/fuel-cells/madrid-approves-350-000-for-ciemat-s-hydrogen-and-fuel-cell-research-on-aircraft-ships-and-heavy-vehicles",
         "pubDate": "Thu, 31 Dec 2026 15:04:45 GMT",
         "description": "",
-        "title_cn": "马德里批准为CIEMAT的飞机、船舶和重型车辆氢能和燃料电池研究拨款35万欧元"
+        "title_cn": "马德里批准为CIEMAT的飞机、船舶和重型车辆氢能与燃料电池研究拨款35万欧元"
       }
     ],
     "source": "Fuel Cells Works",
-    "updated": "2027-01-01 15:47 UTC"
+    "updated": "2027-01-02 02:41 UTC"
   },
   "papers": {
     "items": [
@@ -369,7 +369,7 @@
         "link": "https://arxiv.org/abs/2612.51196v1",
         "pubDate": "2026-12-31T18:59:38Z",
         "description": "Let $E$ be an elliptic curve defined over a number field with at least one real embedding. Elkies proved, by a Euclid-style argument, that $E$ has infinitely many primes of supersingular reduction. Li, Mantovan, Pries, and Tang later extended this result to the family of smooth projective curves wit",
-        "title_cn": "某些阿贝尔六重曲面的基本约化素数有无穷多个"
+        "title_cn": "某些阿贝尔六重集的无限多个基本约简素数"
       },
       {
         "title": "Multiscale models for polar auxin transport in plants. Part 2. With-the-flux transport",
@@ -411,7 +411,7 @@
         "link": "https://arxiv.org/abs/2612.51104v1",
         "pubDate": "2026-12-31T18:36:51Z",
         "description": "We reduce the sharp Steiner ratio problem for complete two-dimensional Alexandrov spaces of nonnegative curvature to the intrinsic flat-disk extension theorem of G.~Tong (Theorem~3.1 of his preprint, 19 December 2026), using the boundary-preserving compression constructed by Naya and Innami. Subject",
-        "title_cn": "非负曲率二维亚历山大罗夫空间的施泰纳比：归约至平盘扩展定理"
+        "title_cn": "非负曲率二维亚历山大罗夫空间的施泰纳比：归约为平盘扩展定理"
       },
       {
         "title": "Stable time evolution of perturbations of rapidly rotating neutron stars in full general relativity",
@@ -425,11 +425,11 @@
         "link": "https://arxiv.org/abs/2612.51068v1",
         "pubDate": "2026-12-31T18:21:13Z",
         "description": "Let $G$ be a connected linear algebraic group acting algebraically on a connected smooth complex projective variety $X$, and let $H$ be a complex Lie group. We show that every holomorphic principal $H$-bundle $E_H$ on $X$ admitting a holomorphic connection has a unique $G$-equivariant structure to w",
-        "title_cn": "等变丛上的适应联络与降至GIT商空间"
+        "title_cn": "等变丛上的适形联络与降至GIT商空间"
       }
     ],
     "source": "arXiv",
-    "updated": "2027-01-01 15:47 UTC"
+    "updated": "2027-01-02 02:41 UTC"
   },
   "policy_nea": {
     "items": [
@@ -483,7 +483,7 @@
       }
     ],
     "source": "国家能源局",
-    "updated": "2027-01-01 15:47 UTC"
+    "updated": "2027-01-02 02:41 UTC"
   },
   "policy_ndrc": {
     "items": [
@@ -537,6 +537,6 @@
       }
     ],
     "source": "发改委政策",
-    "updated": "2027-01-01 15:47 UTC"
+    "updated": "2027-01-02 02:41 UTC"
   }
 }
